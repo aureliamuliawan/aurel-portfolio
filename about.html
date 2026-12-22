@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="About Aurelia Muliawan — Social Media Specialist">
 <title>About Me | Aurelia Muliawan</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=20261222-restore1">
 <style>
 .about-intro{max-width:760px;padding:54px 0 34px;border-bottom:1px solid var(--line);margin-bottom:30px}
 .about-intro .eyebrow{margin-bottom:14px}
@@ -69,6 +69,21 @@
 .about-panel:focus-within{border-color:#d9afbd;box-shadow:0 0 0 3px #f8e9ee}
 @media(prefers-reduced-motion:reduce){.about-panel,.about-job,.about-tag,.tool-item{transition:none!important}.tool-fill,.language-fill{animation:none;transform:none}}
 
+
+/* Profile introduction: restore the original portrait alongside the full bio */
+.about-hero-layout{display:grid;grid-template-columns:minmax(220px,320px) minmax(0,1fr);gap:clamp(30px,5.5vw,72px);align-items:center;padding:48px 0 42px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.profile-photo-wrap{position:relative;width:100%;max-width:320px;margin:0 auto;padding:11px;background:#f4e2e8;border:1px solid #e8cbd6;border-radius:190px 190px 18px 18px;box-shadow:0 14px 35px #9c64741c}
+.profile-photo{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 42%;border-radius:180px 180px 12px 12px}
+.profile-caption{text-align:center;font:italic 16px Georgia,serif;color:#a95773;margin:13px 0 2px}
+.about-hero-copy{min-width:0}
+.about-hero-copy h1{font:500 clamp(40px,5vw,64px)/1.1 Georgia,serif;letter-spacing:-.035em;color:#49343d;margin:16px 0 22px}
+.about-hero-copy h1 em{color:#a95773;font-style:italic}
+.about-hero-copy .intro-copy{max-width:760px}
+.about-hero-copy .intro-copy p{font-size:14px;line-height:1.9;color:#806c74;margin:0 0 16px}
+.about-hero-copy .intro-copy p:last-child{margin-bottom:0}
+@media(max-width:760px){.about-hero-layout{grid-template-columns:1fr;gap:28px;padding:34px 0 30px}.profile-photo-wrap{max-width:285px}.about-hero-copy h1{font-size:clamp(39px,9vw,54px);margin:13px 0 17px}.about-hero-copy .intro-copy p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.profile-photo-wrap{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -84,10 +99,19 @@
 </header>
 
 <main class="wrap">
-<section class="about-intro">
-<div class="eyebrow">A little about me</div>
-<h1>About <em>Me.</em></h1>
-<p class="intro-copy">I’m a Communication Science graduate from Atma Jaya who enjoys the hands-on side of digital marketing. I like taking an idea from the planning stage to the final post—finding the right angle, writing the copy, designing the visuals, and editing short videos. So far, I’ve worked on content for property and beauty brands, and I also support the digital and creative side of my family’s dessert business.</p>
+<section class="about-hero-layout" aria-label="Introduction">
+  <div class="profile-photo-wrap">
+    <img class="profile-photo" src="assets/aurelia-profile.jpg" alt="Portrait of Aurelia Muliawan">
+    <div class="profile-caption">A little glimpse of me ♡</div>
+  </div>
+  <div class="about-hero-copy">
+    <div class="eyebrow">A LITTLE ABOUT ME</div>
+    <h1>Hello, I'm <em>Aurelia Muliawan.</em></h1>
+    <div class="intro-copy">
+      <p>I'm a Communication Science graduate from Atma Jaya, currently building my career in digital marketing. I focus on social media management and digital content development—from brainstorming and planning content to writing copy and creating visuals and short-form videos for marketing communications.</p>
+      <p>In every project, I enjoy combining creativity with an understanding of audience behavior and brand objectives. To me, good content is not only visually appealing; it also carries a clear, relevant message and creates a connection with its audience. I'm always eager to learn, explore new ideas, and continue growing in the digital field.</p>
+    </div>
+  </div>
 </section>
 
 <section class="about-dashboard" aria-label="About Aurelia">
