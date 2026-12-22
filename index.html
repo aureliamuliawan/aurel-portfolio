@@ -6,7 +6,7 @@
 :root{--rose:#b86f88;--ink:#49343d;--muted:#856f78;--cream:#fffaf9}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
 .site-header{width:100%;padding:22px clamp(24px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:25px;background:#fffaf9;border-bottom:1px solid #f0e2e6}
-.brand{font:600 27px Georgia,serif;color:#49343d;text-decoration:none;white-space:nowrap}.brand span{color:var(--rose)}
+.brand{font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#9b6c7d;text-decoration:none;white-space:nowrap}.brand span{color:var(--rose);font-size:10px}
 .site-header nav{display:flex;align-items:center;gap:clamp(12px,2.2vw,32px);flex-wrap:wrap}
 .site-header nav a{font-size:15px;color:#76636b;text-decoration:none}.site-header nav a:hover,.site-header nav a.active{color:var(--rose)}
 .home-wrap{max-width:1280px;margin:0 auto;padding:clamp(28px,5vh,52px) clamp(24px,5vw,70px) 24px;min-height:calc(100vh - 85px);display:flex;flex-direction:column;justify-content:center}
@@ -102,15 +102,15 @@
 .contact-link small{font-size:9px;letter-spacing:.14em;color:#a47c8b}
 .contact-link strong{font-size:12px;overflow-wrap:anywhere;font-weight:600;color:#59424c}
 .contact-link b{margin-left:auto;color:#b36d86;font-size:16px}
-.cv-download{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:30px;background:#a95773;color:#fff;font-size:12px;font-weight:600;letter-spacing:.03em;box-shadow:0 7px 17px #a9577326}
+.cv-download{grid-column:auto;justify-self:stretch;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:30px;background:#a95773;color:#fff;font-size:12px;font-weight:600;letter-spacing:.03em;box-shadow:0 7px 17px #a9577326}
 .cv-download svg{width:17px;height:17px}.cv-download span{padding:4px 7px;border-radius:5px;background:#ffffff28;font-size:9px}
 @media(max-width:760px){.contact-panel{grid-template-columns:1fr;padding:22px 18px}.contact-links{grid-template-columns:1fr}.cv-download{grid-column:1}.contact-link strong{font-size:11px}}
 
 
 /* Refined home masthead and quick contact buttons */
 .site-header{max-width:1480px;padding:17px clamp(24px,4vw,64px);min-height:66px}
-.brand{font-size:12px;letter-spacing:.17em;font-weight:700;color:#9b6c7d}
-.brand span{font-size:12px;color:#b77b91;margin-left:5px}
+.brand{font-size:10px;letter-spacing:.18em;font-weight:700;color:#9b6c7d}
+.brand span{font-size:10px;color:#b77b91;margin-left:5px}
 .site-header nav{gap:clamp(13px,2vw,27px);flex-wrap:nowrap}
 .site-header nav a{font-size:13px;white-space:nowrap}
 .home-intro h1{font-size:clamp(44px,5vw,68px);max-width:100%;overflow-wrap:anywhere}
@@ -128,7 +128,7 @@
 <div class="home-actions">
   <a class="home-action primary" href="https://wa.me/6287782975263" target="_blank" rel="noopener">◉ WhatsApp Me</a>
   <a class="home-action" href="mailto:aureliamuliawan98@gmail.com">Email Me ↗</a>
-  <a class="home-action" href="assets/CV-Aurelia-Muliawan.pdf" download>↓ Download CV</a>
+  <a class="home-action" href="assets/files/CV_Aurelia_Muliawan.pdf" download>↓ Download CV</a>
 </div></section>
 <section class="home-categories" aria-label="Portfolio categories">
 <a class="category-card card-about" href="about.html"><span class="category-number">01</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Potret%20CV%20dengan%20Kilau%20Bintang.png?raw=1" alt="Aurelia holding her CV"><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span></a>
@@ -154,10 +154,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5 4.5 5c-.8.5-.9 1.5-.6 2.4 2 5.8 6.9 10.7 12.7 12.7.9.3 1.9.2 2.4-.6l1.5-2.5-5-3-1.8 2c-2.5-1.1-4.5-3.1-5.6-5.6l2-1.8-3.1-5.1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span><small>WHATSAPP</small><strong>+62 877-8297-5263</strong></span><b>↗</b>
     </a>
-  </div>
-  <a class="cv-download" href="assets/CV-Aurelia-Muliawan.pdf" download>
+  <a class="cv-download" href="assets/files/CV_Aurelia_Muliawan.pdf" download>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     Download my CV <span>PDF</span>
   </a>
+  </div>
+
 </section>
 </main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
