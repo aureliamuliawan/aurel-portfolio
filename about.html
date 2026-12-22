@@ -33,6 +33,20 @@
 .about-education p{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
 .about-education .degree{color:var(--rose);font-weight:600}
 .about-year{font-size:10px;letter-spacing:.1em;color:var(--rose);font-weight:700;text-transform:uppercase;margin-bottom:10px}
+.tool-list{display:grid;gap:16px}
+.tool-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;column-gap:10px}
+.tool-logo{width:32px;height:32px;object-fit:contain;padding:3px;border-radius:8px;background:#fff}
+.tool-name{font-size:12px;font-weight:700;color:var(--ink)}
+.tool-score{font-size:11px;color:var(--rose);font-weight:700;font-variant-numeric:tabular-nums}
+.tool-track{grid-column:2/4;height:4px;background:#f1e4e9;border-radius:9px;overflow:hidden;margin-top:7px}
+.tool-fill{height:100%;width:var(--score);background:linear-gradient(90deg,#d98fa7,#a95773);border-radius:9px}
+.language-list{display:grid;gap:18px}
+.language-top{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.language-name{font-size:14px;font-weight:700;color:var(--ink)}
+.language-level{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#a58a94}
+.language-score{margin-left:auto;color:var(--rose);font-size:11px;font-weight:700}
+.language-track{height:5px;background:#f1e4e9;border-radius:9px;overflow:hidden}
+.language-fill{height:100%;width:var(--score);background:linear-gradient(90deg,#d98fa7,#a95773);border-radius:9px}
 .about-footnote{margin:24px 0 0;text-align:center;color:#a17e8b;font:italic 15px 'Playfair Display',serif}
 @media(max-width:900px){.about-dashboard{grid-template-columns:1fr 1fr}.about-column:first-child{grid-row:span 2}}
 @media(max-width:620px){.about-intro{padding:38px 0 25px}.about-dashboard{grid-template-columns:1fr}.about-column:first-child{grid-row:auto}.about-panel{padding:21px 18px}.about-panel-heading h2{font-size:22px}}
@@ -111,15 +125,60 @@
 <span class="about-tag">Creativity & Adaptability</span>
 </div>
 </article>
+
+<article class="about-panel">
+<div class="about-panel-heading"><span class="about-panel-number">03</span><h2>Tools</h2></div>
+<div class="tool-list">
+<div class="tool-item">
+<img class="tool-logo" src="assets/logos/canva.svg" alt="Canva logo">
+<span class="tool-name">Canva</span><span class="tool-score">9/10</span>
+<div class="tool-track"><div class="tool-fill" style="--score:90%"></div></div>
+</div>
+<div class="tool-item">
+<img class="tool-logo" src="assets/logos/capcut.svg" alt="CapCut logo">
+<span class="tool-name">CapCut</span><span class="tool-score">8/10</span>
+<div class="tool-track"><div class="tool-fill" style="--score:80%"></div></div>
+</div>
+<div class="tool-item">
+<img class="tool-logo" src="assets/logos/picsart.svg" alt="Picsart logo">
+<span class="tool-name">Picsart</span><span class="tool-score">8/10</span>
+<div class="tool-track"><div class="tool-fill" style="--score:80%"></div></div>
+</div>
+<div class="tool-item">
+<img class="tool-logo" src="assets/logos/chatgpt.svg" alt="ChatGPT logo">
+<span class="tool-name">ChatGPT</span><span class="tool-score">8/10</span>
+<div class="tool-track"><div class="tool-fill" style="--score:80%"></div></div>
+</div>
+<div class="tool-item">
+<img class="tool-logo" src="assets/logos/gemini.svg" alt="Gemini logo">
+<span class="tool-name">Gemini</span><span class="tool-score">8/10</span>
+<div class="tool-track"><div class="tool-fill" style="--score:80%"></div></div>
+</div>
+</div>
+</article>
 </div>
 
 <div class="about-column">
 <article class="about-panel about-education">
-<div class="about-panel-heading"><span class="about-panel-number">03</span><h2>Education</h2></div>
+<div class="about-panel-heading"><span class="about-panel-number">04</span><h2>Education</h2></div>
 <div class="about-year">January 2024</div>
 <h3>Universitas Katolik Indonesia Atma Jaya</h3>
 <p class="degree">Bachelor’s Degree in Communication Science · Marketing</p>
 <p>South Jakarta, Indonesia</p>
+</article>
+
+<article class="about-panel">
+<div class="about-panel-heading"><span class="about-panel-number">05</span><h2>Language</h2></div>
+<div class="language-list">
+<div>
+<div class="language-top"><span class="language-name">Indonesia</span><span class="language-level">Native</span><span class="language-score">100%</span></div>
+<div class="language-track"><div class="language-fill" style="--score:100%"></div></div>
+</div>
+<div>
+<div class="language-top"><span class="language-name">English</span><span class="language-level">Intermediate</span><span class="language-score">65%</span></div>
+<div class="language-track"><div class="language-fill" style="--score:65%"></div></div>
+</div>
+</div>
 </article>
 </div>
 </section>
