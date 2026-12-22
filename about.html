@@ -22,7 +22,6 @@
 .about-job{position:relative;padding:0 0 24px}
 .about-job:last-child{padding-bottom:0}
 .about-job:before{content:'';position:absolute;left:-21px;top:5px;width:9px;height:9px;border:2px solid var(--rose);background:#fff;border-radius:50%}
-.about-job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .about-job-date{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);font-weight:700}
 .about-job h3{font:600 18px 'DM Sans',sans-serif;color:var(--ink);margin:6px 0 3px}
 .about-job-role{font-size:12px;color:var(--rose);font-weight:600;margin:0 0 9px}
@@ -30,16 +29,13 @@
 .about-job li{padding-left:2px;margin:3px 0}
 .about-tags{display:flex;flex-wrap:wrap;gap:8px}
 .about-tag{display:inline-flex;align-items:center;border:1px solid #eed9e1;background:#fff8fa;color:#80596a;border-radius:30px;padding:9px 12px;font-size:11px;line-height:1.35}
-.about-education h3,.about-organization h3{font:600 17px 'DM Sans',sans-serif;color:var(--ink);margin:0 0 8px}
-.about-education p,.about-organization p{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
-.about-education .degree,.about-organization .role{color:var(--rose);font-weight:600}
+.about-education h3{font:600 17px 'DM Sans',sans-serif;color:var(--ink);margin:0 0 8px}
+.about-education p{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
+.about-education .degree{color:var(--rose);font-weight:600}
 .about-year{font-size:10px;letter-spacing:.1em;color:var(--rose);font-weight:700;text-transform:uppercase;margin-bottom:10px}
-.about-capabilities{display:grid;gap:11px}
-.about-capability{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.65}
-.about-capability:before{content:'♡';color:var(--rose);font-size:14px;line-height:1.2}
 .about-footnote{margin:24px 0 0;text-align:center;color:#a17e8b;font:italic 15px 'Playfair Display',serif}
 @media(max-width:900px){.about-dashboard{grid-template-columns:1fr 1fr}.about-column:first-child{grid-row:span 2}}
-@media(max-width:620px){.about-intro{padding:38px 0 25px}.about-dashboard{grid-template-columns:1fr}.about-column:first-child{grid-row:auto}.about-panel{padding:21px 18px}.about-panel-heading h2{font-size:22px}.about-job-top{display:block}.about-job-date{display:block;margin-bottom:4px}}
+@media(max-width:620px){.about-intro{padding:38px 0 25px}.about-dashboard{grid-template-columns:1fr}.about-column:first-child{grid-row:auto}.about-panel{padding:21px 18px}.about-panel-heading h2{font-size:22px}}
 </style>
 </head>
 <body>
@@ -58,7 +54,7 @@
 <section class="about-intro">
 <div class="eyebrow">A little introduction</div>
 <h1>About <em>Me.</em></h1>
-<p class="intro-copy">A Communication Science graduate with hands-on experience in social media and digital content. Skilled in content planning, copywriting, graphic design, and video editing. I enjoy creating purposeful content that connects with audiences and supports brand goals.</p>
+<p class="intro-copy">A Communication Science graduate with hands-on experience in social media and digital content. Skilled in social media management, content planning, copywriting, graphic design, and video editing. I enjoy creating purposeful content that connects with audiences and supports brand goals.</p>
 </section>
 
 <section class="about-dashboard" aria-label="About Aurelia">
@@ -103,25 +99,17 @@
 
 <div class="about-column">
 <article class="about-panel">
-<div class="about-panel-heading"><span class="about-panel-number">02</span><h2>Core Skills</h2></div>
+<div class="about-panel-heading"><span class="about-panel-number">02</span><h2>Skills</h2></div>
 <div class="about-tags">
 <span class="about-tag">Social Media Management</span>
-<span class="about-tag">Content Planning</span>
-<span class="about-tag">Content Scheduling</span>
+<span class="about-tag">Content Planning & Scheduling</span>
 <span class="about-tag">Content Performance Analysis</span>
-<span class="about-tag">Copywriting</span>
-<span class="about-tag">Caption Writing</span>
+<span class="about-tag">Copywriting & Caption Writing</span>
 <span class="about-tag">Graphic Design</span>
 <span class="about-tag">Video Editing</span>
+<span class="about-tag">Team Collaboration</span>
+<span class="about-tag">Creativity & Adaptability</span>
 </div>
-</article>
-
-<article class="about-panel about-organization">
-<div class="about-panel-heading"><span class="about-panel-number">05</span><h2>Organization</h2></div>
-<div class="about-year">2021</div>
-<h3>Pastoran Cup · Unika Atma Jaya</h3>
-<p class="role">Publication & Documentation Team</p>
-<p>Contributed to promotional planning and coordination, designed event posters and certificates, and handled event documentation and photo sessions.</p>
 </article>
 </div>
 
@@ -132,17 +120,6 @@
 <h3>Universitas Katolik Indonesia Atma Jaya</h3>
 <p class="degree">Bachelor’s Degree in Communication Science · Marketing</p>
 <p>South Jakarta, Indonesia</p>
-</article>
-
-<article class="about-panel">
-<div class="about-panel-heading"><span class="about-panel-number">04</span><h2>Capabilities</h2></div>
-<div class="about-capabilities">
-<div class="about-capability">Developing and managing social media content.</div>
-<div class="about-capability">Planning content and writing captions for brand communication.</div>
-<div class="about-capability">Creating promotional designs and editing short-form videos.</div>
-<div class="about-capability">Collaborating with a team to deliver content and campaign needs.</div>
-<div class="about-capability">Working creatively and adapting to new tasks and environments.</div>
-</div>
 </article>
 </div>
 </section>
