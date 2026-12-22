@@ -1,1 +1,72 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Aurelia Muliawan — Creative Portfolio"><title>Video Editing | Aurelia Muliawan</title><link rel="stylesheet" href="style.css?v=sparkle-20261222"></head><body><header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a><nav><a href="index.html" class="">Home</a><a href="about.html" class="">About Me</a><a href="video-editing.html" class="active">Video Editing</a><a href="graphic-design.html" class="">Graphic Design</a><a href="personal-project.html" class="">Personal Project</a></nav></header><main class="wrap"><div class="page-intro"><div class="eyebrow">Selected works / 01</div><h1>Video <em>Editing.</em></h1><p class="lead">A collection of video content, short-form edits, and storytelling experiments.</p></div><div class="page-grid"><article class="project"><span class="num">01 — SOCIAL MEDIA</span><h3>Reels & Short-form Content</h3><p>Short videos designed to capture attention, communicate a message, and keep viewers engaged.</p><span class="tag">Instagram Reels</span><span class="tag">CapCut</span></article><article class="project"><span class="num">02 — BRAND CONTENT</span><h3>Promotional Videos</h3><p>Promotional edits that highlight products, services, and campaign messages through visuals.</p><span class="tag">Product</span><span class="tag">Campaign</span></article><article class="project"><span class="num">03 — CREATIVE</span><h3>Visual Storytelling</h3><p>Exploring transitions, pacing, typography, and music to create a cohesive visual experience.</p><span class="tag">Editing</span><span class="tag">Storytelling</span></article><article class="project"><span class="num">04 — COMING SOON</span><h3>More projects</h3><p>More selected works will be added here. Stay tuned!</p></article></div></main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Instagram Reels by Aurelia Muliawan.">
+  <title>Instagram Reels | Aurelia Muliawan</title>
+  <link rel="stylesheet" href="style.css?v=reels-categories-20261222">
+  <style>
+    .reel-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+    .reel-category{position:relative;min-height:255px;padding:25px 24px 24px;border:1px solid #ecd6df;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#fbf0f3 100%);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+    a.reel-category:hover{transform:translateY(-5px);box-shadow:0 15px 32px #75465518}
+    .reel-category:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #e8cbd5;border-radius:50%;top:-104px;right:-62px;opacity:.7}
+    .reel-category .reel-index{position:absolute;top:20px;left:22px;font-size:10px;letter-spacing:.15em;color:#a56e82}
+    .reel-category .reel-icon{position:absolute;top:55px;left:23px;font:italic 46px Georgia,serif;color:#bd8097;opacity:.8}
+    .reel-category h2{position:relative;font:500 clamp(23px,2.2vw,30px) Georgia,serif;margin:0 0 8px;color:#49343d}
+    .reel-category p{position:relative;max-width:270px;margin:0;color:#856f78;font-size:12px;line-height:1.75}
+    .reel-category .reel-link{position:absolute;right:20px;bottom:20px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#a95773;font-size:17px}
+    .reel-category.soon{background:linear-gradient(145deg,#fffdfa 0%,#f7f0eb 100%);opacity:.78}
+    .soon-label{position:absolute;top:19px;right:19px;padding:6px 9px;border:1px solid #eadbd4;border-radius:30px;background:#fffaf7;color:#a17f72;font-size:8px;font-weight:700;letter-spacing:.12em}
+    @media(max-width:760px){.reel-categories{grid-template-columns:1fr}.reel-category{min-height:210px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="video-editing.html" class="active">Video Editing</a>
+      <a href="graphic-design.html">Graphic Design</a>
+      <a href="personal-project.html">Personal Project</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="page-intro">
+      <div class="eyebrow">SELECTED WORKS / 01</div>
+      <h1>Instagram <em>Reels.</em></h1>
+      <p class="lead">A collection of short-form videos, grouped by the kind of content they bring to the audience.</p>
+    </div>
+
+    <section class="reel-categories" aria-label="Instagram Reels categories">
+      <a class="reel-category" href="education.html">
+        <span class="reel-index">01 — CONTENT CATEGORY</span>
+        <span class="reel-icon">Ed.</span>
+        <h2>Education</h2>
+        <p>Informative Reels that share knowledge, tips, and useful insights.</p>
+        <span class="reel-link" aria-hidden="true">↗</span>
+      </a>
+
+      <article class="reel-category soon">
+        <span class="reel-index">02 — CONTENT CATEGORY</span>
+        <span class="soon-label">COMING SOON</span>
+        <span class="reel-icon">Pr.</span>
+        <h2>Promotion</h2>
+        <p>Campaign and promotional Reels created to introduce products, services, and offers.</p>
+      </article>
+
+      <article class="reel-category soon">
+        <span class="reel-index">03 — CONTENT CATEGORY</span>
+        <span class="soon-label">COMING SOON</span>
+        <span class="reel-icon">En.</span>
+        <h2>Entertainment</h2>
+        <p>Creative and engaging Reels made to entertain and connect with the audience.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
+</body>
+</html>
