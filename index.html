@@ -233,6 +233,13 @@
  .home-categories .category-card:nth-child(n){transition:none}
 }
 
+
+/* Keep the soft glass fade above the sticker and below the card labels */
+.home-categories .category-card:after{
+ content:""!important;position:absolute;inset:48% 0 0;z-index:2;pointer-events:none;
+ background:linear-gradient(180deg,transparent 0%,rgba(255,249,249,.10) 30%,rgba(255,249,249,.96) 100%);
+}
+
 </style></head><body>
 <header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>· 2026</span></a><nav>
 <a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
@@ -246,9 +253,9 @@
 </div></section>
 <section id="portfolio-decks" class="home-categories" aria-label="Portfolio categories">
 <a class="category-card card-about" href="about.html"><span class="category-number">01</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Potret%20CV%20dengan%20Kilau%20Bintang.png?raw=1" alt="Aurelia holding her CV"><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
-<a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Fotografer%20Ceria%20Berkedip.png?raw=1" alt="Aurelia making a peace sign"><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span></a>
-<a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
-<a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Fotografer%20Ceria%20Berkedip.png?raw=1" alt="Aurelia making a peace sign"><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
+<a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
+<a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
 </section>
 <section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
 <section class="toolkit" aria-label="Creative tools I use">
