@@ -142,15 +142,14 @@
 .category-card .card-arrow{transition:transform .25s ease,background .25s ease,color .25s ease}
 .category-card:hover .card-arrow{transform:translate(2px,-3px);background:#a95773;color:#fff}
 .toolkit{width:min(100%,1160px);margin:28px auto 0;overflow:hidden}
-.tool-marquee{border:1px solid #eedde3;border-radius:20px;background:linear-gradient(105deg,#f7e8ed,#fff7f8 45%,#f1e5f2);box-shadow:inset 0 1px 0 #fff,0 10px 25px #7546550b;padding:10px 0 8px}
 .toolkit-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 2px 12px}
-.toolkit-heading .eyebrow{font-size:10px;letter-spacing:.2em}
-.toolkit-note{font-size:11px;color:#9a818b;letter-spacing:.04em}
+.toolkit-heading .eyebrow{font-size:9px}
+.toolkit-note{font-size:11px;color:#9a818b}
 .tool-marquee{position:relative;overflow:hidden;padding:5px 0 12px;mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .tool-marquee-track{display:flex;width:max-content;animation:toolkit-scroll 26s linear infinite;will-change:transform}
 .tool-marquee:hover .tool-marquee-track{animation-play-state:paused}
 .tool-group{display:flex;align-items:center;gap:12px;padding-right:12px}
-.tool{flex:none;min-width:150px;justify-content:center;padding:13px 22px;border-radius:14px;background:rgba(255,255,255,.92);border:1px solid #ead8df;box-shadow:0 6px 18px #75465510;transition:transform .25s ease,box-shadow .25s ease}
+.tool{flex:none;min-width:132px;justify-content:center;padding:11px 18px;border-radius:16px;background:rgba(255,255,255,.9);box-shadow:0 5px 16px #7546550b;transition:transform .25s ease,box-shadow .25s ease}
 .tool:hover{transform:translateY(-4px);box-shadow:0 9px 20px #75465516}
 .tool img{width:25px;height:25px}
 @keyframes toolkit-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -168,110 +167,21 @@
  .category-card,.category-card .card-photo,.card-arrow,.home-action span{transition:none}
 }
 
-
-/* Home interaction pass: 3D deck, pointer light, focus rotation */
-.deck-interaction-hint{max-width:1160px;width:100%;margin:0 auto -4px;text-align:right;color:#a47c8b;font-size:9px;letter-spacing:.16em;font-weight:700}
-.deck-interaction-hint .hint-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#b86f88;margin:0 7px 1px 0;box-shadow:0 0 0 4px #b86f881b}
-@media(max-width:760px){.deck-interaction-hint{text-align:center;margin-bottom:5px;font-size:8px}}
-.home-status{display:flex;align-items:center;gap:8px;margin-top:17px;color:#927985;font-size:10px;letter-spacing:.09em}
-.home-status .status-label{font-size:9px;font-weight:700;letter-spacing:.16em;color:#b17b8e}
-.home-status strong{font-size:11px;font-weight:600;letter-spacing:.01em;color:#6d5260;min-width:150px}
-.status-pulse{width:7px;height:7px;border-radius:50%;background:#b86f88;box-shadow:0 0 0 4px #b86f881a;animation:statusPulse 1.8s ease-in-out infinite}
-.typing-caret{width:1px;height:13px;background:#b86f88;animation:caretBlink .8s steps(2,end) infinite}
-@keyframes statusPulse{0%,100%{box-shadow:0 0 0 3px #b86f881a}50%{box-shadow:0 0 0 7px #b86f8809}}
-@keyframes caretBlink{50%{opacity:0}}
-.home-categories{perspective:1400px;transform-style:preserve-3d}
-.home-categories .category-card:nth-child(1){--base-rot:-2deg;--base-y:12px}
-.home-categories .category-card:nth-child(2){--base-rot:1.5deg;--base-y:-2px}
-.home-categories .category-card:nth-child(3){--base-rot:-1.2deg;--base-y:-12px}
-.home-categories .category-card:nth-child(4){--base-rot:2deg;--base-y:5px}
-.home-categories .category-card:nth-child(n){
-  transform:translateY(calc(var(--base-y,0px) + var(--lift,0px))) rotate(var(--base-rot,0deg)) perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));
-  transform-style:preserve-3d;
-  transition:transform .38s cubic-bezier(.2,.75,.2,1),box-shadow .38s ease,filter .38s ease,opacity .38s ease;
-  will-change:transform;
-}
-.home-categories .category-card:nth-child(n):hover,
-.home-categories .category-card:nth-child(n):focus-visible{--lift:-14px;--sc:1.035;z-index:8;box-shadow:0 28px 52px #75465530}
-.home-categories:hover .category-card:not(:hover){filter:saturate(.82) brightness(.97)}
-.category-card{--px:50%;--py:35%;--rx:0deg;--ry:0deg}
-.category-card::before{
-  content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;opacity:0;
-  background:radial-gradient(330px circle at var(--px) var(--py),rgba(255,255,255,.62),transparent 62%);
-  mix-blend-mode:soft-light;transition:opacity .28s ease;
-}
-.category-card:hover::before,.category-card.is-pointed::before,.category-card:focus-visible::before{opacity:1}
-.category-card::after{
-  content:"";position:absolute;inset:45% 0 0;z-index:2;pointer-events:none;
-  background:linear-gradient(180deg,transparent 0%,rgba(255,249,249,.08) 34%,rgba(255,249,249,.96) 100%);
-}
-.category-card .card-photo{z-index:0;transition:transform .7s cubic-bezier(.2,.75,.2,1),filter .55s ease}
-.category-card:hover .card-photo{transform:scale(1.065) translateY(-7px);filter:saturate(1.08)}
-.category-number,.category-card h2,.category-card p,.card-arrow,.card-reveal{z-index:4}
-.card-reveal{
-  position:absolute;left:14px;right:14px;bottom:70px;display:flex;align-items:center;justify-content:space-between;
-  padding:10px 12px;border:1px solid #ffffffb8;border-radius:13px;background:#fffaf9d9;
-  backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);color:#785563;font-size:10px;font-weight:700;letter-spacing:.08em;
-  opacity:0;transform:translateY(13px);transition:opacity .3s ease,transform .38s cubic-bezier(.2,.75,.2,1);pointer-events:none;
-}
-.card-reveal b{font-size:15px;color:#b86f88}
-.category-card:hover .card-reveal,.category-card:focus-visible .card-reveal{opacity:1;transform:translateY(0)}
-.category-card .card-arrow{transition:transform .32s ease,background .32s ease,color .32s ease}
-.category-card:hover .card-arrow{transform:translate(3px,-3px) rotate(45deg);background:#a95773;color:#fff}
-.tool-marquee{cursor:default}
-.tool-marquee-track{animation-duration:14s!important}
-.tool-marquee:hover .tool-marquee-track{animation-play-state:paused}
-.tool-group .tool{cursor:pointer}
-.tool-group .tool:hover{transform:translateY(-5px) scale(1.035);border-color:#d8a9b8}
-.home-actions .home-action{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
-.home-actions .home-action:hover{transform:translateY(-3px)}
-@media(max-width:900px){
- .home-categories .category-card:nth-child(n){--base-rot:0deg;--base-y:0px;--lift:0px;--sc:1;--rx:0deg;--ry:0deg}
- .home-categories:hover .category-card:not(:hover){filter:none}
- .card-reveal{display:none}
-}
-@media(max-width:760px){.home-status{justify-content:center;flex-wrap:wrap}.tool-marquee-track{animation-duration:17s}}
-@media(prefers-reduced-motion:reduce){
- .status-pulse,.typing-caret{animation:none}
- .tool-marquee-track{animation:none!important}
- .home-categories .category-card:nth-child(n){transition:none}
-}
-
-
-/* Keep the soft glass fade above the sticker and below the card labels */
-.home-categories .category-card:after{
- content:""!important;position:absolute;inset:48% 0 0;z-index:2;pointer-events:none;
- background:linear-gradient(180deg,transparent 0%,rgba(255,249,249,.10) 30%,rgba(255,249,249,.96) 100%);
-}
-
-
-/* Signature cursor interaction — subtle rose ring + spark, mouse devices only */
-@media(hover:hover) and (pointer:fine){
- body.aurel-cursor-active,body.aurel-cursor-active a,body.aurel-cursor-active button{cursor:none!important}
- .aurel-cursor{position:fixed;left:0;top:0;width:30px;height:30px;border:1px solid rgba(169,87,115,.62);border-radius:50%;pointer-events:none;z-index:9999;transform:translate3d(-100px,-100px,0);display:grid;place-items:center;mix-blend-mode:multiply;transition:width .18s ease,height .18s ease,background .18s ease,border-color .18s ease}
- .aurel-cursor:before{content:"";width:5px;height:5px;border-radius:50%;background:#a95773;box-shadow:0 0 0 4px rgba(169,87,115,.12)}
- .aurel-cursor.is-link{width:46px;height:46px;background:rgba(255,245,248,.32);border-color:#a95773}
- .aurel-cursor.is-down{width:21px;height:21px;background:rgba(169,87,115,.16)}
-}
-@media(hover:none),(pointer:coarse){.aurel-cursor{display:none!important}}
-
 </style></head><body>
 <header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>· 2026</span></a><nav>
 <a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
 <main class="home-wrap">
 <section class="home-intro"><div class="eyebrow">SOCIAL MEDIA · CONTENT · VISUAL STORYTELLING</div><h1>Hi, I'm <em>Aurelia Muliawan.</em></h1><p class="lead">I turn ideas into thoughtful digital stories, engaging content, and visuals that connect.</p>
-<div class="home-status"><span class="status-pulse"></span><span class="status-label">CURRENTLY INTO</span><strong id="focus-rotator">Visual storytelling</strong><span class="typing-caret" aria-hidden="true"></span></div>
 <div class="home-actions">
   <a class="home-action primary" href="#portfolio-decks">Explore my work <span aria-hidden="true">↓</span></a>
   <a class="home-action" href="https://wa.me/6287782975263" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
   <a class="home-action" href="assets/files/CV_Aurelia_Muliawan.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
 </div></section>
-<div class="deck-interaction-hint"><span class="hint-dot"></span> MOVE TO EXPLORE · CLICK A DECK TO OPEN</div>
 <section id="portfolio-decks" class="home-categories" aria-label="Portfolio categories">
-<a class="category-card card-about" href="about.html"><span class="category-number">01</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Potret%20CV%20dengan%20Kilau%20Bintang.png?raw=1" alt="Aurelia holding her CV"><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
-<a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Fotografer%20Ceria%20Berkedip.png?raw=1" alt="Aurelia making a peace sign"><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
-<a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
-<a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span><span class="card-reveal">Explore this deck <b>↗</b></span></a>
+<a class="category-card card-about" href="about.html"><span class="category-number">01</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Potret%20CV%20dengan%20Kilau%20Bintang.png?raw=1" alt="Aurelia holding her CV"><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Fotografer%20Ceria%20Berkedip.png?raw=1" alt="Aurelia making a peace sign"><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
 </section>
 <section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
 <section class="toolkit" aria-label="Creative tools I use">
@@ -279,19 +189,19 @@
   <div class="tool-marquee">
     <div class="tool-marquee-track">
       <div class="tool-group">
-  <a class="tool" href="https://www.canva.com/" target="_blank" rel="noopener" aria-label="Open Canva"><img src="assets/logos/canva.svg" alt="Canva logo">Canva</a>
-  <a class="tool" href="https://www.capcut.com/" target="_blank" rel="noopener" aria-label="Open CapCut"><img src="assets/logos/capcut.svg" alt="CapCut logo">CapCut</a>
-  <a class="tool" href="https://chatgpt.com/" target="_blank" rel="noopener" aria-label="Open ChatGPT"><img src="assets/logos/chatgpt.svg" alt="ChatGPT logo">ChatGPT</a>
-  <a class="tool" href="https://picsart.com/" target="_blank" rel="noopener" aria-label="Open PicsArt"><img src="assets/logos/picsart.svg" alt="PicsArt logo">PicsArt</a>
-  <a class="tool" href="https://gemini.google.com/" target="_blank" rel="noopener" aria-label="Open Gemini"><img src="assets/logos/gemini.svg" alt="Gemini logo">Gemini</a>
+  <span class="tool"><img src="assets/logos/canva.svg" alt="">Canva</span>
+  <span class="tool"><img src="assets/logos/capcut.svg" alt="">CapCut</span>
+  <span class="tool"><img src="assets/logos/chatgpt.svg" alt="">ChatGPT</span>
+  <span class="tool"><img src="assets/logos/picsart.svg" alt="">PicsArt</span>
+  <span class="tool"><img src="assets/logos/gemini.svg" alt="">Gemini</span>
 </div>
       <div class="tool-group" aria-hidden="true">
-  <a class="tool" href="https://www.canva.com/" tabindex="-1" aria-hidden="true"><img src="assets/logos/canva.svg" alt="">Canva</a>
-  <a class="tool" href="https://www.capcut.com/" tabindex="-1" aria-hidden="true"><img src="assets/logos/capcut.svg" alt="">CapCut</a>
-  <a class="tool" href="https://chatgpt.com/" tabindex="-1" aria-hidden="true"><img src="assets/logos/chatgpt.svg" alt="">ChatGPT</a>
-  <a class="tool" href="https://picsart.com/" tabindex="-1" aria-hidden="true"><img src="assets/logos/picsart.svg" alt="">PicsArt</a>
-  <a class="tool" href="https://gemini.google.com/" tabindex="-1" aria-hidden="true"><img src="assets/logos/gemini.svg" alt="">Gemini</a>
-</div>
+        <span class="tool"><img src="assets/logos/canva.svg" alt="">Canva</span>
+        <span class="tool"><img src="assets/logos/capcut.svg" alt="">CapCut</span>
+        <span class="tool"><img src="assets/logos/chatgpt.svg" alt="">ChatGPT</span>
+        <span class="tool"><img src="assets/logos/picsart.svg" alt="">PicsArt</span>
+        <span class="tool"><img src="assets/logos/gemini.svg" alt="">Gemini</span>
+      </div>
     </div>
   </div>
 </section>
@@ -318,56 +228,4 @@
   </div>
 
 </section>
-</main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
-<script>
-(() => {
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const cards = Array.from(document.querySelectorAll('.home-categories .category-card'));
-  if (!reduced && finePointer) {
-    cards.forEach(card => {
-      let frame = 0;
-      card.addEventListener('pointermove', event => {
-        if (event.pointerType === 'touch') return;
-        const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width;
-        const y = (event.clientY - rect.top) / rect.height;
-        if (frame) cancelAnimationFrame(frame);
-        frame = requestAnimationFrame(() => {
-          card.style.setProperty('--px', (x * 100).toFixed(1) + '%');
-          card.style.setProperty('--py', (y * 100).toFixed(1) + '%');
-          card.style.setProperty('--ry', ((x - .5) * 12).toFixed(2) + 'deg');
-          card.style.setProperty('--rx', ((.5 - y) * 10).toFixed(2) + 'deg');
-          card.classList.add('is-pointed');
-        });
-      }, { passive: true });
-      card.addEventListener('pointerleave', () => {
-        if (frame) cancelAnimationFrame(frame);
-        card.style.setProperty('--rx', '0deg');
-        card.style.setProperty('--ry', '0deg');
-        card.classList.remove('is-pointed');
-      });
-      card.addEventListener('blur', () => {
-        card.style.setProperty('--rx', '0deg');
-        card.style.setProperty('--ry', '0deg');
-        card.classList.remove('is-pointed');
-      });
-    });
-  }
-  const focus = document.getElementById('focus-rotator');
-  const phrases = ['Visual storytelling', 'Social media strategy', 'Short-form video', 'Creative content'];
-  if (focus && !reduced) {
-    let index = 0;
-    window.setInterval(() => {
-      focus.classList.add('is-changing');
-      window.setTimeout(() => {
-        index = (index + 1) % phrases.length;
-        focus.textContent = phrases[index];
-        focus.classList.remove('is-changing');
-      }, 220);
-    }, 2600);
-  }
-})();
-</script>
-
-</body></html>
+</main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
