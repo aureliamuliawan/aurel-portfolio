@@ -5,34 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Education video portfolio by Aurelia Muliawan.">
   <title>Education | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=education-gallery-20261222">
+  <link rel="stylesheet" href="style.css?v=education-gallery-20261222-b">
   <style>
     :root{--eg-rose:#ad6982;--eg-ink:#49343d;--eg-muted:#907985;--eg-line:#ead7de}
     body{background:radial-gradient(ellipse at 50% 0%,#fff 0%,#fffaf9 54%,#faeef2 100%)}
-    .eg-wrap{max-width:1370px;margin:auto;padding:26px clamp(20px,5vw,70px) 76px}
-    .eg-back{display:inline-flex;align-items:center;gap:9px;margin:2px 0 24px;color:#a96881;font-size:11px;font-weight:700;letter-spacing:.07em;transition:transform .2s}
+    .eg-wrap{max-width:1420px;margin:auto;padding:26px clamp(20px,5vw,70px) 78px}
+    .eg-back{display:inline-flex;align-items:center;gap:9px;margin:2px 0 26px;color:#a96881;font-size:10px;font-weight:700;letter-spacing:.14em;transition:transform .2s}
     .eg-back:hover{transform:translateX(-4px)}
-    .eg-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:16px 0 25px;border-bottom:1px solid var(--eg-line)}
-    .eg-head .eyebrow{font-size:9px;letter-spacing:.2em;color:#ad7188;font-weight:700}
-    .eg-head h1{font:500 clamp(43px,6vw,74px)/.98 Georgia,serif;letter-spacing:-.055em;color:var(--eg-ink);margin:10px 0 0}
+    .eg-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:13px 0 24px;border-bottom:1px solid var(--eg-line)}
+    .eg-head .eyebrow{font-size:9px;letter-spacing:.22em;color:#ad7188;font-weight:700}
+    .eg-head h1{font:500 clamp(48px,6.2vw,78px)/.98 Georgia,serif;letter-spacing:-.06em;color:var(--eg-ink);margin:10px 0 0}
     .eg-head h1 em{color:var(--eg-rose);font-weight:500}
-    .eg-count{display:flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid #ead8df;border-radius:30px;background:rgba(255,255,255,.7);color:#987b88;font-size:9px;letter-spacing:.14em;white-space:nowrap}
-    .eg-count strong{color:#ad6982;font-size:13px}
-    .eg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px;margin-top:30px}
-    .eg-card{min-width:0;position:relative;padding:11px;border:1px solid rgba(234,215,222,.95);border-radius:23px;background:rgba(255,255,255,.74);box-shadow:0 12px 33px rgba(116,74,91,.07);transition:transform .28s ease,box-shadow .28s ease}
-    .eg-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(116,74,91,.13)}
+    .eg-count{display:flex;align-items:center;gap:10px;padding:11px 15px;border:1px solid #ead8df;border-radius:30px;background:rgba(255,255,255,.78);box-shadow:0 5px 18px #75465509;color:#987b88;font-size:9px;letter-spacing:.16em;white-space:nowrap}
+    .eg-count strong{color:#ad6982;font-size:14px;letter-spacing:.08em}
+    .eg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:31px}
+    .eg-card{min-width:0;position:relative;padding:10px;border:1px solid rgba(234,215,222,.98);border-radius:23px;background:rgba(255,255,255,.82);box-shadow:0 13px 34px rgba(116,74,91,.075);transition:transform .28s ease,box-shadow .28s ease}
+    .eg-card:hover{transform:translateY(-5px);box-shadow:0 21px 42px rgba(116,74,91,.14)}
     .eg-video-shell{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:16px;background:linear-gradient(155deg,#f8e7ed,#ead2dc 55%,#d9b8c7)}
     .eg-video-shell:before{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.45);border-radius:16px;pointer-events:none;z-index:2}
     .eg-video{display:block;width:100%;height:100%;object-fit:cover;background:#f1e2e8}
-    .eg-video::-webkit-media-controls-panel{background:linear-gradient(transparent,rgba(48,34,41,.52))}
-    .eg-top-label{position:absolute;left:13px;top:13px;z-index:3;padding:7px 10px;border:1px solid rgba(255,255,255,.72);border-radius:30px;background:rgba(255,250,251,.75);backdrop-filter:blur(10px);color:#8e596f;font-size:8px;font-weight:700;letter-spacing:.14em;pointer-events:none}
+    .eg-top-label{position:absolute;left:13px;top:13px;z-index:3;padding:7px 10px;border:1px solid rgba(255,255,255,.78);border-radius:30px;background:rgba(255,250,251,.78);backdrop-filter:blur(10px);color:#8e596f;font-size:8px;font-weight:700;letter-spacing:.15em;pointer-events:none}
     .eg-bottom{display:flex;justify-content:space-between;align-items:center;padding:14px 7px 5px;color:#9b7f8b}
-    .eg-bottom strong{font-size:10px;letter-spacing:.16em;color:#a86680}
-    .eg-bottom span{font-size:9px;letter-spacing:.12em}
-    .eg-empty{grid-column:1/-1;min-height:250px;display:grid;place-items:center;border:1px solid var(--eg-line);border-radius:23px;background:#fff8fa;color:#9c7d89;font:italic 19px Georgia,serif}
-    .eg-status{margin:24px 0 0;text-align:center;color:#ac929c;font:italic 13px Georgia,serif}
-    @media(max-width:900px){.eg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}}
-    @media(max-width:560px){.eg-wrap{padding:20px 14px 55px}.eg-head{align-items:start;flex-direction:column}.eg-head h1{font-size:51px}.eg-grid{grid-template-columns:1fr;gap:18px;max-width:390px;margin:22px auto 0}.eg-card{padding:9px}.eg-count{padding:8px 12px}}
+    .eg-bottom strong{font-size:9px;letter-spacing:.18em;color:#a86680}
+    .eg-bottom span{font-size:9px;letter-spacing:.13em}
+    .eg-empty{grid-column:1/-1;min-height:260px;display:grid;place-items:center;border:1px solid var(--eg-line);border-radius:23px;background:#fff8fa;color:#9c7d89;font:italic 19px Georgia,serif}
+    .eg-status{margin:25px 0 0;text-align:center;color:#ac929c;font:italic 13px Georgia,serif}
+    @media(max-width:940px){.eg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+    @media(max-width:560px){.eg-wrap{padding:20px 14px 55px}.eg-head{align-items:start;flex-direction:column;gap:17px}.eg-head h1{font-size:55px}.eg-grid{grid-template-columns:1fr;gap:18px;max-width:390px;margin:22px auto 0}.eg-card{padding:9px}.eg-count{padding:9px 13px}}
     @media(prefers-reduced-motion:reduce){.eg-card,.eg-back{transition:none}}
   </style>
 </head>
@@ -55,65 +54,79 @@
         <div class="eyebrow">SELECTED WORKS / 01</div>
         <h1>Education<em>.</em></h1>
       </div>
-      <div class="eg-count"><strong id="eg-count">05</strong> VIDEO WORKS</div>
+      <div class="eg-count"><strong id="eg-count">09</strong> SELECTED VIDEOS</div>
     </section>
 
     <section class="eg-grid" id="eg-grid" aria-label="Education video gallery">
       <article class="eg-card">
         <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 01</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/WhatsApp%20Video%202026-12-01%20at%2009.23.26.mp4"></video></div>
-        <div class="eg-bottom"><strong>EDUCATION</strong><span>01 / 06</span></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>01 / 09</span></div>
       </article>
       <article class="eg-card">
         <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 02</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(1).mp4"></video></div>
-        <div class="eg-bottom"><strong>EDUCATION</strong><span>02 / 06</span></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>02 / 09</span></div>
       </article>
       <article class="eg-card">
         <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 03</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(2).mp4"></video></div>
-        <div class="eg-bottom"><strong>EDUCATION</strong><span>03 / 06</span></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>03 / 09</span></div>
       </article>
       <article class="eg-card">
         <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 04</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(3).mp4"></video></div>
-        <div class="eg-bottom"><strong>EDUCATION</strong><span>04 / 06</span></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>04 / 09</span></div>
       </article>
       <article class="eg-card">
         <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 05</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(9).mp4"></video></div>
-        <div class="eg-bottom"><strong>EDUCATION</strong><span>05 / 06</span></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>05 / 09</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 06</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/viuu.clinic_De-xNQ-yFbZ.mp4"></video></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>06 / 09</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 07</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/viuu.clinic_DeG-gevT1QB.mp4"></video></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>07 / 09</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 08</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/viuu.clinic_Deqv6yiTwkn.mp4"></video></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>08 / 09</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">EDUCATION / 09</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/education/viuu.clinic_DeyBFH6TXny.mp4"></video></div>
+        <div class="eg-bottom"><strong>EDUCATION</strong><span>09 / 09</span></div>
       </article>
     </section>
-    <p class="eg-status">A collection of selected educational video works ♡</p>
+    <p class="eg-status">Selected educational video works ♡</p>
   </main>
 
   <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
   <script>
     (function(){
-      const files = [
-        "WhatsApp Video 2026-12-01 at 09.23.26.mp4",
-        "WhatsApp Video 2026-12-01 at 09.23.26 (1).mp4",
-        "WhatsApp Video 2026-12-01 at 09.23.26 (2).mp4",
-        "WhatsApp Video 2026-12-01 at 09.23.26 (3).mp4",
-        "WhatsApp Video 2026-12-01 at 09.23.26 (9).mp4"
-      ];
-      const grid = document.getElementById("eg-grid");
-      const count = document.getElementById("eg-count");
-      const api = "https://api.github.com/repos/aureliamuliawan/aurel-portfolio/contents/assets/instagram-reels/education?ref=main";
+      const grid=document.getElementById("eg-grid");
+      const count=document.getElementById("eg-count");
+      const api="https://api.github.com/repos/aureliamuliawan/aurel-portfolio/contents/assets/instagram-reels/education?ref=main";
       function render(list){
-        const videos = list.filter(x=>x.name.toLowerCase().endsWith(".mp4")).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
-        if(!videos.length){
-          grid.innerHTML = '<div class="eg-empty">New works are on their way ♡</div>';
-          count.textContent = "00";
-          return;
-        }
-        count.textContent = String(videos.length).padStart(2,"0");
-        grid.innerHTML = videos.map((file,index)=>{
-          const src = file.download_url || ("assets/instagram-reels/education/"+file.name.split("/").map(encodeURIComponent).join("/"));
-          const number = String(index+1).padStart(2,"0");
-          return '<article class="eg-card"><div class="eg-video-shell"><span class="eg-top-label">EDUCATION / '+number+'</span><video class="eg-video" controls playsinline preload="metadata" src="'+src.replace(/"/g,"%22")+'"></video></div><div class="eg-bottom"><strong>EDUCATION</strong><span>'+number+' / '+String(videos.length).padStart(2,"0")+'</span></div></article>';
-        }).join("");
+        const videos=list.filter(x=>x.name&&x.name.toLowerCase().endsWith(".mp4")).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+        count.textContent=String(videos.length).padStart(2,"0");
+        if(!videos.length){grid.innerHTML='<div class="eg-empty">New works are on their way ♡</div>';return;}
+        grid.replaceChildren();
+        videos.forEach((file,index)=>{
+          const n=String(index+1).padStart(2,"0");
+          const card=document.createElement("article");card.className="eg-card";
+          const shell=document.createElement("div");shell.className="eg-video-shell";
+          const label=document.createElement("span");label.className="eg-top-label";label.textContent="EDUCATION / "+n;
+          const video=document.createElement("video");video.className="eg-video";video.controls=true;video.playsInline=true;video.preload="metadata";
+          video.src=file.download_url||("assets/instagram-reels/education/"+encodeURIComponent(file.name));
+          shell.append(label,video);
+          const bottom=document.createElement("div");bottom.className="eg-bottom";
+          const kind=document.createElement("strong");kind.textContent="EDUCATION";
+          const order=document.createElement("span");order.textContent=n+" / "+String(videos.length).padStart(2,"0");
+          bottom.append(kind,order);card.append(shell,bottom);grid.append(card);
+        });
       }
       fetch(api,{headers:{"Accept":"application/vnd.github+json"}})
         .then(response=>{if(!response.ok)throw new Error("Gallery listing unavailable");return response.json();})
         .then(render)
-        .catch(()=>render(files.map(name=>({name,download_url:""}))));
+        .catch(()=>{});
     })();
   </script>
 </body>
