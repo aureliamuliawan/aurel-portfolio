@@ -31,6 +31,36 @@
 .footer{padding:14px;text-align:center;color:#9a858d;font-size:11px}.footer span{color:var(--rose)}
 @media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column}.home-wrap{min-height:auto}.home-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.category-card{min-height:190px}.stats{gap:35px}}
 @media(max-width:540px){.site-header nav{gap:12px 17px}.site-header nav a{font-size:12px}.home-categories{gap:11px}.category-card{min-height:165px;padding:17px;border-radius:15px}.category-number{top:14px;left:16px}.category-icon{top:38px;left:16px;font-size:32px}.category-card h2{font-size:19px}.category-card p{font-size:11px}.stats{gap:20px}.stat span{font-size:11px}.tool{font-size:12px;padding:8px 13px}}
+
+/* Tall portrait decks inspired by the reference portfolio */
+.home-wrap{max-width:1480px;min-height:calc(100vh - 90px);padding:30px clamp(24px,4vw,64px) 22px;justify-content:flex-start}
+.home-intro{text-align:left;width:100%;margin:0 auto 26px}
+.home-intro h1{font-size:clamp(46px,5vw,70px);letter-spacing:-.035em}
+.home-intro .lead{margin:0;font-size:15px}
+.home-categories{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px);align-items:center;max-width:1180px;margin:0 auto;width:100%;padding:8px 0 20px}
+.category-card{height:clamp(300px,43vh,390px);min-height:300px;padding:24px 20px 25px;border:1px solid #e8cbd5;border-radius:24px;display:flex;justify-content:flex-end;isolation:isolate;position:relative;overflow:hidden;box-shadow:0 18px 35px #75465518;transition:transform .35s ease,box-shadow .35s ease}
+.category-card:nth-child(1){transform:rotate(-2deg) translateY(10px)}
+.category-card:nth-child(2){transform:rotate(1.5deg) translateY(-2px)}
+.category-card:nth-child(3){transform:rotate(-1deg) translateY(-13px)}
+.category-card:nth-child(4){transform:rotate(2deg) translateY(4px)}
+.category-card:hover{transform:translateY(-15px) rotate(0deg) scale(1.025);box-shadow:0 22px 42px #7546552a}
+.card-about{background:linear-gradient(155deg,#f9e8ed,#edcbd8)}
+.card-video{background:linear-gradient(155deg,#f9e9e5,#efcfca)}
+.card-design{background:linear-gradient(155deg,#f2e9f4,#dfcddd)}
+.card-project{background:linear-gradient(155deg,#fbf0e4,#edd9cc)}
+.card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center 48%;padding:12px 7px 34px;z-index:0}
+.category-card:after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(180deg,transparent 0%,rgba(255,249,249,.12) 20%,rgba(255,249,249,.96) 100%);z-index:1;pointer-events:none}
+.category-number{z-index:2;top:17px;left:18px;background:#fff9f8d9;border:1px solid #fff;border-radius:30px;padding:7px 10px;color:#9d6178;font-size:10px}
+.category-card h2,.category-card p,.card-arrow{position:relative;z-index:2}
+.category-card h2{font-size:clamp(20px,1.8vw,27px);margin:0 0 7px}
+.category-card p{font-size:12px;max-width:90%;line-height:1.5}
+.card-arrow{right:auto;bottom:auto;position:absolute;right:18px;bottom:19px;background:#fff9f8;border-radius:50%;width:31px;height:31px;display:grid;place-items:center}
+.stats{margin:clamp(20px,3vh,32px) 0 18px;gap:clamp(42px,8vw,110px)}
+.tools{margin-top:8px}
+.home-footnote{margin-top:12px}
+@media(max-width:850px){.home-wrap{min-height:auto}.home-intro{text-align:center}.home-intro .lead{margin:0 auto}.home-categories{grid-template-columns:repeat(2,minmax(0,1fr));max-width:650px}.category-card{height:320px}.category-card:nth-child(n){transform:none}.category-card:hover{transform:translateY(-7px)}}
+@media(max-width:520px){.home-categories{gap:12px}.category-card{height:250px;min-height:250px;padding:15px;border-radius:17px}.card-photo{padding:10px 4px 30px}.category-card h2{font-size:18px}.category-card p{font-size:10px}.category-number{top:12px;left:12px}.stats{gap:15px}.stat strong{font-size:25px}.stat span{font-size:10px}}
+
 </style></head><body>
 <header class="site-header"><a class="brand" href="index.html">Aurelia <span>Muliawan</span></a><nav>
 <a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
