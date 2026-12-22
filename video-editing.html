@@ -3,22 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Instagram Reels by Aurelia Muliawan.">
-  <title>Instagram Reels | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=reels-categories-20261222">
+  <meta name="description" content="Video editing portfolio by Aurelia Muliawan.">
+  <title>Video Editing | Aurelia Muliawan</title>
+  <link rel="stylesheet" href="style.css?v=video-categories-20261222">
   <style>
-    .reel-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
-    .reel-category{position:relative;min-height:255px;padding:25px 24px 24px;border:1px solid #ecd6df;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#fbf0f3 100%);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
-    a.reel-category:hover{transform:translateY(-5px);box-shadow:0 15px 32px #75465518}
-    .reel-category:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #e8cbd5;border-radius:50%;top:-104px;right:-62px;opacity:.7}
-    .reel-category .reel-index{position:absolute;top:20px;left:22px;font-size:10px;letter-spacing:.15em;color:#a56e82}
-    .reel-category .reel-icon{position:absolute;top:55px;left:23px;font:italic 46px Georgia,serif;color:#bd8097;opacity:.8}
-    .reel-category h2{position:relative;font:500 clamp(23px,2.2vw,30px) Georgia,serif;margin:0 0 8px;color:#49343d}
-    .reel-category p{position:relative;max-width:270px;margin:0;color:#856f78;font-size:12px;line-height:1.75}
-    .reel-category .reel-link{position:absolute;right:20px;bottom:20px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#a95773;font-size:17px}
-    .reel-category.soon{background:linear-gradient(145deg,#fffdfa 0%,#f7f0eb 100%);opacity:.78}
-    .soon-label{position:absolute;top:19px;right:19px;padding:6px 9px;border:1px solid #eadbd4;border-radius:30px;background:#fffaf7;color:#a17f72;font-size:8px;font-weight:700;letter-spacing:.12em}
-    @media(max-width:760px){.reel-categories{grid-template-columns:1fr}.reel-category{min-height:210px}}
+    .category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+    .category-tile{position:relative;min-height:300px;padding:28px;border:1px solid #ead3dc;border-radius:23px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+    .category-tile:before{content:"";position:absolute;width:205px;height:205px;border:1px solid rgba(169,87,115,.2);border-radius:50%;top:-125px;right:-75px}
+    .category-tile:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(169,87,115,.15);border-radius:50%;bottom:-105px;left:-65px}
+    .category-tile h2{position:relative;z-index:1;margin:0;color:#49343d;font:500 clamp(25px,2.5vw,34px) Georgia,serif}
+    .category-tile:hover{transform:translateY(-6px);box-shadow:0 16px 34px #75465518}
+    .education-tile{background:linear-gradient(145deg,#f9e9ee,#efd5df)}
+    .entertainment-tile{background:linear-gradient(145deg,#f5edf6,#e8ddec)}
+    .promotion-tile{background:linear-gradient(145deg,#fbf0e6,#f1ddcf)}
+    @media(max-width:760px){.category-grid{grid-template-columns:1fr;gap:14px}.category-tile{min-height:190px}}
   </style>
 </head>
 <body>
@@ -35,35 +33,12 @@
 
   <main class="wrap">
     <div class="page-intro">
-      <div class="eyebrow">SELECTED WORKS / 01</div>
-      <h1>Instagram <em>Reels.</em></h1>
-      <p class="lead">A collection of short-form videos, grouped by the kind of content they bring to the audience.</p>
+      <h1>Video <em>Editing.</em></h1>
     </div>
-
-    <section class="reel-categories" aria-label="Instagram Reels categories">
-      <a class="reel-category" href="education.html">
-        <span class="reel-index">01 — CONTENT CATEGORY</span>
-        <span class="reel-icon">Ed.</span>
-        <h2>Education</h2>
-        <p>Informative Reels that share knowledge, tips, and useful insights.</p>
-        <span class="reel-link" aria-hidden="true">↗</span>
-      </a>
-
-      <article class="reel-category soon">
-        <span class="reel-index">02 — CONTENT CATEGORY</span>
-        <span class="soon-label">COMING SOON</span>
-        <span class="reel-icon">Pr.</span>
-        <h2>Promotion</h2>
-        <p>Campaign and promotional Reels created to introduce products, services, and offers.</p>
-      </article>
-
-      <article class="reel-category soon">
-        <span class="reel-index">03 — CONTENT CATEGORY</span>
-        <span class="soon-label">COMING SOON</span>
-        <span class="reel-icon">En.</span>
-        <h2>Entertainment</h2>
-        <p>Creative and engaging Reels made to entertain and connect with the audience.</p>
-      </article>
+    <section class="category-grid" aria-label="Video editing categories">
+      <a class="category-tile education-tile" href="education.html"><h2>Education</h2></a>
+      <a class="category-tile entertainment-tile" href="entertainment.html"><h2>Entertainment</h2></a>
+      <a class="category-tile promotion-tile" href="promotion.html"><h2>Promotion</h2></a>
     </section>
   </main>
 
