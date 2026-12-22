@@ -50,11 +50,30 @@
 .about-footnote{margin:24px 0 0;text-align:center;color:#a17e8b;font:italic 15px 'Playfair Display',serif}
 @media(max-width:900px){.about-dashboard{grid-template-columns:1fr 1fr}.about-column:first-child{grid-row:span 2}}
 @media(max-width:620px){.about-intro{padding:38px 0 25px}.about-dashboard{grid-template-columns:1fr}.about-column:first-child{grid-row:auto}.about-panel{padding:21px 18px}.about-panel-heading h2{font-size:22px}}
+
+/* Gentle hover feedback and animated proficiency bars */
+.about-panel{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.about-panel:hover{transform:translateY(-3px);border-color:#e3c5d0;box-shadow:0 13px 30px rgba(169,87,115,.09)}
+.about-job{border-radius:12px;transition:background .22s ease,transform .22s ease}
+.about-job:hover{background:#fff8fa;transform:translateX(3px)}
+.about-tag{transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.about-tag:hover{transform:translateY(-2px);background:#fceef3;border-color:#dfb9c7}
+.tool-item{padding:6px 7px;border-radius:12px;transition:background .2s ease,transform .2s ease}
+.tool-item:hover{background:#fff8fa;transform:translateX(3px)}
+.tool-fill,.language-fill{transform:scaleX(0);transform-origin:left;animation:aboutBarGrow 1s cubic-bezier(.2,.75,.25,1) forwards}
+.tool-item:nth-child(2) .tool-fill{animation-delay:.08s}
+.tool-item:nth-child(3) .tool-fill{animation-delay:.16s}
+.tool-item:nth-child(4) .tool-fill{animation-delay:.24s}
+.tool-item:nth-child(5) .tool-fill{animation-delay:.32s}
+@keyframes aboutBarGrow{to{transform:scaleX(1)}}
+.about-panel:focus-within{border-color:#d9afbd;box-shadow:0 0 0 3px #f8e9ee}
+@media(prefers-reduced-motion:reduce){.about-panel,.about-job,.about-tag,.tool-item{transition:none!important}.tool-fill,.language-fill{animation:none;transform:none}}
+
 </style>
 </head>
 <body>
 <header class="site-header">
-<a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a>
+<a class="brand" href="index.html">PORTFOLIO <span>· 2026</span></a>
 <nav>
 <a href="index.html">Home</a>
 <a href="about.html" class="active">About Me</a>
@@ -66,9 +85,9 @@
 
 <main class="wrap">
 <section class="about-intro">
-<div class="eyebrow">A little introduction</div>
+<div class="eyebrow">A little about me</div>
 <h1>About <em>Me.</em></h1>
-<p class="intro-copy">A Communication Science graduate with hands-on experience in social media and digital content. Skilled in social media management, content planning, copywriting, graphic design, and video editing. I enjoy creating purposeful content that connects with audiences and supports brand goals.</p>
+<p class="intro-copy">I’m a Communication Science graduate from Atma Jaya who enjoys the hands-on side of digital marketing. I like taking an idea from the planning stage to the final post—finding the right angle, writing the copy, designing the visuals, and editing short videos. So far, I’ve worked on content for property and beauty brands, and I also support the digital and creative side of my family’s dessert business.</p>
 </section>
 
 <section class="about-dashboard" aria-label="About Aurelia">
@@ -183,7 +202,7 @@
 <div class="about-panel-heading"><span class="about-panel-number">05</span><h2>Language</h2></div>
 <div class="language-list">
 <div>
-<div class="language-top"><span class="language-name">Indonesia</span><span class="language-level">Native</span><span class="language-score">100%</span></div>
+<div class="language-top"><span class="language-name">Indonesian</span><span class="language-level">Native</span><span class="language-score">100%</span></div>
 <div class="language-track"><div class="language-fill" style="--score:100%"></div></div>
 </div>
 <div>
