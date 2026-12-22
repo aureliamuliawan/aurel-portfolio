@@ -36,21 +36,7 @@
 .slide-dot:focus-visible,.carousel-arrow:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
 .single-post{font-size:10px;color:#9b8790;letter-spacing:.08em}
 .gallery-note{padding:16px 19px;border:1px dashed #e4cbd4;border-radius:14px;color:var(--muted);font-size:11px;line-height:1.8;background:rgba(255,255,255,.55);margin-top:27px}
-.branding-placeholder{padding:28px 30px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(135deg,#fff 0%,#fff8fa 100%)}
-.branding-placeholder-lead{margin:0 0 18px;color:var(--muted);font:italic 18px 'Playfair Display',serif}
-.branding-tags{display:flex;flex-wrap:wrap;gap:9px}
-.branding-tags span{display:inline-flex;padding:9px 13px;border:1px solid #eed9e1;border-radius:30px;background:#fff;color:#80596a;font-size:10px;letter-spacing:.05em}
-
-.branding-project{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:26px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 28px rgba(169,87,115,.06)}
-.branding-art{aspect-ratio:4/5;border-radius:13px;background:linear-gradient(155deg,#f8eee5 0%,#f2dfd0 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;color:#713d28;box-shadow:inset 0 0 0 1px rgba(113,61,40,.14)}
-.branding-art .brand-mark{font:italic 54px/1 Georgia,serif;letter-spacing:-.08em;border-bottom:1px solid rgba(113,61,40,.4);padding:0 18px 9px}
-.branding-art .brand-sub{font-size:8px;letter-spacing:.28em;margin:8px 0 48px}
-.branding-art .menu-season{font:italic 29px/1.15 Georgia,serif;margin-bottom:8px}
-.branding-art .menu-type{font-size:10px;letter-spacing:.24em;text-transform:uppercase}
-.branding-project-copy .feed-type{justify-content:flex-start}
-.branding-project-copy h3{font:500 clamp(25px,3vw,34px)/1.2 'Playfair Display',serif;margin:12px 0;color:var(--ink)}
-.branding-project-copy p{font-size:13px;line-height:1.8;color:var(--muted);margin:0;max-width:600px}
-@media(max-width:600px){.branding-project{grid-template-columns:1fr;padding:15px}.branding-art{max-width:300px;width:100%;margin:auto}}
+@media(max-width:600px){}
 
 @media(max-width:920px){.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.design-intro{padding:38px 0 26px}.gallery-section{margin:36px 0 50px}.gallery-heading{align-items:flex-start;flex-direction:column}.feed-grid{grid-template-columns:1fr;gap:17px}.feed-info{padding:16px}.feed-info p{min-height:0}.carousel-arrow{width:34px;height:34px}}
@@ -103,14 +89,11 @@ const projects = [
   {section:"campaign",title:"5 Things You Can’t Replace with Kimpul",kind:"Campaign & promotion",description:"A humorous campaign that leads into a treatment promotion.",slides:["viuu-12-kimpul-1-cover.jpg","viuu-12-kimpul-2-pacar.jpg","viuu-12-kimpul-3-perawatan.jpg","viuu-12-kimpul-4-meeting.jpg","viuu-12-kimpul-5-jamtidur.jpg","viuu-12-kimpul-6-diskon.jpg"]},
   {section:"campaign",title:"VIU.U Meme Series",kind:"Entertainment campaign",description:"Light-hearted meme content created for the clinic's social media.",slides:["viuu-16-meme-1.jpg","viuu-16-meme-2.jpg","viuu-16-meme-3.jpg","viuu-16-meme-4.jpg","viuu-16-meme-5.jpg","viuu-16-meme-6.jpg"]},
   {section:"campaign",title:"Will You…",kind:"Engagement campaign",description:"An interactive social media carousel concept.",slides:["viuu-19-willyou-1.jpg","viuu-19-willyou-2.jpg","viuu-19-willyou-3.jpg","viuu-19-willyou-4.jpg"]},
-
-  // Brand Identity & Collateral projects will be added here as source files are provided.
 ];
 
 const sections = [
   {id:"education",eyebrow:"01 / Informative content",title:"Education",description:"Educational feeds, skin knowledge, and treatment information."},
   {id:"campaign",eyebrow:"02 / Brand communication",title:"Campaign & Promotion",description:"Campaign concepts, entertainment-led content, and promotional visuals."},
-  {id:"branding",eyebrow:"03 / Brand identity & collateral",title:"Brand Identity & Collateral",description:"Logo design, business cards, catering menus, packaging, and other print-ready designs."}
 ];
 
 const basePath="assets/img/graphic-design/";
@@ -225,12 +208,8 @@ sections.forEach(section=>{
     grid.className="feed-grid";
     group.forEach((project,i)=>grid.appendChild(makeCard(project,i)));
     sectionEl.append(heading,grid);
-  }else if(section.id==="branding"){
-    const empty=document.createElement("div");
-    empty.className="branding-project";
-    empty.innerHTML='<div class="branding-art" role="img" aria-label="AMORE Christmas Edition cheesecake menu project cover"><div class="brand-mark">A</div><div class="brand-sub">AMORÈ · CAKES &amp; DESSERTS</div><div class="menu-season">Christmas Edition</div><div class="menu-type">Cheesecake Menu</div></div><div class="branding-project-copy"><div class="feed-type"><span>MENU DESIGN · PRINT COLLATERAL</span></div><h3>AMORÈ — Christmas Edition Cheesecake Menu</h3><p>A seasonal product menu designed for AMORÈ Cakes & Desserts, presenting the cheesecake range and pricing in a coordinated festive layout.</p></div>';
-    sectionEl.append(heading,empty);
   }
+  sectionRoot.appendChild(sectionEl);
   sectionRoot.appendChild(sectionEl);
 });
 </script>
