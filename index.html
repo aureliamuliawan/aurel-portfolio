@@ -26,7 +26,7 @@
 .stats{display:flex;justify-content:center;gap:clamp(45px,9vw,130px);margin:clamp(25px,4vh,42px) 0 20px;text-align:center}
 .stat strong{display:block;font:600 clamp(25px,3vw,38px) Georgia,serif;color:var(--rose);margin-bottom:7px}.stat span{font-size:14px;color:#806e75}
 .tools{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.tool{border:1px solid #eadde1;border-radius:30px;padding:10px 19px;background:#fffdfd;color:#77656d;font-size:14px}
+.tool{border:1px solid #eadde1;border-radius:30px;padding:10px 19px;background:#fffdfd;color:#77656d;font-size:14px}.tool{display:inline-flex;align-items:center;gap:9px}.tool img{width:23px;height:23px;object-fit:contain;display:block;flex:0 0 23px}
 .home-footnote{text-align:center;color:#9a7a86;font:italic 14px Georgia,serif;margin:17px 0 0}
 .footer{padding:14px;text-align:center;color:#9a858d;font-size:11px}.footer span{color:var(--rose)}
 @media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column}.home-wrap{min-height:auto}.home-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.category-card{min-height:190px}.stats{gap:35px}}
@@ -137,7 +137,13 @@
 <a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
 </section>
 <section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
-<div class="tools"><span class="tool">◉ Canva</span><span class="tool">⌁ CapCut</span><span class="tool">◎ ChatGPT</span><span class="tool">◉ PicsArt</span><span class="tool">▣ InShot</span></div>
+<div class="tools" aria-label="Creative tools">
+  <span class="tool"><img src="assets/logos/canva.svg" alt="Canva logo">Canva</span>
+  <span class="tool"><img src="assets/logos/capcut.svg" alt="CapCut logo">CapCut</span>
+  <span class="tool"><img src="assets/logos/chatgpt.svg" alt="ChatGPT logo">ChatGPT</span>
+  <span class="tool"><img src="assets/logos/picsart.svg" alt="Picsart logo">PicsArt</span>
+  <span class="tool"><img src="assets/logos/gemini.svg" alt="Google Gemini logo">Gemini</span>
+</div>
 <p class="home-footnote">Choose a category to explore ♡</p>
 <section class="contact-panel" aria-label="Contact Aurelia">
   <div class="contact-heading"><span class="eyebrow">LET'S CONNECT</span><h2>Have a project in mind?</h2><p>Feel free to reach out. I'd love to hear from you.</p></div>
