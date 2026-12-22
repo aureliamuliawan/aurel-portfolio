@@ -3,17 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Promotion video editing portfolio by Aurelia Muliawan.">
+  <meta name="description" content="Promotion video portfolio by Aurelia Muliawan.">
   <title>Promotion | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=promotion-20261222">
+  <link rel="stylesheet" href="style.css?v=promotion-gallery-20261222">
   <style>
-    .category-back{display:inline-block;margin:4px 0 26px;color:#a95773;font-size:12px}
-    .category-back:hover{transform:translateX(-3px)}
-    .category-heading{padding:38px 0 30px}
-    .category-heading h1{margin:0}
-    .empty-workspace{min-height:290px;margin-top:28px;border:1px solid #ead7df;border-radius:22px;background:linear-gradient(135deg,#fff 0%,#fbf0e6 100%);display:grid;place-items:center;overflow:hidden}
-    .empty-workspace span{font:italic 42px Georgia,serif;color:#b77c92;opacity:.6}
-    @media(max-width:600px){.category-heading{padding:25px 0}.empty-workspace{min-height:230px}}
+    :root{--eg-rose:#ad6982;--eg-ink:#49343d;--eg-muted:#907985;--eg-line:#ead7de}
+    body{background:radial-gradient(ellipse at 50% 0%,#fff 0%,#fffaf9 54%,#fbf0e6 100%)}
+    .eg-wrap{max-width:1420px;margin:auto;padding:26px clamp(20px,5vw,70px) 78px}
+    .eg-back{display:inline-flex;align-items:center;gap:9px;margin:2px 0 26px;color:#a96881;font-size:10px;font-weight:700;letter-spacing:.14em;transition:transform .2s}
+    .eg-back:hover{transform:translateX(-4px)}
+    .eg-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:13px 0 24px;border-bottom:1px solid var(--eg-line)}
+    .eg-head .eyebrow{font-size:9px;letter-spacing:.22em;color:#ad7188;font-weight:700}
+    .eg-head h1{font:500 clamp(48px,6.2vw,78px)/.98 Georgia,serif;letter-spacing:-.06em;color:var(--eg-ink);margin:10px 0 0}
+    .eg-head h1 em{color:var(--eg-rose);font-weight:500}
+    .eg-count{display:flex;align-items:center;gap:10px;padding:11px 15px;border:1px solid #ead8df;border-radius:30px;background:rgba(255,255,255,.78);box-shadow:0 5px 18px #75465509;color:#987b88;font-size:9px;letter-spacing:.16em;white-space:nowrap}
+    .eg-count strong{color:#ad6982;font-size:14px;letter-spacing:.08em}
+    .eg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:31px}
+    .eg-card{min-width:0;position:relative;padding:10px;border:1px solid rgba(234,215,222,.98);border-radius:23px;background:rgba(255,255,255,.82);box-shadow:0 13px 34px rgba(116,74,91,.075);transition:transform .28s ease,box-shadow .28s ease}
+    .eg-card:hover{transform:translateY(-5px);box-shadow:0 21px 42px rgba(116,74,91,.14)}
+    .eg-video-shell{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:16px;background:linear-gradient(155deg,#f9eee2,#efd7c7 55%,#dcb9aa)}
+    .eg-video-shell:before{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.45);border-radius:16px;pointer-events:none;z-index:2}
+    .eg-video{display:block;width:100%;height:100%;object-fit:cover;background:#f1e2e8}
+    .eg-top-label{position:absolute;left:13px;top:13px;z-index:3;padding:7px 10px;border:1px solid rgba(255,255,255,.78);border-radius:30px;background:rgba(255,250,251,.78);backdrop-filter:blur(10px);color:#8e596f;font-size:8px;font-weight:700;letter-spacing:.15em;pointer-events:none}
+    .eg-bottom{display:flex;justify-content:space-between;align-items:center;padding:14px 7px 5px;color:#9b7f8b}
+    .eg-bottom strong{font-size:9px;letter-spacing:.18em;color:#a86680}
+    .eg-bottom span{font-size:9px;letter-spacing:.13em}
+    .eg-empty{grid-column:1/-1;min-height:260px;display:grid;place-items:center;border:1px solid var(--eg-line);border-radius:23px;background:#fff8fa;color:#9c7d89;font:italic 19px Georgia,serif}
+    .eg-status{margin:25px 0 0;text-align:center;color:#ac929c;font:italic 13px Georgia,serif}
+    @media(max-width:940px){.eg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+    @media(max-width:560px){.eg-wrap{padding:20px 14px 55px}.eg-head{align-items:start;flex-direction:column;gap:17px}.eg-head h1{font-size:55px}.eg-grid{grid-template-columns:1fr;gap:18px;max-width:390px;margin:22px auto 0}.eg-card{padding:9px}.eg-count{padding:9px 13px}}
+    @media(prefers-reduced-motion:reduce){.eg-card,.eg-back{transition:none}}
   </style>
 </head>
 <body>
@@ -27,11 +46,80 @@
       <a href="personal-project.html">Personal Project</a>
     </nav>
   </header>
-  <main class="wrap">
-    <a class="category-back" href="video-editing.html">← Video Editing</a>
-    <div class="page-intro category-heading"><h1>Promotion<em>.</em></h1></div>
-    <section class="empty-workspace" aria-label="Promotion portfolio gallery"><span>♡</span></section>
+
+  <main class="eg-wrap">
+    <a class="eg-back" href="video-editing.html">← VIDEO EDITING</a>
+    <section class="eg-head">
+      <div>
+        <div class="eyebrow">SELECTED WORKS / 03</div>
+        <h1>Promotion<em>.</em></h1>
+      </div>
+      <div class="eg-count"><strong id="eg-count">07</strong> SELECTED VIDEOS</div>
+    </section>
+
+    <section class="eg-grid" id="eg-grid" aria-label="Promotion video gallery">
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 01</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/viuu.clinic_DawlchszOp6.mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>01 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 02</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/viuu.clinic_Df1YOEgTIxY.mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>02 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 03</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/viuu.clinic_DfYpVH_zuQa.mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>03 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 04</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/viuu.clinic_DZT7d_VTL43.mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>04 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 05</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/viuu.clinic_DZYtK33SKe1.mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>05 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 06</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(7).mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>06 / 07</span></div>
+      </article>
+      <article class="eg-card">
+        <div class="eg-video-shell"><span class="eg-top-label">PROMOTION / 07</span><video class="eg-video" controls playsinline preload="metadata" src="assets/instagram-reels/promotion/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(10).mp4"></video></div>
+        <div class="eg-bottom"><strong>PROMOTION</strong><span>07 / 07</span></div>
+      </article>
+    </section>
+    <p class="eg-status">Selected promotional video works ♡</p>
   </main>
+
   <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
+  <script>
+    (function(){
+      const grid=document.getElementById("eg-grid");
+      const count=document.getElementById("eg-count");
+      const api="https://api.github.com/repos/aureliamuliawan/aurel-portfolio/contents/assets/instagram-reels/promotion?ref=main";
+      function render(list){
+        const items=list.filter(x=>x.name&&x.name.toLowerCase().endsWith(".mp4")).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+        count.textContent=String(items.length).padStart(2,"0");
+        if(!items.length){grid.innerHTML='<div class="eg-empty">New works are on their way ♡</div>';return;}
+        grid.replaceChildren();
+        items.forEach((file,index)=>{
+          const n=String(index+1).padStart(2,"0");
+          const card=document.createElement("article");card.className="eg-card";
+          const shell=document.createElement("div");shell.className="eg-video-shell";
+          const label=document.createElement("span");label.className="eg-top-label";label.textContent="PROMOTION / "+n;
+          const video=document.createElement("video");video.className="eg-video";video.controls=true;video.playsInline=true;video.preload="metadata";
+          video.src=file.download_url||("assets/instagram-reels/promotion/"+encodeURIComponent(file.name));
+          shell.append(label,video);
+          const bottom=document.createElement("div");bottom.className="eg-bottom";
+          const kind=document.createElement("strong");kind.textContent="PROMOTION";
+          const order=document.createElement("span");order.textContent=n+" / "+String(items.length).padStart(2,"0");
+          bottom.append(kind,order);card.append(shell,bottom);grid.append(card);
+        });
+      }
+      fetch(api,{headers:{"Accept":"application/vnd.github+json"}})
+        .then(response=>{if(!response.ok)throw new Error("Gallery listing unavailable");return response.json();})
+        .then(render)
+        .catch(()=>{});
+    })();
+  </script>
 </body>
 </html>
