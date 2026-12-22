@@ -1,1 +1,47 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Aurelia Muliawan — Creative Portfolio"><title>Aurelia Muliawan | Portfolio</title><link rel="stylesheet" href="style.css"></head><body><header class="site-header"><a class="brand" href="index.html">Aurelia <span>Muliawan</span></a><nav><a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header><main class="wrap home-wrap"><section class="home-intro"><div class="eyebrow">MY CREATIVE PORTFOLIO</div><h1>Hi, I'm <em>Aurelia.</em></h1><p class="lead">A little collection of my work, creativity, and things I love to make.</p></section><section class="home-categories" aria-label="Portfolio categories"><a class="category-card card-about" href="about.html"><span class="category-number">01</span><span class="category-icon">♡</span><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span></a><a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><span class="category-icon">▶</span><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span></a><a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><span class="category-icon">✳</span><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a><a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><span class="category-icon">✿</span><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a></section><p class="home-footnote">Choose a category to explore <span>♡</span></p></main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aurelia Muliawan — Creative Portfolio"><title>Aurelia Muliawan | Portfolio</title>
+<link rel="stylesheet" href="style.css?v=4">
+<style>
+:root{--rose:#b86f88;--ink:#49343d;--muted:#856f78;--cream:#fffaf9}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
+.site-header{width:100%;padding:22px clamp(24px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:25px;background:#fffaf9;border-bottom:1px solid #f0e2e6}
+.brand{font:600 27px Georgia,serif;color:#49343d;text-decoration:none;white-space:nowrap}.brand span{color:var(--rose)}
+.site-header nav{display:flex;align-items:center;gap:clamp(12px,2.2vw,32px);flex-wrap:wrap}
+.site-header nav a{font-size:15px;color:#76636b;text-decoration:none}.site-header nav a:hover,.site-header nav a.active{color:var(--rose)}
+.home-wrap{max-width:1280px;margin:0 auto;padding:clamp(28px,5vh,52px) clamp(24px,5vw,70px) 24px;min-height:calc(100vh - 85px);display:flex;flex-direction:column;justify-content:center}
+.home-intro{text-align:center;margin:0 auto clamp(24px,4vh,40px)}
+.eyebrow{font-size:11px;letter-spacing:.22em;font-weight:700;color:var(--rose)}
+.home-intro h1{font:500 clamp(43px,5vw,64px)/1.08 Georgia,serif;margin:12px 0 10px;color:#49343d}
+.home-intro h1 em{color:var(--rose);font-weight:500}
+.home-intro .lead{margin:0 auto;color:var(--muted);font-size:15px;line-height:1.7}
+.home-categories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.category-card{position:relative;min-height:clamp(175px,24vh,235px);padding:24px 22px;border-radius:20px;border:1px solid #edd6df;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;overflow:hidden;box-shadow:0 8px 22px #8d52640c;transition:transform .2s,box-shadow .2s}
+.category-card:hover{transform:translateY(-5px);box-shadow:0 15px 30px #8d526426}
+.card-about{background:linear-gradient(145deg,#f9e8ee,#f1d5df)}.card-video{background:linear-gradient(145deg,#f9eee7,#efd9cc)}.card-design{background:linear-gradient(145deg,#f0eaf5,#dfd2e9)}.card-project{background:linear-gradient(145deg,#faf2e2,#eee2c9)}
+.category-number{position:absolute;top:19px;left:22px;font-size:12px;letter-spacing:.16em;color:#936779}
+.category-icon{position:absolute;top:47px;left:21px;font:42px Georgia,serif;color:#b16d86}
+.category-card h2{font:500 clamp(20px,2vw,27px) Georgia,serif;color:#49343d;margin:0 0 8px}
+.category-card p{font-size:13px;color:#806a73;margin:0}.card-arrow{position:absolute;right:22px;bottom:20px;font-size:21px;color:#a85e7b}
+.stats{display:flex;justify-content:center;gap:clamp(45px,9vw,130px);margin:clamp(25px,4vh,42px) 0 20px;text-align:center}
+.stat strong{display:block;font:600 clamp(25px,3vw,38px) Georgia,serif;color:var(--rose);margin-bottom:7px}.stat span{font-size:14px;color:#806e75}
+.tools{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.tool{border:1px solid #eadde1;border-radius:30px;padding:10px 19px;background:#fffdfd;color:#77656d;font-size:14px}
+.home-footnote{text-align:center;color:#9a7a86;font:italic 14px Georgia,serif;margin:17px 0 0}
+.footer{padding:14px;text-align:center;color:#9a858d;font-size:11px}.footer span{color:var(--rose)}
+@media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column}.home-wrap{min-height:auto}.home-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.category-card{min-height:190px}.stats{gap:35px}}
+@media(max-width:540px){.site-header nav{gap:12px 17px}.site-header nav a{font-size:12px}.home-categories{gap:11px}.category-card{min-height:165px;padding:17px;border-radius:15px}.category-number{top:14px;left:16px}.category-icon{top:38px;left:16px;font-size:32px}.category-card h2{font-size:19px}.category-card p{font-size:11px}.stats{gap:20px}.stat span{font-size:11px}.tool{font-size:12px;padding:8px 13px}}
+</style></head><body>
+<header class="site-header"><a class="brand" href="index.html">Aurelia <span>Muliawan</span></a><nav>
+<a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
+<main class="home-wrap">
+<section class="home-intro"><div class="eyebrow">MY CREATIVE PORTFOLIO</div><h1>Hi, I'm <em>Aurelia.</em></h1><p class="lead">A little collection of my work, creativity, and things I love to make.</p></section>
+<section class="home-categories" aria-label="Portfolio categories">
+<a class="category-card card-about" href="about.html"><span class="category-number">01</span><span class="category-icon">♡</span><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><span class="category-icon">▶</span><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><span class="category-icon">✳</span><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
+<a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><span class="category-icon">✿</span><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
+</section>
+<section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
+<div class="tools"><span class="tool">◉ Canva</span><span class="tool">⌁ CapCut</span><span class="tool">◎ ChatGPT</span><span class="tool">◉ PicsArt</span><span class="tool">▣ InShot</span></div>
+<p class="home-footnote">Choose a category to explore ♡</p></main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
