@@ -36,6 +36,11 @@
 .slide-dot:focus-visible,.carousel-arrow:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
 .single-post{font-size:10px;color:#9b8790;letter-spacing:.08em}
 .gallery-note{padding:16px 19px;border:1px dashed #e4cbd4;border-radius:14px;color:var(--muted);font-size:11px;line-height:1.8;background:rgba(255,255,255,.55);margin-top:27px}
+.branding-placeholder{padding:28px 30px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(135deg,#fff 0%,#fff8fa 100%)}
+.branding-placeholder-lead{margin:0 0 18px;color:var(--muted);font:italic 18px 'Playfair Display',serif}
+.branding-tags{display:flex;flex-wrap:wrap;gap:9px}
+.branding-tags span{display:inline-flex;padding:9px 13px;border:1px solid #eed9e1;border-radius:30px;background:#fff;color:#80596a;font-size:10px;letter-spacing:.05em}
+
 @media(max-width:920px){.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.design-intro{padding:38px 0 26px}.gallery-section{margin:36px 0 50px}.gallery-heading{align-items:flex-start;flex-direction:column}.feed-grid{grid-template-columns:1fr;gap:17px}.feed-info{padding:16px}.feed-info p{min-height:0}.carousel-arrow{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){.feed-card,.carousel-arrow,.slide-dot{transition:none}}
@@ -88,17 +93,13 @@ const projects = [
   {section:"campaign",title:"VIU.U Meme Series",kind:"Entertainment campaign",description:"Light-hearted meme content created for the clinic's social media.",slides:["viuu-16-meme-1.jpg","viuu-16-meme-2.jpg","viuu-16-meme-3.jpg","viuu-16-meme-4.jpg","viuu-16-meme-5.jpg","viuu-16-meme-6.jpg"]},
   {section:"campaign",title:"Will You…",kind:"Engagement campaign",description:"An interactive social media carousel concept.",slides:["viuu-19-willyou-1.jpg","viuu-19-willyou-2.jpg","viuu-19-willyou-3.jpg","viuu-19-willyou-4.jpg"]},
 
-  // Other brand work
-  {section:"other",title:"Harcourts Viva Pluit",kind:"Real estate social media",description:"Property and home-related social media designs.",slides:["harcourts-01-tembok-retak.jpg","harcourts-02-grand-slipi.jpg","harcourts-03-taman-alfa.jpg","harcourts-04-material-rumah.jpg"]},
-  {section:"other",title:"Home By Order",kind:"Real estate social media",description:"Property content and visual communication for Home By Order.",slides:["homebyorder-01-citra-garden.jpg","homebyorder-02-metland-puri.jpg"]},
-  {section:"other",title:"Fashion Feed",kind:"Social media design",description:"A selected fashion-themed feed design.",slides:["../feeds/fashion-feed.jpg"]},
-  {section:"other",title:"Macaroon Feed",kind:"Social media design",description:"A selected dessert-themed feed design.",slides:["../feeds/macaroon-feed.jpg"]}
+  // Branding & Print Design projects will be added here as source files are provided.
 ];
 
 const sections = [
   {id:"education",eyebrow:"01 / Informative content",title:"Education",description:"Educational feeds, skin knowledge, and treatment information."},
   {id:"campaign",eyebrow:"02 / Brand communication",title:"Campaign & Promotion",description:"Campaign concepts, entertainment-led content, and promotional visuals."},
-  {id:"other",eyebrow:"03 / Client & brand work",title:"Other Brand Work",description:"Selected social media designs for other brands and projects."}
+  {id:"branding",eyebrow:"03 / Brand identity & print",title:"Branding & Print Design",description:"Logo design, business cards, catering menus, packaging, and other print-ready designs."}
 ];
 
 const basePath="assets/img/graphic-design/";
@@ -208,10 +209,17 @@ sections.forEach(section=>{
   count.className="gallery-count";
   count.textContent=group.length+" PROJECTS · "+totalSlides+" SLIDES";
   heading.append(left,count);
-  const grid=document.createElement("div");
-  grid.className="feed-grid";
-  group.forEach((project,i)=>grid.appendChild(makeCard(project,i)));
-  sectionEl.append(heading,grid);
+  if(group.length){
+    const grid=document.createElement("div");
+    grid.className="feed-grid";
+    group.forEach((project,i)=>grid.appendChild(makeCard(project,i)));
+    sectionEl.append(heading,grid);
+  }else if(section.id==="branding"){
+    const empty=document.createElement("div");
+    empty.className="branding-placeholder";
+    empty.innerHTML='<p class="branding-placeholder-lead">A curated collection of visual identity and print collateral.</p><div class="branding-tags"><span>Logo Design</span><span>Business Cards</span><span>Catering Menus</span><span>Packaging</span><span>Print Design</span></div>';
+    sectionEl.append(heading,empty);
+  }
   sectionRoot.appendChild(sectionEl);
 });
 </script>
