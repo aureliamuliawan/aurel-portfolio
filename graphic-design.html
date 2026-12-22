@@ -3,51 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Aurelia Muliawan — selected graphic design and social media feed projects">
+<meta name="description" content="Aurelia Muliawan — graphic design, social media feeds, carousels and campaigns">
 <title>Graphic Design | Aurelia Muliawan</title>
-<link rel="stylesheet" href="style.css?v=graphic-gallery-20261222">
+<link rel="stylesheet" href="style.css?v=graphic-gallery-20261222-c">
 <style>
-.design-intro{max-width:800px;padding:58px 0 32px;border-bottom:1px solid var(--line);margin-bottom:38px}
+.design-intro{max-width:850px;padding:58px 0 32px;border-bottom:1px solid var(--line);margin-bottom:34px}
 .design-intro h1{font-size:clamp(48px,6vw,76px);margin:13px 0 14px}
-.design-intro .lead{max-width:680px;margin:0}
-.gallery-section{margin:48px 0 64px}
-.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}
+.design-intro .lead{max-width:700px;margin:0}
+.gallery-section{margin:46px 0 68px;scroll-margin-top:24px}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:23px}
 .gallery-heading h2{font:500 clamp(30px,4vw,42px) 'Playfair Display',serif;margin:6px 0;color:var(--ink)}
 .gallery-heading p{font-size:12px;color:var(--muted);margin:0}
-.gallery-count{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);white-space:nowrap}
-.feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.feed-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease}
-.feed-card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(169,87,115,.11)}
-.feed-cover{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#f7eef1}
-.feed-info{padding:18px 19px 20px}
-.feed-type{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--rose);font-size:9px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
-.feed-info h3{font:500 23px/1.2 'Playfair Display',serif;margin:12px 0 7px;color:var(--ink)}
-.feed-info p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 16px;min-height:40px}
-.open-feed{display:inline-flex;align-items:center;gap:10px;border:1px solid #dcbac6;border-radius:30px;background:#fff8fa;color:#875468;padding:10px 14px;font:600 11px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
-.open-feed:hover{background:#f6e5eb;border-color:#c98ca2}
-.open-feed span{font-size:16px;line-height:10px}
-.gallery-note{padding:18px 20px;border:1px dashed #e4cbd4;border-radius:14px;color:var(--muted);font-size:12px;line-height:1.8;background:rgba(255,255,255,.55);margin-top:28px}
-.gallery-modal{position:fixed;inset:0;z-index:1000;background:rgba(28,19,23,.94);display:none;align-items:center;justify-content:center;padding:26px}
-.gallery-modal.is-open{display:flex}
-.modal-shell{width:min(1100px,100%);display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:22px;align-items:center}
-.modal-main{min-width:0;display:flex;flex-direction:column;align-items:center}
-.modal-top{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;color:#fff;margin-bottom:14px}
-.modal-title{font:500 25px 'Playfair Display',serif;margin:0}
-.modal-counter{font-size:11px;letter-spacing:.12em;color:#e8cad4;white-space:nowrap}
-.modal-image-wrap{width:100%;height:min(76vh,900px);display:flex;justify-content:center;align-items:center}
-.modal-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 16px 60px rgba(0,0,0,.25)}
-.modal-controls{width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:15px;gap:10px}
-.modal-btn{border:1px solid rgba(255,255,255,.35);background:transparent;color:white;border-radius:30px;padding:10px 17px;font:600 11px 'DM Sans',sans-serif;cursor:pointer}
-.modal-btn:hover{background:rgba(255,255,255,.12)}
-.modal-close{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
-.modal-side{display:flex;flex-direction:column;gap:12px;max-height:80vh;overflow:auto;padding-right:4px}
-.modal-thumb{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid rgba(255,255,255,.15);border-radius:10px;background:rgba(255,255,255,.05);padding:8px;color:#fff;cursor:pointer}
-.modal-thumb.active{border-color:#e1a9bc;background:rgba(217,143,167,.18)}
-.modal-thumb img{width:48px;aspect-ratio:4/5;object-fit:contain;background:#f7eef1;border-radius:4px}
-.modal-thumb span{font-size:11px;color:#f4e7eb}
-@media(max-width:900px){.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.modal-shell{grid-template-columns:1fr}.modal-side{flex-direction:row;max-height:none;overflow-x:auto;padding:4px 0}.modal-thumb{min-width:112px;flex-direction:column;align-items:flex-start}.modal-thumb img{width:100%;height:85px;object-fit:contain}.modal-image-wrap{height:min(64vh,720px)}}
-@media(max-width:560px){.design-intro{padding:38px 0 26px}.gallery-section{margin:38px 0 48px}.gallery-heading{align-items:flex-start;flex-direction:column}.feed-grid{grid-template-columns:1fr;gap:16px}.feed-cover{aspect-ratio:4/5}.feed-info{padding:17px}.feed-info p{min-height:0}.gallery-modal{padding:12px}.modal-title{font-size:21px}.modal-image-wrap{height:56vh}.modal-controls{margin-top:10px}}
-@media(prefers-reduced-motion:reduce){.feed-card,.open-feed{transition:none}}
+.gallery-count{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);white-space:nowrap}
+.feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.feed-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 5px 20px rgba(169,87,115,.035);transition:transform .22s ease,box-shadow .22s ease}
+.feed-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(169,87,115,.10)}
+.carousel-media{position:relative;width:100%;aspect-ratio:4/5;background:#f7eff2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.carousel-image{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:1px solid rgba(255,255,255,.85);border-radius:50%;background:rgba(255,250,248,.92);color:#79475b;font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 12px rgba(32,15,22,.13);transition:background .2s,transform .2s}
+.carousel-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.07)}
+.carousel-arrow:disabled{opacity:.35;cursor:default}
+.carousel-arrow.prev{left:12px}.carousel-arrow.next{right:12px}
+.feed-info{padding:17px 18px 18px}
+.feed-type{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--rose);font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.feed-info h3{font:500 22px/1.2 'Playfair Display',serif;margin:10px 0 6px;color:var(--ink)}
+.feed-info p{font-size:11px;line-height:1.7;color:var(--muted);margin:0 0 13px;min-height:37px}
+.slide-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #f2e4e9;padding-top:12px}
+.slide-status{font-size:10px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.slide-dots{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.slide-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#e8d4dc;cursor:pointer;transition:transform .18s,background .18s}
+.slide-dot.active{background:var(--rose);transform:scale(1.35)}
+.slide-dot:focus-visible,.carousel-arrow:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.single-post{font-size:10px;color:#9b8790;letter-spacing:.08em}
+.gallery-note{padding:16px 19px;border:1px dashed #e4cbd4;border-radius:14px;color:var(--muted);font-size:11px;line-height:1.8;background:rgba(255,255,255,.55);margin-top:27px}
+@media(max-width:920px){.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.design-intro{padding:38px 0 26px}.gallery-section{margin:36px 0 50px}.gallery-heading{align-items:flex-start;flex-direction:column}.feed-grid{grid-template-columns:1fr;gap:17px}.feed-info{padding:16px}.feed-info p{min-height:0}.carousel-arrow{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){.feed-card,.carousel-arrow,.slide-dot{transition:none}}
 </style>
 </head>
 <body>
@@ -66,120 +57,164 @@
 <section class="design-intro">
 <div class="eyebrow">Selected works / 02</div>
 <h1>Graphic <em>Design.</em></h1>
-<p class="lead">Social media feed designs, educational carousels, and campaign visuals created for Klinik Utama VIU.U. Open each project to browse its slides in order.</p>
+<p class="lead">A collection of social media feeds, educational carousels, campaign visuals, and brand content. Browse every project directly—use the arrows or slide dots to move through each carousel.</p>
 </section>
 
-<section class="gallery-section" aria-labelledby="education-heading">
-<div class="gallery-heading">
-<div><div class="eyebrow">01 / Informative content</div><h2 id="education-heading">Education</h2><p>Educational feed designs and carousel layouts.</p></div>
-<div class="gallery-count">4 projects · 10 slides</div>
-</div>
-<div class="feed-grid">
-<article class="feed-card">
-<img class="feed-cover" src="assets/img/graphic-design/viuu-10-acne-1-stop-scrolling.jpg" alt="Acne injection education carousel cover">
-<div class="feed-info"><div class="feed-type"><span>Education</span><span>03 slides</span></div><h3>Acne Injection</h3><p>What causes acne and an introduction to targeted acne injection treatment.</p><button class="open-feed" data-feed="acne">View carousel <span>↗</span></button></div>
-</article>
-<article class="feed-card">
-<img class="feed-cover" src="assets/img/graphic-design/viuu-11-habits-1-cover.jpg" alt="Five habits that are aging you faster carousel cover">
-<div class="feed-info"><div class="feed-type"><span>Education</span><span>02 slides</span></div><h3>5 Habits That Are Aging You Faster</h3><p>A short educational carousel about everyday habits and skin aging.</p><button class="open-feed" data-feed="habits">View carousel <span>↗</span></button></div>
-</article>
-<article class="feed-card">
-<img class="feed-cover" src="assets/img/graphic-design/viuu-07-4steps-glowing.jpg" alt="Four steps for glowing skin feed design">
-<div class="feed-info"><div class="feed-type"><span>Education</span><span>01 slide</span></div><h3>4 Steps for Glowing Skin</h3><p>A simple skincare routine guide from cleansing to sun protection.</p><button class="open-feed" data-feed="glowing">View design <span>↗</span></button></div>
-</article>
-<article class="feed-card">
-<img class="feed-cover" src="assets/img/graphic-design/viuu-14-pdrn-1-filter.jpg" alt="PDRN PRO education carousel cover">
-<div class="feed-info"><div class="feed-type"><span>Education</span><span>04 slides</span></div><h3>PDRN PRO</h3><p>Product introduction, key ingredients, benefits, and treatment information.</p><button class="open-feed" data-feed="pdrn">View carousel <span>↗</span></button></div>
-</article>
-</div>
-<div class="gallery-note">This is the first website preview using graphic-design files already saved in the portfolio repository. Newly sent projects that are not yet in the repository are not shown here yet.</div>
-</section>
-
-<section class="gallery-section" aria-labelledby="campaign-heading">
-<div class="gallery-heading">
-<div><div class="eyebrow">02 / Brand communication</div><h2 id="campaign-heading">Campaign &amp; Promotion</h2><p>Campaign concepts, light entertainment, and promotional content.</p></div>
-<div class="gallery-count">1 project · 6 slides</div>
-</div>
-<div class="feed-grid">
-<article class="feed-card">
-<img class="feed-cover" src="assets/img/graphic-design/viuu-12-kimpul-1-cover.jpg" alt="Five things you cannot replace with kimpul campaign cover">
-<div class="feed-info"><div class="feed-type"><span>Campaign</span><span>06 slides</span></div><h3>5 Things You Can’t Replace with Kimpul</h3><p>A light, humorous campaign that leads into a treatment promotion.</p><button class="open-feed" data-feed="kimpul">View campaign <span>↗</span></button></div>
-</article>
-</div>
-</section>
+<div id="gallerySections"></div>
+<div class="gallery-note">Artwork is displayed from the original image files saved in this portfolio repository. The gallery preview fits each image inside its frame without cropping or changing the source design.</div>
 </main>
 
-<div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Feed slide viewer">
-<div class="modal-shell">
-<div class="modal-main">
-<div class="modal-top"><h2 class="modal-title" id="modalTitle">Project</h2><span class="modal-counter" id="modalCounter">01 / 01</span><button class="modal-close" id="modalClose" aria-label="Close viewer">×</button></div>
-<div class="modal-image-wrap"><img class="modal-image" id="modalImage" src="" alt=""></div>
-<div class="modal-controls"><button class="modal-btn" id="prevSlide">← Previous</button><button class="modal-btn" id="nextSlide">Next →</button></div>
-</div>
-<div class="modal-side" id="modalThumbs" aria-label="Slides"></div>
-</div>
-</div>
-
 <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
+
 <script>
-const feedData = {
-  acne: {title:"Acne Injection",slides:[
-    ["assets/img/graphic-design/viuu-10-acne-1-stop-scrolling.jpg","Stop Scrolling"],
-    ["assets/img/graphic-design/viuu-10-acne-2-what-causes.jpg","What Causes Acne?"],
-    ["assets/img/graphic-design/viuu-10-acne-3-injection.jpg","Acne Injection"]
-  ]},
-  habits: {title:"5 Habits That Are Aging You Faster",slides:[
-    ["assets/img/graphic-design/viuu-11-habits-1-cover.jpg","Cover"],
-    ["assets/img/graphic-design/viuu-11-habits-2-list.jpg","5 Habits"]
-  ]},
-  glowing: {title:"4 Steps for Glowing Skin",slides:[
-    ["assets/img/graphic-design/viuu-07-4steps-glowing.jpg","4 Steps for Glowing Skin"]
-  ]},
-  pdrn: {title:"PDRN PRO",slides:[
-    ["assets/img/graphic-design/viuu-14-pdrn-1-filter.jpg","Are You Using a Filter?"],
-    ["assets/img/graphic-design/viuu-14-pdrn-2-what.jpg","What Is PDRN PRO?"],
-    ["assets/img/graphic-design/viuu-14-pdrn-3-benefits.jpg","Benefits of PDRN PRO"],
-    ["assets/img/graphic-design/viuu-14-pdrn-4-sesi.jpg","Treatment Session"]
-  ]},
-  kimpul: {title:"5 Things You Can’t Replace with Kimpul",slides:[
-    ["assets/img/graphic-design/viuu-12-kimpul-1-cover.jpg","Cover"],
-    ["assets/img/graphic-design/viuu-12-kimpul-2-pacar.jpg","Your Insensitive Partner"],
-    ["assets/img/graphic-design/viuu-12-kimpul-3-perawatan.jpg","Professional Treatment"],
-    ["assets/img/graphic-design/viuu-12-kimpul-4-meeting.jpg","Unexpected Meeting"],
-    ["assets/img/graphic-design/viuu-12-kimpul-5-jamtidur.jpg","Your Sleep Schedule"],
-    ["assets/img/graphic-design/viuu-12-kimpul-6-diskon.jpg","Treatment Discount"]
-  ]}
-};
-const modal=document.getElementById("galleryModal"), modalImage=document.getElementById("modalImage"), modalTitle=document.getElementById("modalTitle"), modalCounter=document.getElementById("modalCounter"), thumbs=document.getElementById("modalThumbs");
-let currentFeed=null,currentIndex=0,lastFocus=null;
-function renderSlide(){
-  const feed=feedData[currentFeed]; if(!feed)return;
-  const [src,label]=feed.slides[currentIndex];
-  modalImage.src=src; modalImage.alt=feed.title+" — "+label;
-  modalTitle.textContent=feed.title;
-  modalCounter.textContent=String(currentIndex+1).padStart(2,"0")+" / "+String(feed.slides.length).padStart(2,"0");
-  [...thumbs.children].forEach((el,i)=>{el.classList.toggle("active",i===currentIndex);el.setAttribute("aria-current",i===currentIndex?"true":"false")});
+const projects = [
+  // Education
+  {section:"education",title:"Skin Needs",kind:"Educational feed",description:"A visual guide to understanding different skin needs.",slides:["viuu-01-skin-needs.jpg"]},
+  {section:"education",title:"Botox Underarm",kind:"Treatment information",description:"An introduction to underarm botox treatment.",slides:["viuu-03-botox-underarm.jpg"]},
+  {section:"education",title:"4 Steps for Glowing Skin",kind:"Skincare guide",description:"A simple routine guide for healthier-looking, glowing skin.",slides:["viuu-07-4steps-glowing.jpg"]},
+  {section:"education",title:"Acne Injection",kind:"Educational carousel",description:"What causes acne and an introduction to targeted acne injection treatment.",slides:["viuu-10-acne-1-stop-scrolling.jpg","viuu-10-acne-2-what-causes.jpg","viuu-10-acne-3-injection.jpg"]},
+  {section:"education",title:"5 Habits That Are Aging You Faster",kind:"Educational carousel",description:"Everyday habits that may affect the appearance of your skin.",slides:["viuu-11-habits-1-cover.jpg","viuu-11-habits-2-list.jpg"]},
+  {section:"education",title:"Actives by Skin Type",kind:"Skincare guide",description:"A carousel exploring active ingredients for different skin types.",slides:["viuu-13-actives-1-cover.jpg","viuu-13-actives-2-combination.jpg","viuu-13-actives-3-sensitive.jpg","viuu-13-actives-4-dry.jpg","viuu-13-actives-5-normal.jpg","viuu-13-actives-6-oily.jpg"]},
+  {section:"education",title:"PDRN PRO",kind:"Treatment education",description:"Product introduction, ingredients, benefits, and session information.",slides:["viuu-14-pdrn-1-filter.jpg","viuu-14-pdrn-2-what.jpg","viuu-14-pdrn-3-benefits.jpg","viuu-14-pdrn-4-sesi.jpg"]},
+  {section:"education",title:"Skin Concerns & Needs",kind:"Educational carousel",description:"A multi-slide visual guide to skin concerns and care needs.",slides:["viuu-15-needs-1.jpg","viuu-15-needs-2.jpg","viuu-15-needs-3.jpg","viuu-15-needs-4.jpg","viuu-15-needs-5.jpg","viuu-15-needs-6.jpg","viuu-15-needs-7.jpg","viuu-15-needs-8.jpg"]},
+  {section:"education",title:"Dermal Fillers",kind:"Treatment information",description:"An educational carousel about dermal filler treatment.",slides:["viuu-17-fillers-1.jpg","viuu-17-fillers-2.jpg","viuu-17-fillers-3.jpg"]},
+  {section:"education",title:"Plasma Fibroblast",kind:"Treatment information",description:"A single-post introduction to plasma fibroblast treatment.",slides:["viuu-18-plasma-fibroblast.jpg"]},
+  {section:"education",title:"Tired Eyes",kind:"Educational carousel",description:"Content focused on tired-looking eyes and eye-area care.",slides:["viuu-20-matalelah-1.jpg","viuu-20-matalelah-2.jpg","viuu-20-matalelah-3.jpg"]},
+  {section:"education",title:"HIFU",kind:"Treatment information",description:"A two-slide introduction to HIFU treatment.",slides:["viuu-21-hifu-1.jpg","viuu-21-hifu-2.jpg"]},
+  {section:"education",title:"Wrinkle Care",kind:"Skin concern education",description:"A short carousel about wrinkles and skin aging.",slides:["viuu-22-wrinkle-1.jpg","viuu-22-wrinkle-2.jpg"]},
+
+  // Campaign & Promotion
+  {section:"campaign",title:"Self Reward",kind:"Campaign content",description:"A self-care themed visual for the clinic's social media.",slides:["viuu-08-self-reward.jpg"]},
+  {section:"campaign",title:"5 Things You Can’t Replace with Kimpul",kind:"Campaign & promotion",description:"A humorous campaign that leads into a treatment promotion.",slides:["viuu-12-kimpul-1-cover.jpg","viuu-12-kimpul-2-pacar.jpg","viuu-12-kimpul-3-perawatan.jpg","viuu-12-kimpul-4-meeting.jpg","viuu-12-kimpul-5-jamtidur.jpg","viuu-12-kimpul-6-diskon.jpg"]},
+  {section:"campaign",title:"VIU.U Meme Series",kind:"Entertainment campaign",description:"Light-hearted meme content created for the clinic's social media.",slides:["viuu-16-meme-1.jpg","viuu-16-meme-2.jpg","viuu-16-meme-3.jpg","viuu-16-meme-4.jpg","viuu-16-meme-5.jpg","viuu-16-meme-6.jpg"]},
+  {section:"campaign",title:"Will You…",kind:"Engagement campaign",description:"An interactive social media carousel concept.",slides:["viuu-19-willyou-1.jpg","viuu-19-willyou-2.jpg","viuu-19-willyou-3.jpg","viuu-19-willyou-4.jpg"]},
+
+  // Other brand work
+  {section:"other",title:"Harcourts Viva Pluit",kind:"Real estate social media",description:"Property and home-related social media designs.",slides:["harcourts-01-tembok-retak.jpg","harcourts-02-grand-slipi.jpg","harcourts-03-taman-alfa.jpg","harcourts-04-material-rumah.jpg"]},
+  {section:"other",title:"Home By Order",kind:"Real estate social media",description:"Property content and visual communication for Home By Order.",slides:["homebyorder-01-citra-garden.jpg","homebyorder-02-metland-puri.jpg"]},
+  {section:"other",title:"Fashion Feed",kind:"Social media design",description:"A selected fashion-themed feed design.",slides:["../feeds/fashion-feed.jpg"]},
+  {section:"other",title:"Macaroon Feed",kind:"Social media design",description:"A selected dessert-themed feed design.",slides:["../feeds/macaroon-feed.jpg"]}
+];
+
+const sections = [
+  {id:"education",eyebrow:"01 / Informative content",title:"Education",description:"Educational feeds, skin knowledge, and treatment information."},
+  {id:"campaign",eyebrow:"02 / Brand communication",title:"Campaign & Promotion",description:"Campaign concepts, entertainment-led content, and promotional visuals."},
+  {id:"other",eyebrow:"03 / Client & brand work",title:"Other Brand Work",description:"Selected social media designs for other brands and projects."}
+];
+
+const basePath="assets/img/graphic-design/";
+const sectionRoot=document.getElementById("gallerySections");
+
+function makeCard(project,index){
+  const card=document.createElement("article");
+  card.className="feed-card";
+  card.dataset.project=project.title;
+  const media=document.createElement("div");
+  media.className="carousel-media";
+  const img=document.createElement("img");
+  img.className="carousel-image";
+  img.loading=index<6?"eager":"lazy";
+  img.decoding="async";
+  img.draggable=false;
+  img.src=basePath+project.slides[0];
+  img.alt=project.title+" — slide 1";
+  media.appendChild(img);
+
+  let current=0;
+  const prev=document.createElement("button");
+  prev.className="carousel-arrow prev";
+  prev.type="button";
+  prev.textContent="‹";
+  prev.setAttribute("aria-label","Previous slide");
+  const next=document.createElement("button");
+  next.className="carousel-arrow next";
+  next.type="button";
+  next.textContent="›";
+  next.setAttribute("aria-label","Next slide");
+  if(project.slides.length>1){media.append(prev,next)}else{prev.hidden=true;next.hidden=true}
+
+  const info=document.createElement("div");
+  info.className="feed-info";
+  const type=document.createElement("div");
+  type.className="feed-type";
+  const tag=document.createElement("span");
+  tag.textContent=project.kind;
+  const count=document.createElement("span");
+  count.textContent=String(project.slides.length).padStart(2,"0")+" SLIDE"+(project.slides.length===1?"":"S");
+  type.append(tag,count);
+  const title=document.createElement("h3");
+  title.textContent=project.title;
+  const desc=document.createElement("p");
+  desc.textContent=project.description;
+  const controls=document.createElement("div");
+  controls.className="slide-controls";
+  const status=document.createElement("span");
+  status.className="slide-status";
+  const dots=document.createElement("div");
+  dots.className="slide-dots";
+  if(project.slides.length>1){
+    project.slides.forEach((src,i)=>{
+      const dot=document.createElement("button");
+      dot.className="slide-dot"+(i===0?" active":"");
+      dot.type="button";
+      dot.setAttribute("aria-label","Go to slide "+(i+1));
+      dot.addEventListener("click",()=>show(i));
+      dots.appendChild(dot);
+    });
+  }else{
+    const single=document.createElement("span");
+    single.className="single-post";
+    single.textContent="SINGLE POST";
+    dots.appendChild(single);
+  }
+
+  function show(i){
+    current=(i+project.slides.length)%project.slides.length;
+    img.src=basePath+project.slides[current];
+    img.alt=project.title+" — slide "+(current+1);
+    status.textContent=project.slides.length>1?"SLIDE "+String(current+1).padStart(2,"0")+" / "+String(project.slides.length).padStart(2,"0"):"";
+    [...dots.querySelectorAll(".slide-dot")].forEach((d,n)=>d.classList.toggle("active",n===current));
+  }
+  prev.addEventListener("click",()=>show(current-1));
+  next.addEventListener("click",()=>show(current+1));
+  status.textContent=project.slides.length>1?"SLIDE 01 / "+String(project.slides.length).padStart(2,"0"):"";
+  controls.append(status,dots);
+  info.append(type,title,desc,controls);
+  card.append(media,info);
+
+  let touchX=null;
+  media.addEventListener("touchstart",e=>{touchX=e.changedTouches[0].clientX},{passive:true});
+  media.addEventListener("touchend",e=>{
+    if(touchX===null)return;
+    const delta=e.changedTouches[0].clientX-touchX;
+    if(Math.abs(delta)>45 && project.slides.length>1)show(current+(delta<0?1:-1));
+    touchX=null;
+  },{passive:true});
+  return card;
 }
-function openFeed(key,button){
-  if(!feedData[key])return;
-  currentFeed=key;currentIndex=0;lastFocus=button;
-  const feed=feedData[key];thumbs.innerHTML="";
-  feed.slides.forEach(([src,label],i)=>{
-    const b=document.createElement("button");b.className="modal-thumb";b.type="button";
-    b.innerHTML='<img src="'+src+'" alt=""><span>Slide '+(i+1)+' · '+label+'</span>';
-    b.addEventListener("click",()=>{currentIndex=i;renderSlide()});thumbs.appendChild(b);
-  });
-  modal.classList.add("is-open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";renderSlide();
-  document.getElementById("modalClose").focus();
-}
-function closeFeed(){modal.classList.remove("is-open");modal.setAttribute("aria-hidden","true");document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
-function moveSlide(step){if(!currentFeed)return;const count=feedData[currentFeed].slides.length;currentIndex=(currentIndex+step+count)%count;renderSlide()}
-document.querySelectorAll(".open-feed").forEach(b=>b.addEventListener("click",()=>openFeed(b.dataset.feed,b)));
-document.getElementById("modalClose").addEventListener("click",closeFeed);
-document.getElementById("prevSlide").addEventListener("click",()=>moveSlide(-1));
-document.getElementById("nextSlide").addEventListener("click",()=>moveSlide(1));
-modal.addEventListener("click",e=>{if(e.target===modal)closeFeed()});
-document.addEventListener("keydown",e=>{if(!modal.classList.contains("is-open"))return;if(e.key==="Escape")closeFeed();if(e.key==="ArrowRight")moveSlide(1);if(e.key==="ArrowLeft")moveSlide(-1)});
+
+sections.forEach(section=>{
+  const group=projects.filter(p=>p.section===section.id);
+  const totalSlides=group.reduce((sum,p)=>sum+p.slides.length,0);
+  const sectionEl=document.createElement("section");
+  sectionEl.className="gallery-section";
+  const heading=document.createElement("div");
+  heading.className="gallery-heading";
+  const left=document.createElement("div");
+  left.innerHTML='<div class="eyebrow"></div><h2></h2><p></p>';
+  left.querySelector(".eyebrow").textContent=section.eyebrow;
+  left.querySelector("h2").textContent=section.title;
+  left.querySelector("p").textContent=section.description;
+  const count=document.createElement("div");
+  count.className="gallery-count";
+  count.textContent=group.length+" PROJECTS · "+totalSlides+" SLIDES";
+  heading.append(left,count);
+  const grid=document.createElement("div");
+  grid.className="feed-grid";
+  group.forEach((project,i)=>grid.appendChild(makeCard(project,i)));
+  sectionEl.append(heading,grid);
+  sectionRoot.appendChild(sectionEl);
+});
 </script>
 </body>
 </html>
