@@ -120,30 +120,91 @@
 .home-action.primary{background:#a95773;border-color:#a95773;color:#fff}
 @media(max-width:760px){.site-header{gap:13px}.site-header nav{flex-wrap:wrap}.home-actions{justify-content:center}}
 @media(max-width:540px){.brand,.brand span{font-size:10px}.site-header nav a{font-size:11px}.home-action{font-size:11px;padding:10px 13px}}
+
+/* Interactive portfolio details */
+.home-intro{position:relative}
+.home-intro:after{content:"";display:block;width:74px;height:2px;margin-top:23px;background:linear-gradient(90deg,#b86f88,transparent)}
+.home-intro .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #eedde3;border-radius:30px;background:#fffdfd;font-size:9px;letter-spacing:.17em}
+.home-intro h1{max-width:900px}
+.home-intro .lead{max-width:620px;line-height:1.85}
+.home-actions{margin-top:23px}
+.home-action{position:relative;overflow:hidden}
+.home-action span{display:inline-block;transition:transform .25s ease}
+.home-action:hover span{transform:translate(3px,3px)}
+.home-action.primary{box-shadow:0 7px 18px #a957732b}
+.home-action.primary:hover{box-shadow:0 11px 24px #a9577338}
+.home-categories{scroll-margin-top:30px}
+.category-card{cursor:pointer}
+.category-card .card-photo{transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .45s ease}
+.category-card:hover .card-photo{transform:scale(1.045) translateY(-3px);filter:saturate(1.06)}
+.category-card .category-number{transition:background .25s ease,transform .25s ease}
+.category-card:hover .category-number{transform:translateY(-3px);background:#fff}
+.category-card .card-arrow{transition:transform .25s ease,background .25s ease,color .25s ease}
+.category-card:hover .card-arrow{transform:translate(2px,-3px);background:#a95773;color:#fff}
+.toolkit{width:min(100%,1160px);margin:28px auto 0;overflow:hidden}
+.toolkit-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 2px 12px}
+.toolkit-heading .eyebrow{font-size:9px}
+.toolkit-note{font-size:11px;color:#9a818b}
+.tool-marquee{position:relative;overflow:hidden;padding:5px 0 12px;mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.tool-marquee-track{display:flex;width:max-content;animation:toolkit-scroll 26s linear infinite;will-change:transform}
+.tool-marquee:hover .tool-marquee-track{animation-play-state:paused}
+.tool-group{display:flex;align-items:center;gap:12px;padding-right:12px}
+.tool{flex:none;min-width:132px;justify-content:center;padding:11px 18px;border-radius:16px;background:rgba(255,255,255,.9);box-shadow:0 5px 16px #7546550b;transition:transform .25s ease,box-shadow .25s ease}
+.tool:hover{transform:translateY(-4px);box-shadow:0 9px 20px #75465516}
+.tool img{width:25px;height:25px}
+@keyframes toolkit-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.home-footnote{margin:7px 0 0}
+@media(max-width:760px){
+ .home-intro{max-width:100%}
+ .home-intro:after{margin:18px auto 0}
+ .toolkit-heading{justify-content:center;flex-wrap:wrap;text-align:center}
+ .toolkit-note{width:100%}
+ .tool{min-width:116px;font-size:12px}
+ .tool-marquee-track{animation-duration:22s}
+}
+@media(prefers-reduced-motion:reduce){
+ .tool-marquee-track{animation:none}
+ .category-card,.category-card .card-photo,.card-arrow,.home-action span{transition:none}
+}
+
 </style></head><body>
 <header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>· 2026</span></a><nav>
 <a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
 <main class="home-wrap">
-<section class="home-intro"><div class="eyebrow">MY CREATIVE PORTFOLIO</div><h1>Hi, I'm <em>Aurelia Muliawan.</em></h1><p class="lead">A little collection of my work, creativity, and things I love to make.</p>
+<section class="home-intro"><div class="eyebrow">SOCIAL MEDIA · CONTENT · VISUAL STORYTELLING</div><h1>Hi, I'm <em>Aurelia Muliawan.</em></h1><p class="lead">I turn ideas into thoughtful digital stories, engaging content, and visuals that connect.</p>
 <div class="home-actions">
-  <a class="home-action primary" href="https://wa.me/6287782975263" target="_blank" rel="noopener">◉ WhatsApp Me</a>
-  <a class="home-action" href="mailto:aureliamuliawan98@gmail.com">Email Me ↗</a>
-  <a class="home-action" href="assets/files/CV_Aurelia_Muliawan.pdf" download>↓ Download CV</a>
+  <a class="home-action primary" href="#portfolio-decks">Explore my work <span aria-hidden="true">↓</span></a>
+  <a class="home-action" href="https://wa.me/6287782975263" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  <a class="home-action" href="assets/files/CV_Aurelia_Muliawan.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
 </div></section>
-<section class="home-categories" aria-label="Portfolio categories">
+<section id="portfolio-decks" class="home-categories" aria-label="Portfolio categories">
 <a class="category-card card-about" href="about.html"><span class="category-number">01</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Potret%20CV%20dengan%20Kilau%20Bintang.png?raw=1" alt="Aurelia holding her CV"><h2>About Me</h2><p>Get to know me</p><span class="card-arrow">↗</span></a>
 <a class="category-card card-video" href="video-editing.html"><span class="category-number">02</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Stiker%20Fotografer%20Ceria%20Berkedip.png?raw=1" alt="Aurelia making a peace sign"><h2>Video Editing</h2><p>Reels, videos & storytelling</p><span class="card-arrow">↗</span></a>
 <a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
 <a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
 </section>
 <section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
-<div class="tools" aria-label="Creative tools">
-  <span class="tool"><img src="assets/logos/canva.svg" alt="Canva logo">Canva</span>
-  <span class="tool"><img src="assets/logos/capcut.svg" alt="CapCut logo">CapCut</span>
-  <span class="tool"><img src="assets/logos/chatgpt.svg" alt="ChatGPT logo">ChatGPT</span>
-  <span class="tool"><img src="assets/logos/picsart.svg" alt="Picsart logo">PicsArt</span>
-  <span class="tool"><img src="assets/logos/gemini.svg" alt="Google Gemini logo">Gemini</span>
+<section class="toolkit" aria-label="Creative tools I use">
+  <div class="toolkit-heading"><span class="eyebrow">MY CREATIVE TOOLKIT</span><span class="toolkit-note">A few of my everyday creative companions</span></div>
+  <div class="tool-marquee">
+    <div class="tool-marquee-track">
+      <div class="tool-group">
+  <span class="tool"><img src="assets/logos/canva.svg" alt="">Canva</span>
+  <span class="tool"><img src="assets/logos/capcut.svg" alt="">CapCut</span>
+  <span class="tool"><img src="assets/logos/chatgpt.svg" alt="">ChatGPT</span>
+  <span class="tool"><img src="assets/logos/picsart.svg" alt="">PicsArt</span>
+  <span class="tool"><img src="assets/logos/gemini.svg" alt="">Gemini</span>
 </div>
+      <div class="tool-group" aria-hidden="true">
+        <span class="tool"><img src="assets/logos/canva.svg" alt="">Canva</span>
+        <span class="tool"><img src="assets/logos/capcut.svg" alt="">CapCut</span>
+        <span class="tool"><img src="assets/logos/chatgpt.svg" alt="">ChatGPT</span>
+        <span class="tool"><img src="assets/logos/picsart.svg" alt="">PicsArt</span>
+        <span class="tool"><img src="assets/logos/gemini.svg" alt="">Gemini</span>
+      </div>
+    </div>
+  </div>
+</section>
 <p class="home-footnote">Choose a category to explore ♡</p>
 <section class="contact-panel" aria-label="Contact Aurelia">
   <div class="contact-heading"><span class="eyebrow">LET'S CONNECT</span><h2>Have a project in mind?</h2><p>Feel free to reach out. I'd love to hear from you.</p></div>
