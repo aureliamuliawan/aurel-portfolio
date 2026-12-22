@@ -167,11 +167,25 @@
  .category-card,.category-card .card-photo,.card-arrow,.home-action span{transition:none}
 }
 
+
+/* Subtle details that make the homepage feel more considered */
+.focus-strip{width:min(100%,1160px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:4px auto 18px}
+.focus-item{position:relative;overflow:hidden;padding:17px 19px 18px;border:1px solid #ecd9df;border-radius:17px;background:rgba(255,255,255,.72);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.focus-item:after{content:"";position:absolute;left:19px;bottom:0;width:34px;height:2px;background:#c58ba0;transition:width .25s ease}
+.focus-item:hover{transform:translateY(-4px);border-color:#d9afbd;box-shadow:0 12px 25px #75465512}
+.focus-item:hover:after{width:calc(100% - 38px)}
+.focus-index{font-size:9px;font-weight:700;letter-spacing:.16em;color:#ad7188}
+.focus-item h3{font:500 clamp(18px,1.8vw,22px) Georgia,serif;color:#49343d;margin:10px 0 5px}
+.focus-item p{font-size:11px;line-height:1.55;color:#806a73;margin:0}
+.category-card:focus-visible,.home-action:focus-visible,.contact-link:focus-visible{outline:3px solid #d9a7b8;outline-offset:4px}
+@media(max-width:760px){.focus-strip{grid-template-columns:1fr;gap:9px;margin:10px auto 16px}.focus-item{padding:15px 17px}.focus-item h3{margin-top:7px}}
+@media(prefers-reduced-motion:reduce){.focus-item,.category-card,.category-card .card-photo,.home-action,.contact-link{transition:none!important}.focus-item:hover,.category-card:hover,.home-action:hover,.contact-link:hover{transform:none}}
+
 </style></head><body>
 <header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>· 2026</span></a><nav>
 <a href="index.html" class="active">Home</a><a href="about.html">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header>
 <main class="home-wrap">
-<section class="home-intro"><div class="eyebrow">SOCIAL MEDIA · CONTENT · VISUAL STORYTELLING</div><h1>Hi, I'm <em>Aurelia Muliawan.</em></h1><p class="lead">I turn ideas into thoughtful digital stories, engaging content, and visuals that connect.</p>
+<section class="home-intro"><div class="eyebrow">SOCIAL MEDIA · CONTENT · VISUAL STORYTELLING</div><h1>Hi, I'm <em>Aurelia Muliawan.</em></h1><p class="lead">I work across social media, content planning, design, and short-form video. I enjoy taking an idea from the first draft to a finished post that feels right for the brand.</p>
 <div class="home-actions">
   <a class="home-action primary" href="#portfolio-decks">Explore my work <span aria-hidden="true">↓</span></a>
   <a class="home-action" href="https://wa.me/6287782975263" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
@@ -183,7 +197,11 @@
 <a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
 <a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
 </section>
-<section class="stats" aria-label="Portfolio highlights"><div class="stat"><strong>1+</strong><span>Tahun pengalaman</span></div><div class="stat"><strong>Cikarang</strong><span>Berbasis di</span></div><div class="stat"><strong>3</strong><span>Klien ditangani</span></div></section>
+<section class="focus-strip" aria-label="What I work on">
+  <article class="focus-item"><span class="focus-index">01 / FOCUS</span><h3>Social Media</h3><p>Content planning, captions, and publishing.</p></article>
+  <article class="focus-item"><span class="focus-index">02 / CREATE</span><h3>Visual Content</h3><p>Graphic design and short-form video editing.</p></article>
+  <article class="focus-item"><span class="focus-index">03 / SUPPORT</span><h3>Brand Communication</h3><p>Campaign materials and day-to-day creative support.</p></article>
+</section>
 <section class="toolkit" aria-label="Creative tools I use">
   <div class="toolkit-heading"><span class="eyebrow">MY CREATIVE TOOLKIT</span><span class="toolkit-note">A few of my everyday creative companions</span></div>
   <div class="tool-marquee">
