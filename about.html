@@ -1,10 +1,154 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Aurelia Muliawan — Creative Portfolio"><title>About Me | Aurelia Muliawan</title><link rel="stylesheet" href="style.css?v=5"><style>
-.about-layout{display:grid;grid-template-columns:minmax(260px,.82fr) 1.18fr;gap:clamp(28px,5vw,64px);align-items:start}
-.profile-photo-wrap{position:relative;max-width:390px;margin:0 auto;width:100%;padding:12px;background:#f4e2e8;border:1px solid #e8cbd6;border-radius:190px 190px 18px 18px;box-shadow:0 14px 35px #9c64741c}
-.profile-photo{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 42%;border-radius:180px 180px 12px 12px}
-.profile-caption{text-align:center;font:italic 17px Georgia,serif;color:#a95773;margin:14px 0 3px}
-.about-text{padding:12px 0}
-.about-text h2{color:#49343d}
-.about-text p{font-size:15px;line-height:1.9;color:#806e75}
-@media(max-width:760px){.about-layout{grid-template-columns:1fr}.profile-photo-wrap{max-width:320px}.about-text{padding:0}}
-</style></head><body><header class="site-header"><a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a><nav><a href="index.html">Home</a><a href="about.html" class="active">About Me</a><a href="video-editing.html">Video Editing</a><a href="graphic-design.html">Graphic Design</a><a href="personal-project.html">Personal Project</a></nav></header><main class="wrap"><div class="page-intro"><div class="eyebrow">A little introduction</div><h1>About <em>Me.</em></h1><p class="lead">Creative mind, curious heart, always learning something new.</p></div><div class="about-layout"><div><div class="profile-photo-wrap"><img class="profile-photo" src="assets/aurelia-profile.jpg" alt="Aurelia Muliawan"><div class="profile-caption">A little glimpse of me ♡</div></div></div><div class="about-text"><h2 style="font-size:34px;margin-top:0">Halo! Saya Aurelia Muliawan.</h2><p>Lulusan Ilmu Komunikasi Universitas Atma Jaya yang saat ini berkarier di bidang digital marketing. Saya berfokus pada pengelolaan media sosial dan pengembangan konten digital, mulai dari menyusun ide dan perencanaan konten, menulis copy, hingga mengolah visual dan video pendek untuk kebutuhan komunikasi pemasaran.</p><p>Dalam setiap proses, saya senang memadukan kreativitas dengan pemahaman terhadap karakter audiens dan tujuan brand. Bagi saya, konten yang baik bukan hanya menarik secara visual, tetapi juga memiliki pesan yang jelas, relevan, dan mampu membangun koneksi dengan audiens. Saya terus terbuka untuk belajar, mengeksplorasi ide baru, dan mengembangkan kemampuan di dunia digital.</p><h2 style="font-size:27px;margin:28px 0 10px">Experience & skills</h2><p>Digital marketing · Social media management · Content planning · Copywriting · Graphic design · Video editing</p><div class="skill-list"><span class="tag">Canva</span><span class="tag">CapCut</span><span class="tag">Content Strategy</span><span class="tag">Instagram</span><span class="tag">Creative Direction</span></div></div></div></main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="About Aurelia Muliawan — Social Media Specialist">
+<title>About Me | Aurelia Muliawan</title>
+<link rel="stylesheet" href="style.css?v=5">
+<style>
+.about-intro{max-width:760px;padding:54px 0 34px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.about-intro .eyebrow{margin-bottom:14px}
+.about-intro h1{font-size:clamp(48px,6vw,72px);margin:0 0 15px}
+.about-intro .intro-copy{font-size:15px;line-height:1.9;color:var(--muted);max-width:720px;margin:0}
+.about-dashboard{display:grid;grid-template-columns:1.28fr .95fr 1fr;gap:16px;align-items:stretch}
+.about-column{display:flex;flex-direction:column;gap:16px;min-width:0}
+.about-panel{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:18px;padding:23px 22px;box-shadow:0 8px 26px rgba(169,87,115,.045)}
+.about-panel-heading{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:20px}
+.about-panel-number{font-size:10px;font-weight:700;letter-spacing:.13em;color:var(--rose);white-space:nowrap}
+.about-panel-heading h2{font:600 24px 'Playfair Display',serif;color:var(--ink);margin:0}
+.about-timeline{position:relative;padding-left:21px}
+.about-timeline:before{content:'';position:absolute;left:5px;top:5px;bottom:8px;width:1px;background:#e8c8d4}
+.about-job{position:relative;padding:0 0 24px}
+.about-job:last-child{padding-bottom:0}
+.about-job:before{content:'';position:absolute;left:-21px;top:5px;width:9px;height:9px;border:2px solid var(--rose);background:#fff;border-radius:50%}
+.about-job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.about-job-date{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.about-job h3{font:600 18px 'DM Sans',sans-serif;color:var(--ink);margin:6px 0 3px}
+.about-job-role{font-size:12px;color:var(--rose);font-weight:600;margin:0 0 9px}
+.about-job ul{padding-left:16px;margin:0;color:var(--muted);font-size:12px;line-height:1.75}
+.about-job li{padding-left:2px;margin:3px 0}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px}
+.about-tag{display:inline-flex;align-items:center;border:1px solid #eed9e1;background:#fff8fa;color:#80596a;border-radius:30px;padding:9px 12px;font-size:11px;line-height:1.35}
+.about-education h3,.about-organization h3{font:600 17px 'DM Sans',sans-serif;color:var(--ink);margin:0 0 8px}
+.about-education p,.about-organization p{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
+.about-education .degree,.about-organization .role{color:var(--rose);font-weight:600}
+.about-year{font-size:10px;letter-spacing:.1em;color:var(--rose);font-weight:700;text-transform:uppercase;margin-bottom:10px}
+.about-capabilities{display:grid;gap:11px}
+.about-capability{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.65}
+.about-capability:before{content:'♡';color:var(--rose);font-size:14px;line-height:1.2}
+.about-footnote{margin:24px 0 0;text-align:center;color:#a17e8b;font:italic 15px 'Playfair Display',serif}
+@media(max-width:900px){.about-dashboard{grid-template-columns:1fr 1fr}.about-column:first-child{grid-row:span 2}}
+@media(max-width:620px){.about-intro{padding:38px 0 25px}.about-dashboard{grid-template-columns:1fr}.about-column:first-child{grid-row:auto}.about-panel{padding:21px 18px}.about-panel-heading h2{font-size:22px}.about-job-top{display:block}.about-job-date{display:block;margin-bottom:4px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html" class="active">About Me</a>
+<a href="video-editing.html">Video Editing</a>
+<a href="graphic-design.html">Graphic Design</a>
+<a href="personal-project.html">Personal Project</a>
+</nav>
+</header>
+
+<main class="wrap">
+<section class="about-intro">
+<div class="eyebrow">A little introduction</div>
+<h1>About <em>Me.</em></h1>
+<p class="intro-copy">A Communication Science graduate with hands-on experience in social media and digital content. Skilled in content planning, copywriting, graphic design, and video editing. I enjoy creating purposeful content that connects with audiences and supports brand goals.</p>
+</section>
+
+<section class="about-dashboard" aria-label="About Aurelia">
+<div class="about-column">
+<article class="about-panel">
+<div class="about-panel-heading"><span class="about-panel-number">01</span><h2>Experience</h2></div>
+<div class="about-timeline">
+<div class="about-job">
+<div class="about-job-date">August 2025 – October 2025</div>
+<h3>Harcourts Viva Pluit</h3>
+<p class="about-job-role">Admin Social Media · Freelance</p>
+<ul>
+<li>Managed and updated property content across Instagram, TikTok, and YouTube.</li>
+<li>Created designs and captions for property marketing on social media.</li>
+<li>Uploaded new property listings to the Harcourts and Rumah123 websites.</li>
+</ul>
+</div>
+<div class="about-job">
+<div class="about-job-date">2025 – Present</div>
+<h3>Home By Order</h3>
+<p class="about-job-role">Admin Social Media · Freelance</p>
+<ul>
+<li>Edited and scheduled daily content for Instagram and TikTok.</li>
+<li>Managed content strategy to support engagement growth.</li>
+<li>Created designs and copywriting for property marketing on social media.</li>
+</ul>
+</div>
+<div class="about-job">
+<div class="about-job-date">2025 – Present</div>
+<h3>Klinik Utama Viu.u</h3>
+<p class="about-job-role">Digital Marketing</p>
+<ul>
+<li>Managed the VIU Instagram and TikTok accounts.</li>
+<li>Designed promotional materials for feeds, stories, posters, and banners.</li>
+<li>Created and edited short-form videos.</li>
+<li>Planned and scheduled content, captions, and campaign materials.</li>
+</ul>
+</div>
+</div>
+</article>
+</div>
+
+<div class="about-column">
+<article class="about-panel">
+<div class="about-panel-heading"><span class="about-panel-number">02</span><h2>Core Skills</h2></div>
+<div class="about-tags">
+<span class="about-tag">Social Media Management</span>
+<span class="about-tag">Content Planning</span>
+<span class="about-tag">Content Scheduling</span>
+<span class="about-tag">Content Performance Analysis</span>
+<span class="about-tag">Copywriting</span>
+<span class="about-tag">Caption Writing</span>
+<span class="about-tag">Graphic Design</span>
+<span class="about-tag">Video Editing</span>
+</div>
+</article>
+
+<article class="about-panel about-organization">
+<div class="about-panel-heading"><span class="about-panel-number">05</span><h2>Organization</h2></div>
+<div class="about-year">2021</div>
+<h3>Pastoran Cup · Unika Atma Jaya</h3>
+<p class="role">Publication & Documentation Team</p>
+<p>Contributed to promotional planning and coordination, designed event posters and certificates, and handled event documentation and photo sessions.</p>
+</article>
+</div>
+
+<div class="about-column">
+<article class="about-panel about-education">
+<div class="about-panel-heading"><span class="about-panel-number">03</span><h2>Education</h2></div>
+<div class="about-year">January 2024</div>
+<h3>Universitas Katolik Indonesia Atma Jaya</h3>
+<p class="degree">Bachelor’s Degree in Communication Science · Marketing</p>
+<p>South Jakarta, Indonesia</p>
+</article>
+
+<article class="about-panel">
+<div class="about-panel-heading"><span class="about-panel-number">04</span><h2>Capabilities</h2></div>
+<div class="about-capabilities">
+<div class="about-capability">Developing and managing social media content.</div>
+<div class="about-capability">Planning content and writing captions for brand communication.</div>
+<div class="about-capability">Creating promotional designs and editing short-form videos.</div>
+<div class="about-capability">Collaborating with a team to deliver content and campaign needs.</div>
+<div class="about-capability">Working creatively and adapting to new tasks and environments.</div>
+</div>
+</article>
+</div>
+</section>
+<p class="about-footnote">Always learning, creating, and growing ♡</p>
+</main>
+
+<footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
+</body>
+</html>
