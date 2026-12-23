@@ -160,11 +160,12 @@
       .deck-foot{font-size:11px;margin-top:15px}
     }
     .deck-panel{padding:0;overflow:hidden}
-    .deck-panel-link{display:grid;grid-template-columns:105px 1fr 54px;align-items:center;gap:16px;width:100%;min-height:118px;padding:19px 25px 19px 30px;color:inherit;text-decoration:none}
-    .deck-panel-link:focus-visible{outline:3px solid #b97991;outline-offset:-5px}
+    a.deck-panel-link{display:grid;grid-template-columns:105px 1fr 54px;align-items:center;gap:16px;width:min(100% - 24px,1080px);min-height:118px;margin:-91px auto 0;padding:19px 25px 19px 30px;color:inherit;text-decoration:none;cursor:pointer;position:relative;z-index:5}
+    a.deck-panel-link:hover{transform:translateY(-3px);box-shadow:0 20px 54px rgba(111,69,86,.2),inset 0 1px rgba(255,255,255,.9)}
+    a.deck-panel-link:focus-visible{outline:3px solid #b97991;outline-offset:5px}
     .deck-panel-link:hover .panel-open{transform:rotate(90deg) scale(1.07);box-shadow:0 10px 23px #a85f7b55}
-    @media(max-width:850px){.deck-panel-link{min-height:118px}}
-    @media(max-width:560px){.deck-panel-link{min-height:88px;padding:13px 14px;grid-template-columns:52px 1fr 42px;gap:7px}}
+    @media(max-width:850px){a.deck-panel-link{min-height:118px}}
+    @media(max-width:560px){a.deck-panel-link{min-height:88px;margin-top:-64px;padding:13px 14px;grid-template-columns:52px 1fr 42px;gap:7px}}
     @media(prefers-reduced-motion:reduce){.deck-card,.panel-open,.deck-panel{transition:none}}
   </style>
 </head>
@@ -190,7 +191,7 @@
     <section class="deck-stage" aria-label="Choose a video editing category">
       <a class="deck-card is-active" href="education.html" aria-label="Open Education videos">
         <span class="deck-media">
-          <video class="deck-preview" muted autoplay loop playsinline preload="auto" aria-label="Preview of an educational clinic video">
+          <video class="deck-preview" muted autoplay loop playsinline preload="auto" aria-hidden="true">
             <source src="assets/instagram-reels/education/viuu.clinic_De-xNQ-yFbZ.mp4" type="video/mp4">
           </video>
           <span class="deck-shade"></span>
@@ -198,10 +199,10 @@
           <span class="media-copy"><span class="media-kicker">KNOWLEDGE IN MOTION</span><strong>EDUCATION</strong><em>Learn something new.</em></span>
           <span class="media-bottom"><small>AURELIA MULIAWAN · VIDEO WORKS</small><span>♡</span></span>
         </span>
-      </button>
+      </a>
       <a class="deck-card pos-right" href="entertainment.html" aria-label="Open Entertainment videos">
         <span class="deck-media">
-          <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-label="Preview of an entertainment clinic video">
+          <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-hidden="true">
             <source src="assets/instagram-reels/entertainment/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(5).mp4" type="video/mp4">
           </video>
           <span class="deck-shade"></span>
@@ -209,10 +210,10 @@
           <span class="media-copy"><span class="media-kicker">CREATIVE MOMENTS</span><strong>ENTERTAINMENT</strong><em>Made to connect.</em></span>
           <span class="media-bottom"><small>AURELIA MULIAWAN · VIDEO WORKS</small><span>♡</span></span>
         </span>
-      </button>
+      </a>
       <a class="deck-card pos-left" href="promotion.html" aria-label="Open Promotion videos">
         <span class="deck-media">
-          <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-label="Preview of a promotional clinic video">
+          <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-hidden="true">
             <source src="assets/instagram-reels/promotion/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(10).mp4" type="video/mp4">
           </video>
           <span class="deck-shade"></span>
@@ -223,33 +224,16 @@
       </a>
     </section>
 
-    <section class="deck-panel" aria-live="polite">\n      <a class="deck-panel-link" id="deck-panel-link" href="education.html" aria-label="Open Education category">
-      <div class="panel-index"><strong id="panel-number">01</strong><span>CATEGORY</span></div>
-      <div class="panel-title"><h2 id="panel-title">EDUCATION</h2><p id="panel-subtitle">KNOWLEDGE · TIPS · INSIGHTS</p></div>
-      <a class="panel-open" id="panel-open" href="education.html" aria-label="Open Education category">+</a>
-      </a>\n    </section>
+    <a class="deck-panel deck-panel-link" href="education.html" aria-label="Open Education category">
+      <span class="panel-index"><strong>01</strong><span>CATEGORY</span></span>
+      <span class="panel-title"><h2>EDUCATION</h2><p>KNOWLEDGE · TIPS · INSIGHTS</p></span>
+      <span class="panel-open" aria-hidden="true">+</span>
+    </a>
     <p class="deck-foot">Choose a card to explore its story <span>♡</span></p>
   </main>
 
   <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
 
-  <script>
-    (function(){
-      const links = Array.from(document.querySelectorAll(".deck-card"));
-      const panel = document.getElementById("deck-panel-link");
-      links.forEach(link => {
-        link.addEventListener("click", event => {
-          if(event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-          event.preventDefault();
-          window.location.assign(link.href);
-        });
-      });
-      panel.addEventListener("click", event => {
-        if(event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        window.location.assign(panel.href);
-      });
-    })();
-  </script>
+
 </body>
 </html>
