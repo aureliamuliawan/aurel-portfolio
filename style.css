@@ -178,3 +178,22 @@ body:before,body:after,
 .site-header,.wrap,.home-wrap,.eg-wrap,.pp-wrap,main,.footer{position:relative;z-index:2}
 @media(hover:none),(pointer:coarse){#cursor-aura,.cursor-color-dot{display:none}}
 @media(prefers-reduced-motion:reduce){#cursor-aura,.cursor-color-dot{display:none!important}}
+
+
+/* Tiny glints that appear only while hovering over the video deck cards */
+.deck-card{isolation:isolate}
+.deck-hover-sparkle{
+ position:absolute;z-index:8;pointer-events:none;
+ color:rgba(255,255,255,.96);
+ font-family:Georgia,serif;font-size:17px;line-height:1;
+ text-shadow:0 0 7px rgba(255,255,255,.95),0 0 15px rgba(255,231,242,.85);
+ transform:translate(-50%,-50%) rotate(var(--sparkle-rotate)) scale(.35);
+ animation:deckSparklePop .72s ease-out forwards;
+}
+@keyframes deckSparklePop{
+ 0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--sparkle-rotate)) scale(.25)}
+ 22%{opacity:1;transform:translate(-50%,-50%) rotate(0) scale(1.15)}
+ 100%{opacity:0;transform:translate(-50%,-75%) rotate(35deg) scale(.55)}
+}
+@media(hover:none),(pointer:coarse){.deck-hover-sparkle{display:none}}
+@media(prefers-reduced-motion:reduce){.deck-hover-sparkle{display:none!important}}
