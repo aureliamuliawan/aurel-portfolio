@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Aurelia Muliawan — Creative Portfolio"><title>Aurelia Muliawan | Portfolio</title>
-<link rel="stylesheet" href="style.css?v=playground-20261223">
+<link rel="stylesheet" href="style.css?v=nav-shape-20261223">
 <style>
 :root{--rose:#b86f88;--ink:#49343d;--muted:#856f78;--cream:#fffaf9}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
@@ -208,19 +208,6 @@
 <a class="category-card card-design" href="graphic-design.html"><span class="category-number">03</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Desainer%20Grafis%20dengan%20Tablet%20Kreatif.png?raw=1" alt="Aurelia giving a thumbs up"><h2>Graphic Design</h2><p>Feed, poster & visual design</p><span class="card-arrow">↗</span></a>
 <a class="category-card card-project" href="personal-project.html"><span class="category-number">04</span><img class="card-photo" src="https://raw.githubusercontent.com/aureliamuliawan/aurel-portfolio/main/assets/Potret%20Stiker%20Wanita%20Tersenyum%20Jempol.png?raw=1" alt="Aurelia resting her cheek on her hand"><h2>Personal Project</h2><p>Ideas & creative explorations</p><span class="card-arrow">↗</span></a>
 </section>
-<section class="playground" aria-label="Interactive portfolio explorer">
-  <div class="playground-top"><div><span class="eyebrow">A LITTLE CREATIVE PLAYGROUND</span><h2>What would you like to explore?</h2><p>Pick a side of my work and take a closer look.</p></div><span class="playground-mark" aria-hidden="true">✳</span></div>
-  <div class="playground-tabs" role="tablist" aria-label="Creative disciplines">
-    <button class="play-tab is-active" type="button" role="tab" aria-selected="true" data-panel="strategy">01 <span>Strategy</span></button>
-    <button class="play-tab" type="button" role="tab" aria-selected="false" data-panel="design">02 <span>Design</span></button>
-    <button class="play-tab" type="button" role="tab" aria-selected="false" data-panel="video">03 <span>Video</span></button>
-    <button class="play-tab" type="button" role="tab" aria-selected="false" data-panel="personal">04 <span>Personal</span></button>
-  </div>
-  <div class="playground-display" aria-live="polite">
-    <div class="playground-copy"><span class="play-kicker" id="play-kicker">THINKING BEHIND THE CONTENT</span><h3 id="play-title">From a simple idea<br><em>to a clear direction.</em></h3><p id="play-description">Content planning, campaign ideas, and social media strategy shaped around the brand and the people it speaks to.</p><a class="play-link" id="play-link" href="about.html">Explore my approach <span>↗</span></a></div>
-    <div class="playground-art art-strategy" id="play-art" aria-hidden="true"><div class="art-sheet"><span>CREATIVE NOTES</span><b id="art-word">IDEA.</b><i>plan · create · refine</i><div class="art-lines"></div></div><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-sticker">A.</span></div>
-  </div>
-</section>
 <section class="toolkit" aria-label="Creative tools I use">
   <div class="toolkit-heading"><span class="eyebrow">MY CREATIVE TOOLKIT</span><span class="toolkit-note">A few of my everyday creative companions</span></div>
   <div class="tool-marquee">
@@ -267,35 +254,5 @@
 </section>
 </main><footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
 
-<script>
-(function(){
- const data={
-  strategy:{kicker:"THINKING BEHIND THE CONTENT",title:"From a simple idea<br><em>to a clear direction.</em>",description:"Content planning, campaign ideas, and social media strategy shaped around the brand and the people it speaks to.",link:"about.html",label:"Explore my approach",word:"IDEA.",art:"art-strategy"},
-  design:{kicker:"MADE TO BE SEEN",title:"Visuals with<br><em>a little more meaning.</em>",description:"Social media feeds, campaign visuals, and graphic design that bring a brand message into focus.",link:"graphic-design.html",label:"See graphic design",word:"CREATE.",art:"art-design"},
-  video:{kicker:"STORIES IN MOTION",title:"A story worth<br><em>stopping for.</em>",description:"Short-form videos, editing, and visual storytelling made to catch attention and keep people watching.",link:"video-editing.html",label:"Watch video edits",word:"ACTION.",art:"art-video"},
-  personal:{kicker:"BEYOND THE BRIEF",title:"Room to make<br><em>something of my own.</em>",description:"Personal projects and creative experiments where I get to explore ideas, formats, and new ways to tell stories.",link:"personal-project.html",label:"View personal projects",word:"PLAY.",art:"art-personal"}
- };
- const tabs=[...document.querySelectorAll(".play-tab")];
- const kicker=document.getElementById("play-kicker"),title=document.getElementById("play-title"),desc=document.getElementById("play-description"),link=document.getElementById("play-link"),art=document.getElementById("play-art"),word=document.getElementById("art-word");
- if(!tabs.length||!kicker||!title||!desc||!link||!art||!word)return;
- tabs.forEach(tab=>tab.addEventListener("click",()=>{
-  const item=data[tab.dataset.panel];if(!item)return;
-  tabs.forEach(t=>{const active=t===tab;t.classList.toggle("is-active",active);t.setAttribute("aria-selected",String(active));});
-  const display=document.querySelector(".playground-display");
-  display.classList.remove("is-changing");void display.offsetWidth;display.classList.add("is-changing");
-  kicker.textContent=item.kicker;title.innerHTML=item.title;desc.textContent=item.description;link.href=item.link;link.firstChild.textContent=item.label+" ";word.textContent=item.word;
-  art.className="playground-art "+item.art;
- }));
- document.querySelectorAll(".category-card").forEach(card=>{
-  card.addEventListener("pointermove",e=>{
-   if(e.pointerType!=="mouse")return;
-   const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-   card.style.setProperty("--tilt-x",((.5-y)*5).toFixed(2)+"deg");
-   card.style.setProperty("--tilt-y",((x-.5)*6).toFixed(2)+"deg");
-  });
-  card.addEventListener("pointerleave",()=>{card.style.setProperty("--tilt-x","0deg");card.style.setProperty("--tilt-y","0deg");});
- });
-})();
-</script>
 <script src="cursor-glow.js"></script>
 </body></html>
