@@ -245,3 +245,14 @@ body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
   input,textarea,select,[contenteditable="true"]{cursor:text!important}
   :disabled,[aria-disabled="true"]{cursor:not-allowed!important}
 }
+
+
+/* Shared ivory-pink grid background — all portfolio pages */
+html,body{
+  background-color:#fff6f5!important;
+  background-image:
+    linear-gradient(rgba(190,157,178,.075) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(190,157,178,.075) 1px,transparent 1px)!important;
+  background-size:28px 28px!important;
+  background-attachment:fixed!important;
+}
