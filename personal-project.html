@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Personal video projects by Aurelia Muliawan.">
   <title>Personal Project | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=blush-coquette-finish-20261223">
+  <link rel="stylesheet" href="style.css?v=coquette-type-ornament-20261223">
   <style>
     .pp-wrap{max-width:1420px;margin:auto;padding:28px clamp(20px,5.5vw,76px) 82px}
     .pp-back{display:inline-flex;align-items:center;gap:9px;margin:0 0 25px;color:#a96881;font-size:10px;font-weight:700;letter-spacing:.15em}
@@ -132,6 +132,33 @@
       .pp-tiktok:after{right:18px;top:18px;transform:scale(.8)}
       .pp-tiktok-stats>div+div{padding-left:9px}
     }
+
+    /* Coquette should feel typographic and delicate — no bow/icon graphics */
+    .pp-tiktok:after{
+      content:"୨୧  ˚₊‧  ♡";
+      width:auto;height:auto;
+      right:30px;top:24px;
+      background:none;
+      border:0;
+      color:#c18ba1;
+      font-family:Georgia,serif;
+      font-size:17px;
+      letter-spacing:3px;
+      opacity:.78;
+      transform:none;
+    }
+    .pp-tiktok:before{
+      width:340px;height:340px;right:-130px;top:-175px;
+      background:radial-gradient(circle,rgba(238,215,244,.34),rgba(250,218,229,.16) 54%,transparent 72%);
+      border:0;transform:none;
+    }
+    .pp-tiktok{
+      background:
+        radial-gradient(ellipse at 88% 10%,rgba(237,215,246,.38),transparent 37%),
+        radial-gradient(ellipse at 10% 95%,rgba(250,211,224,.42),transparent 42%),
+        linear-gradient(125deg,#fffafa 0%,#fff4f6 56%,#fbf5fc 100%);
+    }
+    @media(max-width:700px){.pp-tiktok:after{right:18px;top:16px;font-size:14px}}
   </style>
 </head>
 <body>
