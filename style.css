@@ -148,3 +148,33 @@ body{
  background-attachment:fixed!important;
 }
 .site-header{background:rgba(255,254,253,.94)!important}
+
+
+/* Clean warm-white base: subtle color comes from cursor movement, not a pink wash */
+html,body{background:#fffefd!important}
+body{
+ background:
+  radial-gradient(ellipse at 8% 0%,rgba(244,235,232,.30),transparent 34%),
+  radial-gradient(ellipse at 92% 100%,rgba(235,232,244,.24),transparent 36%),
+  #fffefd!important;
+ background-attachment:fixed!important;
+}
+.site-header{background:rgba(255,254,253,.92)!important;border-bottom:1px solid #eee8e7!important}
+body:before,body:after,
+.category-card:before,.card:before,.project:before,.eg-card:before{content:none!important;display:none!important}
+#cursor-aura{
+ position:fixed;left:0;top:0;width:380px;height:380px;border-radius:50%;
+ pointer-events:none;z-index:0;opacity:.9;
+ background:radial-gradient(circle at 35% 35%,rgba(210,194,239,.28),transparent 37%),radial-gradient(circle at 68% 62%,rgba(248,218,205,.30),transparent 40%),radial-gradient(circle at 45% 72%,rgba(190,220,239,.22),transparent 44%);
+ filter:blur(22px);will-change:transform;mix-blend-mode:multiply;
+}
+.cursor-color-dot{
+ position:fixed;width:var(--dot-size);height:var(--dot-size);margin:0;
+ border-radius:50%;pointer-events:none;z-index:1;
+ background:var(--dot-color);filter:blur(8px);
+ transform:translate(-50%,-50%);animation:cursorDotFade .85s ease-out forwards;
+}
+@keyframes cursorDotFade{0%{opacity:.8;transform:translate(-50%,-50%) scale(.55)}100%{opacity:0;transform:translate(-50%,-50%) scale(2.4)}}
+.site-header,.wrap,.home-wrap,.eg-wrap,.pp-wrap,main,.footer{position:relative;z-index:2}
+@media(hover:none),(pointer:coarse){#cursor-aura,.cursor-color-dot{display:none}}
+@media(prefers-reduced-motion:reduce){#cursor-aura,.cursor-color-dot{display:none!important}}
