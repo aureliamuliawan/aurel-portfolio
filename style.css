@@ -236,3 +236,12 @@ html{scroll-behavior:smooth;scroll-padding-top:26px}
 @media(max-width:850px){.site-header nav{max-width:100%;flex-wrap:wrap;gap:5px;padding:5px}.site-header nav a{padding:9px 12px!important;font-size:12px!important}}
 @media(max-width:540px){.site-header nav{border-radius:18px}.site-header nav a{padding:8px 10px!important;font-size:11px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}::view-transition-old(root),::view-transition-new(root){animation:none!important}.motion-reveal,.motion-reveal.is-visible{opacity:1;transform:none;transition:none}.motion-page-ready main{animation:none}}
+
+/* Strong override for active navigation pill on every page */
+header.site-header nav{display:flex!important;align-items:center!important;gap:clamp(5px,1vw,13px)!important;padding:6px!important;border:1px solid rgba(234,216,223,.8)!important;border-radius:999px!important;background:rgba(255,255,255,.82)!important;box-shadow:0 7px 22px rgba(117,70,87,.055)!important;backdrop-filter:blur(14px)}
+header.site-header nav a{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:10px 16px!important;border:1px solid transparent!important;border-radius:999px!important;background:transparent!important;color:#78666e!important;text-decoration:none!important;transition:color .28s ease,background .32s ease,box-shadow .32s ease,transform .28s ease!important}
+header.site-header nav a:after,header.site-header nav a.active:after{display:none!important;content:none!important;opacity:0!important}
+header.site-header nav a:hover{background:#f8ebf0!important;color:#a95773!important;transform:translateY(-1px)}
+header.site-header nav a.active,header.site-header nav a.active:hover{background:linear-gradient(135deg,#bd7b93,#a95773)!important;color:#fff!important;border-color:rgba(169,87,115,.2)!important;box-shadow:0 5px 13px rgba(169,87,115,.22),inset 0 1px rgba(255,255,255,.24)!important}
+@media(max-width:850px){header.site-header nav{max-width:100%;flex-wrap:wrap!important;gap:5px!important;padding:5px!important}header.site-header nav a{padding:9px 12px!important;font-size:12px!important}}
+@media(max-width:540px){header.site-header nav{border-radius:18px!important}header.site-header nav a{padding:8px 10px!important;font-size:11px!important}}
