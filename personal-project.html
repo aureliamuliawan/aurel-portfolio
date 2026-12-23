@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Personal video projects by Aurelia Muliawan.">
   <title>Personal Project | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=header-order-global-20261223">
+  <link rel="stylesheet" href="style.css?v=tiktok-personal-project-20261223">
   <style>
     .pp-wrap{max-width:1420px;margin:auto;padding:28px clamp(20px,5.5vw,76px) 82px}
     .pp-back{display:inline-flex;align-items:center;gap:9px;margin:0 0 25px;color:#a96881;font-size:10px;font-weight:700;letter-spacing:.15em}
@@ -32,6 +32,22 @@
     @media(max-width:760px){.pp-wrap{padding:20px 6% 62px}.pp-head{align-items:flex-start;flex-direction:column;gap:18px}.pp-grid{gap:18px;margin-top:23px}}
     @media(max-width:560px){.pp-grid{grid-template-columns:1fr;max-width:390px}.pp-card{padding:9px}.pp-head h1{font-size:56px}}
     @media(prefers-reduced-motion:reduce){.pp-card{transition:none}}
+  
+    .pp-tiktok{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:24px 48px;align-items:center;margin:36px 0 42px;padding:clamp(22px,3.5vw,38px);border:1px solid #ead7de;border-radius:25px;background:rgba(255,253,252,.82);box-shadow:0 14px 34px rgba(116,74,91,.06)}
+    .pp-tiktok-copy .eyebrow{font-size:9px;letter-spacing:.18em}
+    .pp-tiktok-copy h2{margin:13px 0 12px;font:500 clamp(29px,3.5vw,42px)/1.12 'Playfair Display',Georgia,serif;color:#49343d}
+    .pp-tiktok-copy h2 em{color:#a95773}
+    .pp-tiktok-copy p{max-width:540px;margin:0 0 20px;color:#806c74;font-size:13px;line-height:1.85}
+    .pp-tiktok-link{display:inline-flex;gap:12px;align-items:center;padding:10px 15px;border:1px solid #e7cbd5;border-radius:30px;background:white;color:#985b72;font-size:9px;font-weight:700;letter-spacing:.13em;text-decoration:none}
+    .pp-tiktok-shot{display:block;justify-self:center;width:min(100%,280px);max-height:500px;overflow:hidden;border-radius:18px;border:7px solid white;box-shadow:0 12px 30px rgba(73,52,61,.15);transform:rotate(1deg);transition:transform .25s,box-shadow .25s}
+    .pp-tiktok-shot:hover{transform:rotate(0) scale(1.025);box-shadow:0 18px 38px rgba(73,52,61,.19)}
+    .pp-tiktok-shot img{display:block;width:100%;height:auto}
+    .pp-tiktok-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:20px;border-top:1px solid #efdee4}
+    .pp-tiktok-stats strong,.pp-tiktok-stats span{display:block}
+    .pp-tiktok-stats strong{font:600 clamp(22px,3vw,30px) 'Playfair Display',Georgia,serif;color:#a95773}
+    .pp-tiktok-stats span{margin-top:5px;color:#9b828d;font-size:8px;font-weight:700;letter-spacing:.15em}
+    @media(max-width:700px){.pp-tiktok{grid-template-columns:1fr;gap:22px;margin:26px 0 32px}.pp-tiktok-shot{width:min(75%,260px);max-height:420px}.pp-tiktok-stats{gap:8px}.pp-tiktok-stats strong{font-size:22px}.pp-tiktok-stats span{font-size:7px}}
+    @media(prefers-reduced-motion:reduce){.pp-tiktok-shot{transition:none}}
   </style>
 </head>
 <body>
@@ -58,6 +74,22 @@
       <div class="pp-count"><strong>07</strong> VIDEO PROJECTS</div>
     </section>
 
+<section class="pp-tiktok" aria-labelledby="pp-tiktok-title">
+ <div class="pp-tiktok-copy">
+  <span class="eyebrow">PERSONAL CONTENT / COMMUNITY BUILDING</span>
+  <h2 id="pp-tiktok-title">A little corner of <em>my own.</em></h2>
+  <p>Outside my professional work, I run a TikTok account dedicated to ATEEZ content. It has been a space to explore short-form storytelling, understand audience interests, and grow a community organically.</p>
+  <a href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" class="pp-tiktok-link">VISIT TIKTOK <span>↗</span></a>
+ </div>
+ <a class="pp-tiktok-shot" href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile @tukang.bucinin.ateez">
+  <img src="data:image/jpeg;base64,B64" alt="Screenshot of TikTok profile bucin eitijeu showing 2,539 followers, 463.5 thousand likes and pinned videos with high view counts">
+ </a>
+ <div class="pp-tiktok-stats">
+  <div><strong>2,539</strong><span>FOLLOWERS</span></div>
+  <div><strong>463.5K</strong><span>TOTAL LIKES</span></div>
+  <div><strong>369.4K</strong><span>TOP VIDEO VIEWS</span></div>
+ </div>
+</section>
     <section class="pp-grid" aria-label="Personal project video gallery">
       <article class="pp-card">
         <div class="pp-video-shell">
