@@ -204,7 +204,7 @@ header.site-header nav a.active,header.site-header nav a.active:hover{background
 
 
 /* Soft decorative polish — preserves the existing homepage layout */
-body.home-page{background-color:#fff6f5!important;background-image:linear-gradient(rgba(190,157,178,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(190,157,178,.075) 1px,transparent 1px)!important;background-size:28px 28px!important}
+body{background-color:#fff6f5!important;background-image:linear-gradient(rgba(190,157,178,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(190,157,178,.075) 1px,transparent 1px)!important;background-size:28px 28px!important}
 body.home-page:before,body.home-page:after{content:"";position:fixed;z-index:0;pointer-events:none;width:330px;height:330px;border-radius:48% 52% 62% 38%/44% 42% 58% 56%;background:#ecd9fa;opacity:.46;filter:blur(1px)}
 body.home-page:before{right:-185px;top:-190px;transform:rotate(24deg)}
 body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
