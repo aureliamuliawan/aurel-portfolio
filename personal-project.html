@@ -42,6 +42,22 @@
     .pp-tiktok-shot{display:block;justify-self:center;width:min(100%,280px);max-height:500px;overflow:hidden;border-radius:18px;border:7px solid white;box-shadow:0 12px 30px rgba(73,52,61,.15);transform:rotate(1deg);transition:transform .25s,box-shadow .25s}
     .pp-tiktok-shot:hover{transform:rotate(0) scale(1.025);box-shadow:0 18px 38px rgba(73,52,61,.19)}
     .pp-tiktok-shot img{display:block;width:100%;height:auto}
+    .pp-tiktok-mock{padding:16px 13px 12px;background:#fff;color:#171717;transform:rotate(1deg);font-family:Arial,sans-serif}
+    .mock-top{display:flex;justify-content:space-between;align-items:center;font-size:22px;margin-bottom:20px}
+    .mock-coin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f5c64c;color:white;font-weight:bold}
+    .mock-name{font-size:clamp(17px,2vw,22px);font-weight:800;white-space:nowrap}
+    .mock-name b{display:inline-block;padding:2px 7px;border-radius:20px;background:#f34d78;color:#fff;font-size:10px}
+    .mock-handle{color:#888;font-size:11px;margin:4px 0 16px}
+    .mock-numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+    .mock-numbers strong,.mock-numbers small{display:block}
+    .mock-numbers strong{font-size:15px}.mock-numbers small{font-size:9px;color:#888;margin-top:3px}
+    .mock-bio{margin:19px 0 13px;font-size:10px;line-height:1.65}
+    .mock-tabs{padding:9px 0;border-bottom:1px solid #eee;text-align:center;color:#777;font-size:18px}
+    .mock-videos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:4px}
+    .mock-videos div{aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:flex-end;padding:6px 4px;background:linear-gradient(155deg,#d7d2d0,#777 55%,#2b2426);color:white;font-size:8px;font-weight:bold}
+    .mock-videos div:nth-child(2){background:linear-gradient(155deg,#dad0bf,#5a4946 55%,#1e1c22)}
+    .mock-videos div:nth-child(3){background:linear-gradient(155deg,#dbe5d7,#a5b7a1 55%,#455c50)}
+    .mock-videos small{font-size:9px;margin-top:6px}
     .pp-tiktok-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:20px;border-top:1px solid #efdee4}
     .pp-tiktok-stats strong,.pp-tiktok-stats span{display:block}
     .pp-tiktok-stats strong{font:600 clamp(22px,3vw,30px) 'Playfair Display',Georgia,serif;color:#a95773}
@@ -81,9 +97,15 @@
   <p>Outside my professional work, I run a TikTok account dedicated to ATEEZ content. It has been a space to explore short-form storytelling, understand audience interests, and grow a community organically.</p>
   <a href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" class="pp-tiktok-link">VISIT TIKTOK <span>↗</span></a>
  </div>
- <a class="pp-tiktok-shot" href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile @tukang.bucinin.ateez">
-  <img src="data:image/jpeg;base64,B64" alt="Screenshot of TikTok profile bucin eitijeu showing 2,539 followers, 463.5 thousand likes and pinned videos with high view counts">
- </a>
+ <div class="pp-tiktok-shot pp-tiktok-mock" aria-label="Recreated TikTok profile preview based on supplied screenshot">
+ <div class="mock-top"><span>✎</span><span class="mock-coin">P</span><span>♧　☰</span></div>
+ <div class="mock-name">bucin eitijeu <b>9+</b></div>
+ <div class="mock-handle">@tukang.bucinin.ateez</div>
+ <div class="mock-numbers"><div><strong>21</strong><small>Mengikuti</small></div><div><strong>2.539</strong><small>Pengikut</small></div><div><strong>463,5 rb</strong><small>Suka</small></div></div>
+ <div class="mock-bio">$he 🌹<br>BERISI KERANDOMANNYA ATEEZ  ૮ ˶ᵔ ᵕ ᵔ˶ ა<br>8 makes 1 team ✊</div>
+ <div class="mock-tabs">▥　　 ♙　　 ♡</div>
+ <div class="mock-videos"><div>IN THE JUNGLE<small>134,6 rb</small></div><div>ATEEZ MOMENT<small>171,7 rb</small></div><div>WHO HAS INTERNED?<small>369,4 rb</small></div></div>
+</div>
  <div class="pp-tiktok-stats">
   <div><strong>2,539</strong><span>FOLLOWERS</span></div>
   <div><strong>463.5K</strong><span>TOTAL LIKES</span></div>
