@@ -158,7 +158,10 @@
       .panel-open{width:39px;height:39px;font-size:22px}
       .deck-foot{font-size:11px;margin-top:15px}
     }
-    @media(prefers-reduced-motion:reduce){.deck-card,.panel-open{transition:none}}
+    .deck-panel{cursor:pointer;transition:transform .22s,box-shadow .22s}
+    .deck-panel:hover{transform:translateY(-3px);box-shadow:0 20px 54px rgba(111,69,86,.2),inset 0 1px rgba(255,255,255,.9)}
+    .deck-panel:focus-visible{outline:3px solid #b97991;outline-offset:5px}
+    @media(prefers-reduced-motion:reduce){.deck-card,.panel-open,.deck-panel{transition:none}}
   </style>
 </head>
 <body>
@@ -216,7 +219,7 @@
       </button>
     </section>
 
-    <section class="deck-panel" aria-live="polite">
+    <section class="deck-panel" id="deck-panel" aria-live="polite" role="link" tabindex="0" aria-label="Open selected video category">
       <div class="panel-index"><strong id="panel-number">01</strong><span>CATEGORY</span></div>
       <div class="panel-title"><h2 id="panel-title">EDUCATION</h2><p id="panel-subtitle">KNOWLEDGE · TIPS · INSIGHTS</p></div>
       <a class="panel-open" id="panel-open" href="education.html" aria-label="Open Education category">+</a>
@@ -259,9 +262,21 @@
       }
 
       cards.forEach((card)=>card.addEventListener("click",()=>{
-        active = Number(card.dataset.index);
-        render();
+        const item = items[Number(card.dataset.index)];
+        window.location.href = item.href;
       }));
+
+      const panel = document.getElementById("deck-panel");
+      panel.addEventListener("click",(event)=>{
+        if(event.target.closest("a")) return;
+        window.location.href = items[active].href;
+      });
+      panel.addEventListener("keydown",(event)=>{
+        if(event.key === "Enter" || event.key === " "){
+          event.preventDefault();
+          window.location.href = items[active].href;
+        }
+      });
       render();
     })();
   </script>
