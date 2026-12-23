@@ -268,3 +268,22 @@ body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
 @media(prefers-reduced-motion:reduce){
  #portfolio-decks .category-card:hover:after,.deck-stage .deck-card:hover:after{animation:none!important;opacity:0!important}
 }
+
+/* Visible card glints: appear on card hover, not at the pointer */
+#portfolio-decks .category-card,.deck-stage .deck-card{position:relative}
+.deck-glint-star{
+ position:absolute!important;z-index:50!important;display:block!important;
+ width:auto!important;height:auto!important;padding:0!important;margin:0!important;
+ color:#fff!important;font-family:Georgia,serif!important;font-size:var(--glint-size,16px)!important;
+ line-height:1!important;text-shadow:0 0 4px rgba(255,255,255,.98),0 0 10px rgba(255,225,239,.95),0 0 17px rgba(216,157,181,.72)!important;
+ pointer-events:none!important;opacity:0;
+ transform:translate(-50%,-50%) scale(.15) rotate(-25deg);
+ animation:cardTwinkle .95s ease-out var(--glint-delay,0s) forwards!important;
+}
+@keyframes cardTwinkle{
+ 0%{opacity:0;transform:translate(-50%,-50%) scale(.15) rotate(-25deg)}
+ 25%{opacity:1;transform:translate(-50%,-50%) scale(1.2) rotate(0)}
+ 58%{opacity:.9;transform:translate(-50%,-50%) scale(.82) rotate(16deg)}
+ 100%{opacity:0;transform:translate(-50%,-65%) scale(.25) rotate(30deg)}
+}
+@media(prefers-reduced-motion:reduce){.deck-glint-star{display:none!important}}
