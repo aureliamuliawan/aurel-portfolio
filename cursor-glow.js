@@ -29,4 +29,22 @@
   window.addEventListener("pointermove",move,{passive:true});
   window.addEventListener("blur",()=>{tx=-500;ty=-500},{passive:true});
   frame();
+
+  let lastDeckSparkle=0;
+  window.addEventListener("pointermove",e=>{
+    const card=e.target.closest&&e.target.closest(".deck-card");
+    if(!card)return;
+    const now=performance.now();
+    if(now-lastDeckSparkle<75)return;
+    lastDeckSparkle=now;
+    const rect=card.getBoundingClientRect();
+    const sparkle=document.createElement("span");
+    sparkle.className="deck-hover-sparkle";
+    sparkle.textContent=Math.random()>.45?"✦":"✧";
+    sparkle.style.left=(e.clientX-rect.left)+"px";
+    sparkle.style.top=(e.clientY-rect.top)+"px";
+    sparkle.style.setProperty("--sparkle-rotate",(Math.random()*50-25)+"deg");
+    card.appendChild(sparkle);
+    sparkle.addEventListener("animationend",()=>sparkle.remove(),{once:true});
+  },{passive:true});
 })();
