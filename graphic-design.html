@@ -123,7 +123,7 @@ function makeCard(project,index){
   img.loading=index<6?"eager":"lazy";
   img.decoding="async";
   img.draggable=false;
-  img.src=basePath+project.slides[0];
+  img.src=basePath+project.slides[0]+(project.title==="Infini Booster"?"?v=infini-corrected-20261223":"");
   img.alt=project.title+" — slide 1";
   media.appendChild(img);
 
@@ -177,7 +177,7 @@ function makeCard(project,index){
 
   function show(i){
     current=(i+project.slides.length)%project.slides.length;
-    img.src=basePath+project.slides[current];
+    img.src=basePath+project.slides[current]+(project.title==="Infini Booster"?"?v=infini-corrected-20261223":"");
     img.alt=project.title+" — slide "+(current+1);
     status.textContent=project.slides.length>1?"SLIDE "+String(current+1).padStart(2,"0")+" / "+String(project.slides.length).padStart(2,"0"):"";
     [...dots.querySelectorAll(".slide-dot")].forEach((d,n)=>d.classList.toggle("active",n===current));
