@@ -136,3 +136,15 @@ body:after{
 }
 .category-card,.card,.project,.eg-card{position:relative}
 @media(max-width:600px){body:before{top:150px;right:14px;width:30px;height:25px}body:after{right:12px;bottom:12px;width:26px;height:22px}}
+
+
+/* Cache-busted final ivory base: pink is only a faint corner glow */
+html,body{background:#fffefd!important}
+body{
+ background:
+  radial-gradient(ellipse at 0% 0%,rgba(237,220,225,.20),transparent 30%),
+  radial-gradient(ellipse at 100% 100%,rgba(237,220,225,.18),transparent 32%),
+  #fffefd!important;
+ background-attachment:fixed!important;
+}
+.site-header{background:rgba(255,254,253,.94)!important}
