@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Personal video projects by Aurelia Muliawan.">
   <title>Personal Project | Aurelia Muliawan</title>
-  <link rel="stylesheet" href="style.css?v=tiktok-original-screenshot-20261223">
+  <link rel="stylesheet" href="style.css?v=tiktok-layout-20261223">
   <style>
     .pp-wrap{max-width:1420px;margin:auto;padding:28px clamp(20px,5.5vw,76px) 82px}
     .pp-back{display:inline-flex;align-items:center;gap:9px;margin:0 0 25px;color:#a96881;font-size:10px;font-weight:700;letter-spacing:.15em}
@@ -51,6 +51,17 @@
     .pp-tiktok-stats span{margin-top:5px;color:#9b828d;font-size:8px;font-weight:700;letter-spacing:.15em}
     @media(max-width:700px){.pp-tiktok{grid-template-columns:1fr;gap:22px;margin:26px 0 32px}.pp-tiktok-shot{width:min(75%,260px);max-height:420px}.pp-tiktok-stats{gap:8px}.pp-tiktok-stats strong{font-size:22px}.pp-tiktok-stats span{font-size:7px}}
     @media(prefers-reduced-motion:reduce){.pp-tiktok-shot{transition:none}}
+
+    /* Compact TikTok feature: original screenshot with metrics beside it */
+    .pp-tiktok{grid-template-columns:minmax(0,1fr) minmax(390px,470px);gap:24px 34px;align-items:center;margin:24px 0 30px;padding:clamp(18px,2.5vw,28px)}
+    .pp-tiktok-visual{display:grid;grid-template-columns:minmax(0,260px) minmax(105px,1fr);gap:14px;align-items:center;justify-content:end;min-width:0}
+    .pp-tiktok-shot{width:100%;max-width:260px;max-height:none;overflow:visible;border-radius:12px;border:5px solid #fff;transform:none}
+    .pp-tiktok-shot img{display:block;width:100%;height:auto;object-fit:contain}
+    .pp-tiktok-stats{grid-column:auto;display:flex;flex-direction:column;gap:22px;padding:0;border:0;min-width:0}
+    .pp-tiktok-stats strong{font:600 clamp(20px,2vw,26px) 'Playfair Display',Georgia,serif;color:#a95773;white-space:nowrap}
+    .pp-tiktok-stats span{margin-top:4px;color:#9b828d;font-size:8px;font-weight:700;letter-spacing:.12em;line-height:1.5}
+    @media(max-width:850px){.pp-tiktok{grid-template-columns:1fr}.pp-tiktok-visual{justify-self:center;width:min(100%,390px)}}
+    @media(max-width:480px){.pp-tiktok-visual{grid-template-columns:minmax(0,1fr) 100px;gap:10px}.pp-tiktok-shot{max-width:100%}.pp-tiktok-stats{gap:16px}.pp-tiktok-stats strong{font-size:18px}.pp-tiktok-stats span{font-size:7px}}
   </style>
 </head>
 <body>
@@ -84,13 +95,15 @@
   <p>Outside my professional work, I run a TikTok account dedicated to ATEEZ content. It has been a space to explore short-form storytelling, understand audience interests, and grow a community organically.</p>
   <a href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" class="pp-tiktok-link">VISIT TIKTOK <span>↗</span></a>
  </div>
- <a class="pp-tiktok-shot" href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile @tukang.bucinin.ateez">
-  <img src="TIKTOK%20ATEEZ.jpeg" alt="Original screenshot of TikTok profile bucin eitijeu">
- </a>
- <div class="pp-tiktok-stats">
-  <div><strong>2,539</strong><span>FOLLOWERS</span></div>
-  <div><strong>463.5K</strong><span>TOTAL LIKES</span></div>
-  <div><strong>369.4K</strong><span>TOP VIDEO VIEWS</span></div>
+ <div class="pp-tiktok-visual">
+  <a class="pp-tiktok-shot" href="https://www.tiktok.com/@tukang.bucinin.ateez" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile @tukang.bucinin.ateez">
+   <img src="TIKTOK%20ATEEZ.jpeg?v=2" alt="Original screenshot of TikTok profile bucin eitijeu">
+  </a>
+  <div class="pp-tiktok-stats">
+   <div><strong>2,539</strong><span>FOLLOWERS</span></div>
+   <div><strong>463.5K</strong><span>TOTAL LIKES</span></div>
+   <div><strong>369.4K</strong><span>TOP VIDEO VIEWS</span></div>
+  </div>
  </div>
 </section>
     <section class="pp-grid" aria-label="Personal project video gallery">
