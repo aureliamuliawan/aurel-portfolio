@@ -48,4 +48,26 @@
     card.appendChild(sparkle);
     sparkle.addEventListener("animationend",()=>sparkle.remove(),{once:true});
   },{passive:true});
+
+  // Smooth section reveals and page entrance motion.
+  document.documentElement.classList.add("motion-page-ready");
+  const revealTargets=document.querySelectorAll(
+    "main > section, main > article, .about-panel, .feed-card, .pp-card, .category-card, .contact-panel, .focus-item, .gallery-section, .project"
+  );
+  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    const revealObserver=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },{threshold:.12,rootMargin:"0px 0px -35px 0px"});
+    revealTargets.forEach((el,index)=>{
+      el.classList.add("motion-reveal");
+      el.style.setProperty("--reveal-delay",(index%4)*75+"ms");
+      revealObserver.observe(el);
+    });
+  }
+
 })();
