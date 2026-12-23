@@ -246,3 +246,25 @@ body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
 #portfolio-decks .category-card:hover:after{opacity:1;animation:homeDeckShine 1.05s ease-out forwards}
 @keyframes homeDeckShine{0%{left:-85%;opacity:0}18%{opacity:.9}100%{left:145%;opacity:0}}
 @media(prefers-reduced-motion:reduce){#portfolio-decks .category-card:hover:after{animation:none;opacity:0}}
+
+/* Re-enable glossy card glints without changing the pointer */
+#portfolio-decks .category-card:after,
+.deck-stage .deck-card:after{
+ content:""!important;display:block!important;position:absolute!important;
+ top:-35%!important;left:-90%!important;width:62%!important;height:175%!important;
+ z-index:20!important;pointer-events:none!important;opacity:0!important;
+ transform:skewX(-20deg)!important;
+ background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,0) 28%,rgba(255,255,255,.72) 49%,rgba(255,255,255,.18) 57%,transparent 78%)!important;
+}
+#portfolio-decks .category-card:hover:after,
+.deck-stage .deck-card:hover:after{
+ opacity:1!important;animation:cardGlintSweep 1.05s ease-out forwards!important;
+}
+@keyframes cardGlintSweep{
+ 0%{left:-90%;opacity:0}
+ 18%{opacity:.95}
+ 100%{left:145%;opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+ #portfolio-decks .category-card:hover:after,.deck-stage .deck-card:hover:after{animation:none!important;opacity:0!important}
+}
