@@ -236,3 +236,12 @@ body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
 @media(max-width:760px){body.home-page:before,body.home-page:after{width:190px;height:190px;opacity:.2}.home-polaroids{display:none}}
 @media(prefers-reduced-motion:reduce){.home-polaroid,.home-sticker-heart,.home-sticker-star,.home-paper-plane{animation:none!important}.tool{transition:none!important}}
 
+
+
+/* One consistent rose sparkle cursor across every portfolio page */
+@media (hover:hover) and (pointer:fine){
+  html,body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M15 2.5C17.1 10.4 20.1 13.4 28 15.5 20.1 17.6 17.1 20.6 15 28.5 12.9 20.6 9.9 17.6 2 15.5 9.9 13.4 12.9 10.4 15 2.5Z' fill='%23d98fa7' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='25.5' cy='6.5' r='2' fill='%23a95773'/%3E%3C/svg%3E") 15 15,auto!important}
+  a,button,[role="button"],summary,label,[tabindex]:not([tabindex="-1"]){cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M15 2.5C17.1 10.4 20.1 13.4 28 15.5 20.1 17.6 17.1 20.6 15 28.5 12.9 20.6 9.9 17.6 2 15.5 9.9 13.4 12.9 10.4 15 2.5Z' fill='%23d98fa7' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='25.5' cy='6.5' r='2' fill='%23a95773'/%3E%3C/svg%3E") 15 15,pointer!important}
+  input,textarea,select,[contenteditable="true"]{cursor:text!important}
+  :disabled,[aria-disabled="true"]{cursor:not-allowed!important}
+}
