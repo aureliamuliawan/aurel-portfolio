@@ -30,30 +30,6 @@
   window.addEventListener("blur",()=>{tx=-500;ty=-500},{passive:true});
   frame();
 
-  // Card-only twinkles: fixed random positions, never attached to the cursor.
-  if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-    document.querySelectorAll("#portfolio-decks .category-card, .deck-stage .deck-card").forEach(card=>{
-      card.addEventListener("pointerenter",()=>{
-        if(card.dataset.glintsRunning==="1")return;
-        card.dataset.glintsRunning="1";
-        const symbols=["✦","✧","✧","✦"];
-        for(let n=0;n<4;n++){
-          const glint=document.createElement("span");
-          glint.className="deck-glint-star";
-          glint.setAttribute("aria-hidden","true");
-          glint.textContent=symbols[n];
-          glint.style.left=(14+Math.random()*72)+"%";
-          glint.style.top=(14+Math.random()*72)+"%";
-          glint.style.setProperty("--glint-delay",(Math.random()*.38)+"s");
-          glint.style.setProperty("--glint-size",(12+Math.random()*10)+"px");
-          card.appendChild(glint);
-          glint.addEventListener("animationend",()=>glint.remove(),{once:true});
-        }
-        window.setTimeout(()=>{card.dataset.glintsRunning="0"},1100);
-      });
-    });
-  }
-
   // Smooth section reveals and page entrance motion.
   document.documentElement.classList.add("motion-page-ready");
   const revealTargets=document.querySelectorAll(
