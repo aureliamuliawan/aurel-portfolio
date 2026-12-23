@@ -30,25 +30,6 @@
   window.addEventListener("blur",()=>{tx=-500;ty=-500},{passive:true});
   frame();
 
-  let lastDeckSparkle=0;
-  window.addEventListener("pointermove",e=>{
-    const card=e.target.closest&&e.target.closest(".deck-card");
-    if(!card)return;
-    const now=performance.now();
-    if(now-lastDeckSparkle<115)return;
-    lastDeckSparkle=now;
-    const rect=card.getBoundingClientRect();
-    const sparkle=document.createElement("span");
-    sparkle.className="deck-hover-sparkle";
-    sparkle.setAttribute("aria-hidden","true");
-    sparkle.style.left=(e.clientX-rect.left)+"px";
-    sparkle.style.top=(e.clientY-rect.top)+"px";
-    sparkle.style.setProperty("--sparkle-size",(10+Math.random()*13)+"px");
-    sparkle.style.setProperty("--sparkle-rotate",(Math.random()*45-22)+"deg");
-    card.appendChild(sparkle);
-    sparkle.addEventListener("animationend",()=>sparkle.remove(),{once:true});
-  },{passive:true});
-
   // Smooth section reveals and page entrance motion.
   document.documentElement.classList.add("motion-page-ready");
   const revealTargets=document.querySelectorAll(
