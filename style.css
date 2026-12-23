@@ -256,3 +256,11 @@ html,body{
   background-size:28px 28px!important;
   background-attachment:fixed!important;
 }
+
+
+/* Match Video Editing header to the shared portfolio navigation */
+body .site-header{max-width:1180px!important;margin:0 auto!important;padding:28px 5.5%!important;min-height:0!important;gap:24px!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
+body .site-header .brand{font-size:10px!important;letter-spacing:.18em!important;color:var(--muted)!important}
+body .site-header .brand span{color:var(--rose)!important;margin-left:5px!important}
+body .site-header nav{justify-content:flex-end!important;gap:clamp(5px,1vw,13px)!important}
+@media(max-width:850px){body .site-header{flex-direction:column!important;padding:18px 5.5%!important;gap:14px!important}body .site-header nav{justify-content:center!important}}
