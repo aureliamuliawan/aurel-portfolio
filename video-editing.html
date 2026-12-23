@@ -169,15 +169,16 @@
     @media(prefers-reduced-motion:reduce){.deck-card,.panel-open,.deck-panel{transition:none}}
   
 
-    /* Gentle falling snow overlay */
-    body:before,body:after{content:"";position:fixed;inset:-120% 0 0;pointer-events:none;z-index:20;background-repeat:repeat;background-size:100% 100%;will-change:transform}
-    body:before{opacity:.58;background-image:radial-gradient(3px 3px at 40px 60px,#fff 98%,transparent),radial-gradient(2px 2px at 120px 180px,rgba(255,255,255,.95) 98%,transparent),radial-gradient(3px 3px at 220px 100px,rgba(255,255,255,.85) 98%,transparent),radial-gradient(2px 2px at 300px 260px,#fff 98%,transparent);background-size:340px 320px;animation:snowFall 18s linear infinite}
-    body:after{opacity:.38;background-image:radial-gradient(2px 2px at 80px 130px,#fff 98%,transparent),radial-gradient(3px 3px at 190px 40px,rgba(255,255,255,.9) 98%,transparent),radial-gradient(2px 2px at 270px 220px,#fff 98%,transparent);background-size:390px 350px;animation:snowFall 27s linear infinite;animation-delay:-11s}
-    @keyframes snowFall{from{transform:translate3d(0,-10%,0)}to{transform:translate3d(24px,55%,0)}}
-    @media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
+    /* Visible, gentle falling snow */
+    .snow-layer{position:fixed;inset:0;z-index:30;pointer-events:none;overflow:hidden}
+    .snow-layer:before,.snow-layer:after{content:"";position:absolute;inset:-320px 0 0;background-repeat:repeat;will-change:background-position}
+    .snow-layer:before{opacity:.72;background-image:radial-gradient(3px 3px at 35px 45px,#fff 98%,transparent),radial-gradient(2px 2px at 130px 170px,#fff 98%,transparent),radial-gradient(3px 3px at 245px 95px,rgba(255,255,255,.95) 98%,transparent),radial-gradient(2px 2px at 305px 255px,#fff 98%,transparent);background-size:340px 320px;animation:snowDrift 9s linear infinite}
+    .snow-layer:after{opacity:.48;background-image:radial-gradient(2px 2px at 75px 120px,#fff 98%,transparent),radial-gradient(3px 3px at 190px 35px,rgba(255,255,255,.95) 98%,transparent),radial-gradient(2px 2px at 275px 225px,#fff 98%,transparent);background-size:390px 350px;animation:snowDrift 14s linear infinite;animation-delay:-6s}
+    @keyframes snowDrift{to{background-position:28px 320px}}
+    @media(prefers-reduced-motion:reduce){.snow-layer:before,.snow-layer:after{animation:none}}
   </style>
 </head>
-<body>
+<body>\n  <div class="snow-layer" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="index.html">PORTFOLIO <span>AURELIA MULIAWAN</span></a>
     <nav>
