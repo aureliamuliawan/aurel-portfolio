@@ -302,7 +302,8 @@
         }
       });
       stage.addEventListener("pointercancel",()=>{dragging=false;});
-      cards.forEach(card=>card.addEventListener("click",()=>{
+      cards.forEach(card=>card.addEventListener("click",event=>{
+        if(didSwipe){event.preventDefault();event.stopImmediatePropagation();return;}
         active=Number(card.dataset.index);
         render();
       }));
