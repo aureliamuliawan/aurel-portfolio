@@ -299,3 +299,36 @@ header.site-header .availability-status{
  header.site-header nav{order:2;justify-self:center}
  header.site-header .availability-status{order:3;align-self:center}
 }
+
+
+/* Personal TikTok achievement — understated homepage feature */
+.beyond-section{
+ max-width:1180px;width:100%;margin:clamp(34px,6vh,66px) auto clamp(34px,6vh,66px);
+ padding:clamp(25px,4vw,46px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);
+ align-items:center;border:1px solid rgba(218,190,201,.7);border-radius:26px;
+ background:rgba(255,253,252,.76);box-shadow:0 14px 34px rgba(104,66,82,.055);
+}
+.beyond-copy .eyebrow{display:inline-block;margin-bottom:12px}
+.beyond-copy h2{font:500 clamp(30px,3.3vw,43px)/1.12 Georgia,serif;color:#49343d;margin:0 0 13px;letter-spacing:-.025em}
+.beyond-copy h2 em{color:var(--rose);font-weight:500}
+.beyond-copy p{max-width:470px;margin:0 0 22px;color:var(--muted);font-size:14px;line-height:1.8}
+.beyond-link{display:inline-flex;align-items:center;gap:12px;padding:11px 17px;border:1px solid #e7cbd5;border-radius:30px;color:#985b72;text-decoration:none;font-size:13px;font-weight:600;background:#fff}
+.beyond-link span{font-size:17px;transition:transform .2s}
+.beyond-link:hover{background:#a85e7b;color:white;border-color:#a85e7b}
+.beyond-link:hover span{transform:translate(2px,-2px)}
+.beyond-profile{padding:23px 25px 20px;border-radius:20px;background:linear-gradient(145deg,#fff 0%,#fff8fa 100%);border:1px solid #f0dfe5;box-shadow:0 10px 24px rgba(110,67,85,.07)}
+.beyond-profile-top{display:flex;align-items:center;gap:9px;margin-bottom:23px}
+.beyond-app-mark{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#211b20;color:#fff;font-size:19px;font-weight:700}
+.beyond-platform{font-size:9px;letter-spacing:.16em;color:#a1848f;font-weight:700}
+.beyond-live-dot{width:7px;height:7px;margin-left:auto;border-radius:50%;background:#92b99c;box-shadow:0 0 0 4px #92b99c22}
+.beyond-user{display:flex;align-items:center;gap:13px;margin-bottom:23px}
+.beyond-avatar{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#f3d9e2,#dfc8e9);color:#89576c;font:italic 22px Georgia,serif}
+.beyond-user strong,.beyond-user small{display:block}
+.beyond-user strong{font-size:16px;color:#49343d}
+.beyond-user small{margin-top:4px;color:#98848b;font-size:11px}
+.beyond-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:17px 0;border-top:1px solid #f0e4e8;border-bottom:1px solid #f0e4e8}
+.beyond-metrics strong,.beyond-metrics span{display:block}
+.beyond-metrics strong{font:600 clamp(18px,2vw,24px) Georgia,serif;color:#a85e7b;white-space:nowrap}
+.beyond-metrics span{margin-top:5px;color:#8d7a82;font-size:10px;line-height:1.4}
+.beyond-note{padding-top:14px;color:#a18c94;font:italic 12px Georgia,serif}
+@media(max-width:760px){.beyond-section{grid-template-columns:1fr;gap:24px;margin:34px auto;padding:22px;border-radius:20px}.beyond-profile{padding:19px}.beyond-metrics{gap:6px}.beyond-metrics span{font-size:9px}}
