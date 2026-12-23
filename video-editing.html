@@ -168,22 +168,13 @@
     @media(max-width:560px){a.deck-panel-link{min-height:88px;margin-top:-64px;padding:13px 14px;grid-template-columns:52px 1fr 42px;gap:7px}}
     @media(prefers-reduced-motion:reduce){.deck-card,.panel-open,.deck-panel{transition:none}}
   
-    /* Holiday season: soft coquette pink with evergreen and champagne details */
-    :root{--festive-green:#476b59;--festive-gold:#c6a36a}
-    body{background:radial-gradient(ellipse at 50% 32%,rgba(255,255,255,.98) 0%,#fffaf9 44%,#f8edf0 100%)}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(circle at 8% 18%,#d9c18b 0 1px,transparent 2px),radial-gradient(circle at 87% 23%,#fff 0 2px,transparent 3px),radial-gradient(circle at 18% 74%,#fff 0 2px,transparent 3px),radial-gradient(circle at 92% 79%,#d9c18b 0 1px,transparent 2px);background-size:190px 210px,230px 250px,270px 260px,310px 280px}
-    .holiday-banner{position:relative;z-index:1;width:max-content;max-width:calc(100% - 30px);margin:13px auto 2px;padding:9px 17px;border:1px solid rgba(198,163,106,.42);border-radius:30px;background:rgba(255,255,255,.78);box-shadow:0 7px 22px rgba(110,75,69,.06);color:#8b6c55;text-align:center;font-size:9px;font-weight:700;letter-spacing:.19em}
-    .holiday-banner span{color:var(--festive-green);padding:0 7px}
-    .holiday-banner em{font-style:normal;color:#b77d8d}
-    .holiday-greeting{position:relative;z-index:1;margin:8px 0 0;text-align:center;color:#9b8187;font:italic 13px Georgia,serif}
-    .holiday-greeting b{color:var(--festive-green);font-weight:500}
-    .deck-wrap{position:relative;z-index:1}
-    .deck-stage{touch-action:pan-y;user-select:none;-webkit-user-select:none}
-    .deck-card{cursor:grab;touch-action:pan-y}
-    .deck-card:active{cursor:grabbing}
-    .swipe-hint{display:flex;justify-content:center;align-items:center;gap:9px;margin:13px auto 0;color:#9b858b;font-size:9px;letter-spacing:.15em;text-transform:uppercase}
-    .swipe-hint i{font-style:normal;color:var(--festive-green);font-size:15px}
-    .holiday-sparkle{color:var(--festive-gold)}
+
+    /* Gentle falling snow overlay */
+    body:before,body:after{content:"";position:fixed;inset:-120% 0 0;pointer-events:none;z-index:20;background-repeat:repeat;background-size:100% 100%;will-change:transform}
+    body:before{opacity:.58;background-image:radial-gradient(3px 3px at 40px 60px,#fff 98%,transparent),radial-gradient(2px 2px at 120px 180px,rgba(255,255,255,.95) 98%,transparent),radial-gradient(3px 3px at 220px 100px,rgba(255,255,255,.85) 98%,transparent),radial-gradient(2px 2px at 300px 260px,#fff 98%,transparent);background-size:340px 320px;animation:snowFall 18s linear infinite}
+    body:after{opacity:.38;background-image:radial-gradient(2px 2px at 80px 130px,#fff 98%,transparent),radial-gradient(3px 3px at 190px 40px,rgba(255,255,255,.9) 98%,transparent),radial-gradient(2px 2px at 270px 220px,#fff 98%,transparent);background-size:390px 350px;animation:snowFall 27s linear infinite;animation-delay:-11s}
+    @keyframes snowFall{from{transform:translate3d(0,-10%,0)}to{transform:translate3d(24px,55%,0)}}
+    @media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
   </style>
 </head>
 <body>
@@ -198,10 +189,8 @@
     </nav>
   </header>
 
-  <div class="holiday-banner">✧ <span>MERRY CHRISTMAS</span> <em>·</em> <span>HAPPY NEW YEAR 2027</span> ✧</div>
-  <p class="holiday-greeting">A little sparkle, a little magic, and a year full of creative stories ♡</p>
   <main class="deck-wrap">
-    <div class="deck-note"><span class="spark">✦</span> A little collection of work. <b>Tap or swipe</b> to explore each story.</div>
+    <div class="deck-note"><span class="spark">✦</span> A little collection of work. <b>Tap a card</b> to bring it forward.</div>
     <div class="deck-heading">
       <h1>Video <em>Editing.</em></h1>
       <small>THREE SIDES OF MY CREATIVE WORK</small>
@@ -248,8 +237,7 @@
       <span class="panel-title"><h2 id="panel-title">EDUCATION</h2><p id="panel-subtitle">KNOWLEDGE · TIPS · INSIGHTS</p></span>
       <span class="panel-open" aria-hidden="true">+</span>
     </a>
-    <div class="swipe-hint"><i>↔</i> SWIPE LEFT OR RIGHT TO EXPLORE <i>↔</i></div>
-    <p class="deck-foot"><span class="holiday-sparkle">✧</span> Made with love & a little holiday magic <span>♡</span></p>
+    <p class="deck-foot">Choose a card to explore its story <span>♡</span></p>
   </main>
 
   <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
