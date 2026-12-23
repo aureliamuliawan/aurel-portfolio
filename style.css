@@ -277,5 +277,5 @@ body:after{right:-205px;bottom:-220px;transform:rotate(-18deg)}
 .tool img{background:#fff;border-radius:50%;padding:4px;box-shadow:0 2px 7px rgba(80,50,65,.08)}
 .tool:nth-child(5n+1){background:#f7dce6!important}.tool:nth-child(5n+2){background:#f9e1d2!important}.tool:nth-child(5n+3){background:#e4dcf6!important}.tool:nth-child(5n+4){background:#f7edc9!important}.tool:nth-child(5n){background:#dcece7!important}
 @media(max-width:900px){.home-polaroids{right:0;top:0;transform:scale(.78);transform-origin:top right;opacity:.75}}
-@media(max-width:760px){body:before,body:after{width:190px;height:190px;opacity:.2}.home-polaroids{display:none}.home-intro h1 em:after{height:.13em}}
+@media(max-width:760px){body:before,body:after{width:190px;height:190px;opacity:.2}.home-polaroids{display:none}}
 @media(prefers-reduced-motion:reduce){.home-polaroid,.home-sticker-heart,.home-sticker-star,.home-paper-plane{animation:none!important}.tool{transition:none!important}}
