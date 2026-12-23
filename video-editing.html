@@ -189,7 +189,7 @@
     </div>
 
     <section class="deck-stage" aria-label="Choose a video editing category">
-      <a class="deck-card is-active" href="education.html" aria-label="Open Education videos">
+      <button class="deck-card is-active" type="button" data-index="0" aria-label="Select Education category" aria-pressed="true">
         <span class="deck-media">
           <video class="deck-preview" muted autoplay loop playsinline preload="auto" aria-hidden="true">
             <source src="assets/instagram-reels/education/viuu.clinic_De-xNQ-yFbZ.mp4" type="video/mp4">
@@ -199,8 +199,8 @@
           <span class="media-copy"><span class="media-kicker">KNOWLEDGE IN MOTION</span><strong>EDUCATION</strong><em>Learn something new.</em></span>
           <span class="media-bottom"><small>AURELIA MULIAWAN · VIDEO WORKS</small><span>♡</span></span>
         </span>
-      </a>
-      <a class="deck-card pos-right" href="entertainment.html" aria-label="Open Entertainment videos">
+      </button>
+      <button class="deck-card pos-right" type="button" data-index="1" aria-label="Select Entertainment category" aria-pressed="false">
         <span class="deck-media">
           <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-hidden="true">
             <source src="assets/instagram-reels/entertainment/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(5).mp4" type="video/mp4">
@@ -210,8 +210,8 @@
           <span class="media-copy"><span class="media-kicker">CREATIVE MOMENTS</span><strong>ENTERTAINMENT</strong><em>Made to connect.</em></span>
           <span class="media-bottom"><small>AURELIA MULIAWAN · VIDEO WORKS</small><span>♡</span></span>
         </span>
-      </a>
-      <a class="deck-card pos-left" href="promotion.html" aria-label="Open Promotion videos">
+      </button>
+      <button class="deck-card pos-left" type="button" data-index="2" aria-label="Select Promotion category" aria-pressed="false">
         <span class="deck-media">
           <video class="deck-preview" muted autoplay loop playsinline preload="metadata" aria-hidden="true">
             <source src="assets/instagram-reels/promotion/WhatsApp%20Video%202026-12-01%20at%2009.23.26%20(10).mp4" type="video/mp4">
@@ -221,12 +221,12 @@
           <span class="media-copy"><span class="media-kicker">BRAND STORIES</span><strong>PROMOTION</strong><em>Made to stand out.</em></span>
           <span class="media-bottom"><small>AURELIA MULIAWAN · VIDEO WORKS</small><span>♡</span></span>
         </span>
-      </a>
+      </button>
     </section>
 
     <a class="deck-panel deck-panel-link" href="education.html" aria-label="Open Education category">
-      <span class="panel-index"><strong>01</strong><span>CATEGORY</span></span>
-      <span class="panel-title"><h2>EDUCATION</h2><p>KNOWLEDGE · TIPS · INSIGHTS</p></span>
+      <span class="panel-index"><strong id="panel-number">01</strong><span>CATEGORY</span></span>
+      <span class="panel-title"><h2 id="panel-title">EDUCATION</h2><p id="panel-subtitle">KNOWLEDGE · TIPS · INSIGHTS</p></span>
       <span class="panel-open" aria-hidden="true">+</span>
     </a>
     <p class="deck-foot">Choose a card to explore its story <span>♡</span></p>
@@ -235,5 +235,42 @@
   <footer class="footer">Designed with <span>♡</span> by Aurelia Muliawan · 2026</footer>
 
 
+  <script>
+    (function(){
+      const items=[
+        {title:"EDUCATION",number:"01",subtitle:"KNOWLEDGE · TIPS · INSIGHTS",href:"education.html"},
+        {title:"ENTERTAINMENT",number:"02",subtitle:"CREATIVE · FUN · CONNECTION",href:"entertainment.html"},
+        {title:"PROMOTION",number:"03",subtitle:"BRAND · CAMPAIGN · STORY",href:"promotion.html"}
+      ];
+      const cards=Array.from(document.querySelectorAll(".deck-card"));
+      const panel=document.querySelector(".deck-panel-link");
+      const number=document.getElementById("panel-number");
+      const title=document.getElementById("panel-title");
+      const subtitle=document.getElementById("panel-subtitle");
+      let active=0;
+      function render(){
+        cards.forEach(card=>{
+          const index=Number(card.dataset.index);
+          const offset=(index-active+items.length)%items.length;
+          card.classList.remove("is-active","pos-left","pos-right");
+          if(offset===0) card.classList.add("is-active");
+          else if(offset===1) card.classList.add("pos-right");
+          else card.classList.add("pos-left");
+          card.setAttribute("aria-pressed",String(offset===0));
+        });
+        const item=items[active];
+        number.textContent=item.number;
+        title.textContent=item.title;
+        subtitle.textContent=item.subtitle;
+        panel.href=item.href;
+        panel.setAttribute("aria-label","Open "+item.title+" category");
+      }
+      cards.forEach(card=>card.addEventListener("click",()=>{
+        active=Number(card.dataset.index);
+        render();
+      }));
+      render();
+    })();
+  </script>
 </body>
 </html>
